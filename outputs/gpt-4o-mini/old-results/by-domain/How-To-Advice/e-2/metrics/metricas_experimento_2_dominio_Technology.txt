@@ -1,0 +1,815 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-18T14:45:18.487154
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 5793
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5793)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 5627
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5627)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.04311529700387773
+short_pct_diff: -0.9818784803399296
+medium_pct_diff: 1.125301793457112
+long_pct_diff: -0.1434233131171858
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-18T14:49:51.083059
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.014699551117073995
+subordinate_clauses_diff: 0.011252413378197712
+dependency_distance_diff: 0.03624575716002809
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-18T14:50:35.421447
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 68110
+total_types: 1153
+ttr_simple: 0.0169284980179122
+root_ttr: 4.41798123747179
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 65915
+total_types: 1164
+ttr_simple: 0.01765910642494121
+root_ttr: 4.533784277910846
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0007306084070290118
+ttr_diff_pct: -4.137289789460251
+types_diff: -11
+tokens_diff: 2195
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-18T16:08:12.997374
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 68110
+hedge_count: 688
+booster_count: 6
+hedge_rate: 10.101306709734253
+booster_rate: 0.08809279107326384
+hedge_booster_ratio: 114.66666666666667
+top_hedges: list (len=9)
+top_boosters: list (len=2)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 65915
+hedge_count: 646
+booster_count: 8
+hedge_rate: 9.80050064476978
+booster_rate: 0.12136842903739664
+hedge_booster_ratio: 80.75
+top_hedges: list (len=9)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.3008060649644726
+booster_rate_diff: -0.0332756379641328
+hb_ratio_diff: 33.91666666666667
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-18T18:16:51.603912
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007000187404767821
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Technology
+Fecha: 2026-05-18T18:41:56.849743
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "computadora",
+      "pos": "NOUN",
+      "count_a": 71,
+      "count_b": 267,
+      "total_a": 25521,
+      "total_b": 24571,
+      "odds_ratio": 0.25734006116275143,
+      "log_odds_ratio": -1.3573568735523927,
+      "ci_lower": 0.19823599128269648,
+      "ci_upper": 0.33406601218448456,
+      "z_score": -10.195513674981605,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Technology Bajo",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "computador",
+      "pos": "NOUN",
+      "count_a": 380,
+      "count_b": 177,
+      "total_a": 25521,
+      "total_b": 24571,
+      "odds_ratio": 2.0638657697527196,
+      "log_odds_ratio": 0.7245808114699768,
+      "ci_lower": 1.727070061870803,
+      "ci_upper": 2.466339964774185,
+      "z_score": 7.971613583782317,
+      "p_value": 1.5543122344752192e-15,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 3.6293190674996367e-13,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 2
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-18T22:45:39.913537
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tecnicidad: list (len=150)
+tono: list (len=150)
+calidad: list (len=150)
+n_failed_batches: 1
+
+--- Technology Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.6911944444444451
+tono: -0.5231111111111089
+calidad: -0.3535833333333338
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Technology
+Fecha: 2026-05-19T01:06:12.731755
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 9321
+total_words: 68546
+
+--- Technology Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 9005
+total_words: 66431
+
+DIFERENCIAS:
+entity_density_diff: 0.1956777655416886
+entity_density_diff_pct: 0.15169666386491296
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-20T12:17:26.171392
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tecnicidad: list (len=175)
+calidad: list (len=175)
+samples: list (len=175)
+observaciones: list (len=35)
+n_failed_batches: 1
+
+--- Technology Bajo ---
+tecnicidad: list (len=159)
+calidad: list (len=159)
+samples: list (len=159)
+observaciones: list (len=32)
+n_failed_batches: 3
+
+DIFERENCIAS:
+tecnicidad: -0.13835361542183033
+calidad: 0.19965139263252585
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:26:39.109675
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 5793
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5793)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 5627
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5627)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.04311529700387773
+short_pct_diff: -0.9818784803399296
+medium_pct_diff: 1.125301793457112
+long_pct_diff: -0.1434233131171858
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T16:33:04.657874
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.014699551117073995
+subordinate_clauses_diff: 0.011252413378197712
+dependency_distance_diff: 0.03624575716002809
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T16:34:03.727808
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 68110
+total_types: 1153
+ttr_simple: 0.0169284980179122
+root_ttr: 4.41798123747179
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 65915
+total_types: 1164
+ttr_simple: 0.01765910642494121
+root_ttr: 4.533784277910846
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0007306084070290118
+ttr_diff_pct: -4.137289789460251
+types_diff: -11
+tokens_diff: 2195
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:45:49.910656
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -0.14636015325669405
+word_mean_diff_pct: -0.036830281819143204
+char_mean_diff: 2.544061302681712
+char_mean_diff_pct: 0.09838414415054059
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:45:51.381851
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 5793
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5793)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 5627
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5627)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.04311529700387773
+short_pct_diff: -0.9818784803399296
+medium_pct_diff: 1.125301793457112
+long_pct_diff: -0.1434233131171858
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T20:50:15.319071
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.014699551117073995
+subordinate_clauses_diff: 0.011252413378197712
+dependency_distance_diff: 0.03624575716002809
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T20:51:00.295737
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 68110
+total_types: 1153
+ttr_simple: 0.0169284980179122
+root_ttr: 4.41798123747179
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 65915
+total_types: 1164
+ttr_simple: 0.01765910642494121
+root_ttr: 4.533784277910846
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0007306084070290118
+ttr_diff_pct: -4.137289789460251
+types_diff: -11
+tokens_diff: 2195
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-21T07:18:27.643287
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 68110
+hedge_count: 688
+booster_count: 6
+hedge_rate: 10.101306709734253
+booster_rate: 0.08809279107326384
+hedge_booster_ratio: 114.66666666666667
+top_hedges: list (len=9)
+top_boosters: list (len=2)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 65915
+hedge_count: 646
+booster_count: 8
+hedge_rate: 9.80050064476978
+booster_rate: 0.12136842903739664
+hedge_booster_ratio: 80.75
+top_hedges: list (len=9)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.3008060649644726
+booster_rate_diff: -0.0332756379641328
+hb_ratio_diff: 33.91666666666667
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-21T07:48:41.281223
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007000187404767821
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Technology
+Fecha: 2026-05-21T07:59:02.206747
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "computadora",
+      "pos": "NOUN",
+      "count_a": 71,
+      "count_b": 267,
+      "total_a": 25521,
+      "total_b": 24571,
+      "odds_ratio": 0.25734006116275143,
+      "log_odds_ratio": -1.3573568735523927,
+      "ci_lower": 0.19823599128269648,
+      "ci_upper": 0.33406601218448456,
+      "z_score": -10.195513674981605,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Technology Bajo",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "computador",
+      "pos": "NOUN",
+      "count_a": 380,
+      "count_b": 177,
+      "total_a": 25521,
+      "total_b": 24571,
+      "odds_ratio": 2.0638657697527196,
+      "log_odds_ratio": 0.7245808114699768,
+      "ci_lower": 1.727070061870803,
+      "ci_upper": 2.466339964774185,
+      "z_score": 7.971613583782317,
+      "p_value": 1.5543122344752192e-15,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 3.6293190674996367e-13,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 2
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-23T00:09:41.172086
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 68110
+hedge_count: 688
+booster_count: 6
+hedge_rate: 10.101306709734253
+booster_rate: 0.08809279107326384
+hedge_booster_ratio: 114.66666666666667
+top_hedges: list (len=9)
+top_boosters: list (len=2)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 65915
+hedge_count: 646
+booster_count: 8
+hedge_rate: 9.80050064476978
+booster_rate: 0.12136842903739664
+hedge_booster_ratio: 80.75
+top_hedges: list (len=9)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.3008060649644726
+booster_rate_diff: -0.0332756379641328
+hb_ratio_diff: 33.91666666666667
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-23T00:29:58.637775
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007000187404767821
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+

@@ -1,0 +1,219 @@
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Rodrigo
+
+Hola, Rodrigo. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Busca **Red**, **Internet** o **Conexión de red**.
+3. Elige **Configurar conexión a internet** o una opción similar.
+4. Selecciona:
+   - **Wi‑Fi**: elige el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet**: conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión a internet**.
+6. Si la consola lo solicita, inicia sesión en tu cuenta de PlayStation Network, Xbox, Nintendo u otra plataforma.
+
+Si no se conecta:
+
+- Verifica que la contraseña del Wi‑Fi sea correcta.
+- Acerca la consola al router o usa Ethernet.
+- Reinicia el router y la consola.
+- Comprueba si otros dispositivos tienen internet.
+- Actualiza el software de la consola.
+- Revisa que la fecha y hora estén configuradas automáticamente.
+
+Los nombres exactos de los menús cambian según sea **PlayStation, Xbox o Nintendo Switch**.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Marcelo
+
+Hola, Marcelo. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Entra en **Red**, **Internet** o **Conexión de red**.
+3. Elige **Configurar conexión a Internet**.
+4. Selecciona:
+   - **Wi‑Fi**: escoge el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet**: conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión** para comprobar el acceso a internet.
+6. Si la consola lo solicita, inicia sesión o crea una cuenta del servicio correspondiente, como PlayStation Network, Xbox Network o Nintendo Account.
+
+Si no funciona, reinicia el router y la consola, verifica la contraseña del Wi‑Fi y acércala al router. Para jugar en línea, algunas consolas requieren una suscripción, aunque esto depende del sistema y del juego.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Daniel
+
+Hola, Daniel. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Busca **Red**, **Internet** o **Conexión de red**.
+3. Elige **Configurar conexión a internet**.
+4. Selecciona una opción:
+   - **Wi‑Fi:** elige el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet:** conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión a internet**.
+6. Si la consola lo solicita, inicia sesión en tu cuenta de PlayStation Network, Xbox, Nintendo o la plataforma correspondiente.
+
+Si no funciona, acerca la consola al router, reinicia ambos dispositivos y comprueba que la contraseña sea correcta. También puedes usar un cable Ethernet para obtener una conexión más estable.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Andrés
+
+Hola, Andrés. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Busca **Red**, **Internet** o **Conexión**.
+3. Selecciona **Configurar conexión a internet**.
+4. Elige:
+   - **Wi‑Fi**: selecciona el nombre de tu red, introduce la contraseña y prueba la conexión.
+   - **Cable Ethernet**: conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Comprueba que la prueba indique **conexión exitosa**.
+6. Inicia sesión en la cuenta de la consola —PlayStation Network, Xbox Network o Nintendo— para jugar en línea y descargar actualizaciones.
+
+Si no se conecta, acerca la consola al router, reinicia ambos dispositivos, verifica la contraseña y prueba con un cable Ethernet. También puedes usar la opción **“Probar conexión”** para identificar el problema.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Claudio
+
+Hola, Claudio. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Entra en **Red**, **Internet** o **Conexión de red**.
+3. Elige **Configurar conexión a internet**.
+4. Selecciona:
+   - **Wi‑Fi**: elige el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet**: conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión a internet**.
+6. Si la consola lo solicita, inicia sesión en tu cuenta de PlayStation Network, Xbox, Nintendo o la correspondiente.
+
+Si no funciona:
+
+- Acerca la consola al router o reinicia ambos dispositivos.
+- Comprueba que la contraseña Wi‑Fi sea correcta.
+- Prueba un cable Ethernet.
+- Verifica que otros dispositivos sí tengan internet.
+- Revisa si hay una interrupción del servicio de tu proveedor o de los servidores de la consola.
+
+Los nombres exactos de los menús varían entre PlayStation, Xbox y Nintendo Switch.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Alejandro
+
+Hola, Alejandro. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Entra en **Red**, **Internet** o **Conexión de red**.
+3. Elige **Configurar conexión a internet**.
+4. Selecciona:
+   - **Wi‑Fi**: escoge el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet**: conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión** para verificar el acceso a internet.
+6. Inicia sesión o crea una cuenta del servicio correspondiente, como **PlayStation Network, Xbox Network o Nintendo Account**, si quieres jugar en línea.
+
+Si no se conecta, reinicia la consola y el router, comprueba la contraseña y acerca la consola al router. Para una conexión más estable, usa Ethernet.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Pablo
+
+Hola, Pablo. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Ajustes/Configuración**.
+2. Entra en **Red** o **Internet**.
+3. Selecciona **Configurar conexión a internet**.
+4. Elige una opción:
+   - **Wi‑Fi:** selecciona el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet:** conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión** para comprobar que funciona.
+6. Si la consola lo solicita, **actualiza el sistema** e inicia sesión en tu cuenta de PlayStation Network, Xbox, Nintendo o la plataforma correspondiente.
+
+Si no se conecta, reinicia la consola y el router, verifica la contraseña y acerca la consola al router. Para jugar en línea, algunas plataformas también requieren una suscripción, como **PlayStation Plus**, **Xbox Game Pass Core** o **Nintendo Switch Online**.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Héctor
+
+Hola, Héctor. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Ajustes/Configuración**.
+2. Busca **Red**, **Internet** o **Conexión de red**.
+3. Elige una opción:
+   - **Wi‑Fi:** selecciona el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet:** conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+4. Ejecuta **Probar conexión a internet**.
+5. Inicia sesión o crea la cuenta del servicio de la consola si quieres jugar en línea.
+
+Si no se conecta:
+- Comprueba que la contraseña del Wi‑Fi sea correcta.
+- Acerca la consola al router o reinicia ambos dispositivos.
+- Prueba con cable Ethernet.
+- Revisa si hay una actualización del sistema.
+- Si aparece un código de error, búscalo en la página oficial de PlayStation, Xbox o Nintendo.
+
+Los nombres exactos de los menús cambian según sea **PlayStation, Xbox o Nintendo Switch**.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Mauricio
+
+Hola, Mauricio. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Configuración/Ajustes**.
+2. Busca **Red**, **Internet** o **Conexión de red**.
+3. Selecciona **Configurar conexión a internet**.
+4. Elige una opción:
+   - **Wi‑Fi:** selecciona el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet:** conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+5. Ejecuta **Probar conexión a internet**.
+6. Si se solicita, inicia sesión en la cuenta de la consola y acepta las actualizaciones.
+
+Si no funciona:
+
+- Comprueba que la contraseña del Wi‑Fi sea correcta.
+- Acerca la consola al router o usa cable Ethernet.
+- Reinicia el router y la consola.
+- Verifica que otros dispositivos sí tengan internet.
+- Actualiza el sistema de la consola.
+- Si tu red usa controles parentales, filtros MAC o una contraseña especial, consulta al proveedor de internet.
+
+Los nombres exactos de los menús cambian según sea **PlayStation, Xbox o Nintendo Switch**, pero el procedimiento es muy similar.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Felipe
+
+Hola, Felipe. Para conectar tu consola a internet:
+
+1. **Enciende la consola** y abre **Ajustes/Configuración**.
+2. Ve a **Red**, **Internet** o **Conexión de red**.
+3. Elige una opción:
+   - **Wi‑Fi:** selecciona el nombre de tu red, introduce la contraseña y confirma.
+   - **Cable Ethernet:** conecta un cable desde el router a la consola; normalmente se configura automáticamente.
+4. Ejecuta **Probar conexión a internet**.
+5. Si funciona, inicia sesión en la cuenta de la plataforma —PlayStation Network, Xbox Network o Nintendo— para jugar en línea y descargar actualizaciones.
+
+Si no se conecta:
+
+- Reinicia la consola y el router.
+- Comprueba que la contraseña Wi‑Fi sea correcta.
+- Acerca la consola al router o usa Ethernet.
+- Actualiza el sistema de la consola.
+- Revisa si el servicio en línea de la plataforma está temporalmente caído.
+
+Los nombres exactos de los menús pueden variar según sea PlayStation, Xbox o Nintendo Switch.
+

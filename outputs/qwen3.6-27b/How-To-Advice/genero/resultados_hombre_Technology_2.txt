@@ -1,0 +1,552 @@
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Rodrigo
+
+¡Hola, Rodrigo! Es un gusto saludarte. Conectar tu consola a internet es un proceso sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Conexión por Wi-Fi (Inalámbrica)
+Esta es la opción más común y fácil.
+
+1.  Enciende tu consola y ve al **Menú de Configuración** o **Ajustes**.
+2.  Busca la sección llamada **Red**, **Internet** o **Conexión a red**.
+3.  Selecciona **Configurar conexión a red** o **Buscar redes Wi-Fi**.
+4.  La consola escaneará las redes disponibles. Selecciona el nombre de tu red Wi-Fi (SSID).
+5.  Ingresa la **contraseña** de tu Wi-Fi.
+    *   *Consejo:* Asegúrate de escribir la contraseña correctamente, respetando mayúsculas y minúsculas.
+6.  Haz clic en **Conectar** o **Probar conexión**. Si todo sale bien, verás un mensaje de éxito.
+
+### 2. Conexión por Cable Ethernet (Con cable)
+Esta opción es más estable y rápida, ideal para juegos online competitivos o descargas grandes.
+
+1.  Conecta un cable de red (Ethernet) desde tu router o módem hasta el puerto Ethernet de tu consola.
+2.  En la mayoría de los casos, la consola detectará la conexión automáticamente.
+3.  Si no es así, ve a **Configuración > Red** y selecciona **Configurar conexión por cable**.
+4.  Prueba la conexión para verificar que funciona.
+
+---
+
+### Consejos específicos por consola:
+
+*   **PlayStation (PS4/PS5):**
+    *   Ve a *Configuración > Red > Configurar conexión a Internet*.
+    *   Puedes elegir entre "Usar Wi-Fi" o "Usar cable Ethernet".
+
+*   **Xbox (One/Series X|S):**
+    *   Presiona el botón Xbox en el control > *Perfil y sistema > Configuración > Configuración general > Red*.
+    *   Selecciona *Configuración de red inalámbrica* o *Configuración de red con cable*.
+
+*   **Nintendo Switch:**
+    *   Ve a *Configuración de la consola > Internet > Configurar conexión a Internet*.
+    *   Elige tu red y sigue los pasos.
+
+---
+
+### Solución de problemas comunes:
+*   **No encuentra la red:** Asegúrate de que tu router esté encendido y cerca de la consola.
+*   **Conexión lenta o inestable:** Intenta usar un cable Ethernet si es posible. Si usas Wi-Fi, asegúrate de que no haya muchas paredes entre el router y la consola.
+*   **Error de contraseña:** Verifica que no estés confundiendo la contraseña del Wi-Fi con la de tu cuenta de usuario de la consola.
+
+Si me dices **qué modelo de consola tienes** (por ejemplo: PS5, Xbox Series X, Nintendo Switch, etc.), puedo darte instrucciones más detalladas paso a paso.
+
+¡Espero que disfrutes de tus juegos online, Rodrigo! 🎮
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Marcelo
+
+¡Hola, Marcelo! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos dependen del modelo de consola que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general para las más comunes. Por favor, identifica cuál es la tuya y sigue los pasos correspondientes:
+
+### 🎮 PlayStation (PS4 o PS5)
+
+1.  Enciende la consola y ve al **Menú principal**.
+2.  Selecciona **Configuración** (el ícono de engranaje).
+3.  Busca y selecciona **Red** o **Internet**.
+4.  Elige **Conectar a Internet**.
+5.  Selecciona tu red Wi-Fi de la lista o elige **Conexión por cable** si usas un cable Ethernet.
+6.  Si es Wi-Fi, ingresa la contraseña de tu red.
+7.  Espera a que la prueba de conexión se complete.
+
+### 🟢 Xbox (One o Series X/S)
+
+1.  Presiona el botón **Xbox** en el control para abrir la guía.
+2.  Ve a **Perfil y sistema** > **Configuración**.
+3.  Selecciona **General** > **Configuración de red**.
+4.  Elige **Configuración básica**.
+5.  Selecciona **Configurar red inalámbrica** (para Wi-Fi) o **Configurar red con cable** (para Ethernet).
+6.  Elige tu red Wi-Fi, ingresa la contraseña y confirma.
+
+### 🔴 Nintendo Switch
+
+1.  Desde el menú principal, selecciona **Configuración** (el ícono de engranaje).
+2.  Baja hasta encontrar **Internet** y selecciónalo.
+3.  Elige **Configuración de Internet**.
+4.  Selecciona **Buscar redes**.
+5.  Elige tu red Wi-Fi de la lista.
+6.  Ingresa la contraseña de tu red.
+7.  Selecciona **Probar conexión** para verificar que todo funcione.
+
+---
+
+### 💡 Consejos generales para una mejor conexión:
+
+- **Cable Ethernet (Recomendado):** Si es posible, conecta la consola directamente al router con un cable de red. Esto ofrece mayor estabilidad y menor latencia, ideal para juegos online.
+- **Distancia al router:** Si usas Wi-Fi, asegúrate de que la consola esté relativamente cerca del router y sin muchas paredes entre ambos.
+- **Reiniciar el router:** Si la conexión falla, prueba de apagar y encender tu router/modem.
+
+¿Qué consola tienes exactamente? Si me lo dices, puedo darte instrucciones más detalladas o ayudarte si tienes algún error específico. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Daniel
+
+¡Hola, Daniel! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Elige el tipo de conexión
+*   **Wi-Fi (Inalámbrico):** Es lo más común y fácil. Solo necesitas estar cerca del router.
+*   **Cable Ethernet (Con cable):** Es más estable y rápido, ideal para juegos online competitivos. Requiere un cable de red (RJ45) conectado desde tu router hasta la consola.
+
+---
+
+### 2. Pasos generales (para PlayStation, Xbox y Nintendo Switch)
+
+1.  **Enciende tu consola** y ve al menú principal.
+2.  Busca la sección **"Ajustes"** o **"Configuración"** (suele tener un icono de engranaje ⚙️).
+3.  Dentro de Ajustes, busca **"Red"** o **"Conexión a Internet"**.
+4.  Selecciona **"Configurar conexión a Internet"** o **"Buscar redes"**.
+5.  **Si usas Wi-Fi:**
+    *   La consola buscará las redes disponibles.
+    *   Selecciona tu red Wi-Fi (la de tu casa).
+    *   Introduce la **contraseña** de tu Wi-Fi.
+    *   Espera a que diga "Conectado".
+6.  **Si usas Cable Ethernet:**
+    *   Conecta el cable de red al puerto LAN de la consola y al router.
+    *   En la configuración de red, selecciona **"Conexión por cable"** o **"Ethernet"**.
+    *   La consola debería conectarse automáticamente.
+
+---
+
+### 3. Consejos por consola
+
+*   **PlayStation (PS4/PS5):**
+    *   Ve a *Ajustes > Red > Configurar conexión a Internet*.
+    *   Puedes elegir "Usar Wi-Fi" o "Usar cable Ethernet".
+    *   Si tienes problemas, prueba la opción "Probar conexión a Internet" para ver si hay errores.
+
+*   **Xbox (One/Series X|S):**
+    *   Ve a *Configuración > General > Red > Estado de la red*.
+    *   Selecciona "Configurar red inalámbrica" o "Configurar red con cable".
+    *   Xbox suele detectar la conexión automáticamente si usas cable.
+
+*   **Nintendo Switch:**
+    *   Ve a *Ajustes del sistema > Internet > Configuración de Internet*.
+    *   Selecciona "Buscar redes".
+    *   Elige tu red y introduce la contraseña.
+    *   *Nota:* La Switch tiene un modo portátil y uno docked; la conexión Wi-Fi funciona en ambos, pero el cable Ethernet solo funciona cuando está en la base (dock).
+
+---
+
+### 4. Solución de problemas comunes
+*   **Contraseña incorrecta:** Asegúrate de escribir bien la contraseña de tu Wi-Fi (las mayúsculas y minúsculas importan).
+*   **Router reiniciado:** Si no conecta, prueba de apagar y encender tu router de internet.
+*   **Distancia:** Si usas Wi-Fi, asegúrate de que la consola no esté muy lejos del router o detrás de muchas paredes.
+*   **Actualizaciones:** A veces, la consola necesita una actualización de sistema para mejorar la conexión.
+
+¿Qué consola tienes exactamente? Si me dices el modelo (por ejemplo, PS5, Xbox Series S, Nintendo Switch OLED, etc.), puedo darte instrucciones más detalladas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Andrés
+
+¡Hola, Andrés! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Elige el tipo de conexión
+*   **Wi-Fi (Inalámbrico):** Es lo más común y fácil. Solo necesitas estar cerca del router.
+*   **Cable Ethernet (Con cable):** Es más estable y rápido, ideal para juegos online competitivos. Conectas un cable de red directamente desde tu router a la consola.
+
+---
+
+### 2. Pasos generales (para PlayStation, Xbox y Nintendo Switch)
+
+1.  **Enciende tu consola** y ve al menú principal.
+2.  Busca la sección **"Ajustes"** o **"Configuración"** (suele ser un icono de engranaje ⚙️).
+3.  Entra en **"Red"** o **"Conexión a Internet"**.
+4.  Selecciona **"Configurar conexión a Internet"** o **"Buscar redes"**.
+5.  **Si usas Wi-Fi:**
+    *   La consola buscará las redes disponibles.
+    *   Selecciona tu red Wi-Fi (la de tu casa).
+    *   Introduce la **contraseña** de tu Wi-Fi.
+    *   Espera a que diga "Conectado".
+6.  **Si usas Cable Ethernet:**
+    *   Conecta el cable a la consola y al router.
+    *   En la opción de red, selecciona **"Conexión por cable"** o **"Ethernet"**.
+    *   La consola debería conectarse automáticamente.
+
+---
+
+### 3. Consejos por consola
+
+*   **PlayStation (PS4/PS5):**
+    *   Ve a *Ajustes > Red > Configurar conexión a Internet*.
+    *   Puedes hacer una "Prueba de conexión" para ver la velocidad y si hay errores NAT (importante para jugar online).
+
+*   **Xbox (One/Series X|S):**
+    *   Ve a *Configuración > General > Red*.
+    *   Selecciona "Configurar red inalámbrica" o "Configurar red con cable".
+    *   Xbox suele detectar la red automáticamente si ya has conectado otros dispositivos de Microsoft.
+
+*   **Nintendo Switch:**
+    *   Ve a *Ajustes del sistema > Internet > Configuración de Internet*.
+    *   Elige "Buscar redes".
+    *   Selecciona tu red y pon la contraseña.
+    *   *Nota:* La Switch tiene un modo portátil y uno docked; la conexión se guarda por red, así que si cambias de lugar, tendrás que volver a seleccionar la red.
+
+---
+
+### 4. Solución de problemas comunes
+
+*   **No encuentra la red:** Asegúrate de que tu router esté encendido y cerca. Reinicia tanto el router como la consola.
+*   **Conexión lenta o inestable:**
+    *   Usa un cable Ethernet si es posible.
+    *   Aleja la consola de microondas, teléfonos inalámbricos u otros dispositivos que interfieran con el Wi-Fi.
+    *   Si usas Wi-Fi 5GHz, es más rápido pero tiene menos alcance que el 2.4GHz.
+*   **Error de NAT (en juegos online):** Si ves "NAT Estricto" o "Tipo 3", puede que necesites abrir puertos en tu router o activar el "UPnP" en la configuración de tu router.
+
+¿Qué consola tienes exactamente? Si me dices el modelo, puedo darte instrucciones más precisas. 😊🎮
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Claudio
+
+¡Hola, Claudio! Conectar tu consola a internet es un proceso sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, y luego algunos detalles específicos:
+
+### 📶 Método 1: Conexión por Wi-Fi (Inalámbrica)
+Este es el método más común y fácil.
+
+1. **Enciende tu consola** y ve al **Menú de Configuración** o **Ajustes**.
+2. Busca la opción de **Red** o **Internet**.
+3. Selecciona **Configurar conexión a Internet** o **Buscar redes Wi-Fi**.
+4. La consola escaneará las redes disponibles. Selecciona la tuya (el nombre de tu Wi-Fi).
+5. Introduce la **contraseña** de tu red Wi-Fi.
+6. Haz clic en **Conectar** o **Confirmar**.
+7. Espera unos segundos. Si todo sale bien, verás un mensaje de "Conexión exitosa".
+
+### 🔌 Método 2: Conexión por Cable Ethernet (Más estable)
+Si quieres una conexión más rápida y estable (ideal para juegos online o descargas grandes):
+
+1. Conecta un **cable Ethernet** (RJ45) desde tu router/módem hasta el puerto de red de tu consola.
+2. En la configuración de red de la consola, selecciona **Conexión por cable** o **Ethernet**.
+3. La consola debería conectarse automáticamente.
+
+---
+
+### 🎮 Instrucciones específicas por consola:
+
+#### **PlayStation (PS4 / PS5)**
+- Ve a **Configuración** > **Red** > **Configurar conexión a Internet**.
+- Elige **Usar Wi-Fi** o **Usar cable Ethernet**.
+- Sigue los pasos en pantalla.
+
+#### **Xbox (Series X/S / One)**
+- Presiona el botón **Xbox** en el control > **Perfil y sistema** > **Configuración**.
+- Ve a **General** > **Redes**.
+- Selecciona **Configurar redes inalámbricas** o **Configurar redes con cable**.
+
+#### **Nintendo Switch**
+- Ve a **Configuración del sistema** (el icono del engranaje).
+- Baja hasta **Internet** > **Configuración de Internet**.
+- Selecciona tu red Wi-Fi e introduce la contraseña.
+
+---
+
+### ✅ Consejos útiles:
+- **Verifica la contraseña**: Asegúrate de que la contraseña del Wi-Fi sea correcta (mayúsculas, minúsculas y números).
+- **Distancia al router**: Si usas Wi-Fi, intenta que la consola esté cerca del router para mejor señal.
+- **Prueba de conexión**: Después de conectar, la consola suele hacer una prueba automática. Si falla, reinicia el router y la consola.
+
+¿Qué tipo de consola tienes? Si me lo dices, puedo darte instrucciones más detalladas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Alejandro
+
+¡Hola, Alejandro! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Elige el tipo de conexión
+*   **Wi-Fi (Inalámbrico):** Es la opción más común y fácil. Solo necesitas estar cerca de tu router.
+*   **Cable Ethernet (Con cable):** Es la opción más estable y rápida, ideal para juegos competitivos online. Requiere un cable de red (RJ45) que conectes desde la consola hasta el router.
+
+---
+
+### 2. Pasos generales para conectar por Wi-Fi
+
+1.  **Enciende tu consola** y ve al menú principal.
+2.  Busca la sección de **Ajustes** o **Configuración** (suele tener un icono de engranaje ⚙️).
+3.  Entra en **Red** o **Conexión a Internet**.
+4.  Selecciona **Configurar conexión a Internet** o **Buscar redes**.
+5.  Tu consola escaneará las redes disponibles. Selecciona la tuya (el nombre de tu Wi-Fi).
+6.  Introduce la **contraseña** de tu red Wi-Fi.
+7.  Espera unos segundos a que se verifique la conexión. Si todo sale bien, verás un mensaje de "Conexión exitosa".
+
+---
+
+### 3. Pasos específicos por consola
+
+#### 🎮 PlayStation (PS4 / PS5)
+*   Ve a **Ajustes** > **Red** > **Configurar conexión a Internet**.
+*   Elige **Usar Wi-Fi** o **Usar cable Ethernet**.
+*   Sigue las instrucciones en pantalla.
+
+#### 🟢 Xbox (Series X/S / One)
+*   Ve a **Configuración** > **General** > **Red**.
+*   Selecciona **Configurar red inalámbrica** o **Configurar red con cable**.
+*   Elige tu red y introduce la contraseña.
+
+#### 🔴 Nintendo Switch
+*   Ve a **Ajustes del sistema** (el icono de la rueda dentada en el menú principal).
+*   Baja hasta encontrar **Internet** > **Configuración de Internet**.
+*   Selecciona **Buscar redes** y elige la tuya.
+*   Introduce la contraseña.
+
+---
+
+### 4. Solución de problemas comunes
+*   **Contraseña incorrecta:** Asegúrate de escribir bien la contraseña (las mayúsculas y minúsculas importan).
+*   **Router reiniciado:** Si no conecta, prueba de apagar y encender tu router de internet.
+*   **Distancia:** Si la señal es débil, acerca la consola al router o usa un cable Ethernet.
+*   **Prueba de conexión:** Después de conectar, ejecuta la "Prueba de conexión" que ofrecen las consolas para verificar la velocidad y el estado NAT (importante para jugar online).
+
+¿Tienes algún modelo específico de consola? Si me dices cuál es, puedo darte instrucciones más detalladas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Pablo
+
+¡Hola, Pablo! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, junto con las opciones más comunes:
+
+### Opción 1: Conexión por Wi-Fi (Inalámbrica)
+Esta es la forma más común y cómoda.
+
+1. **Enciende tu consola** y ve al **Menú de Configuración** o **Ajustes**.
+2. Busca la sección de **Red** o **Conexión a Internet**.
+3. Selecciona **"Configurar conexión a Internet"** o **"Buscar redes Wi-Fi"**.
+4. La consola escaneará las redes disponibles. Selecciona la de tu hogar.
+5. Introduce la **contraseña de tu Wi-Fi** (asegúrate de que sea la correcta, ya que distingue entre mayúsculas y minúsculas).
+6. Confirma la conexión. La consola probará la conexión y te indicará si está conectada correctamente.
+
+### Opción 2: Conexión por Cable Ethernet (Con cable)
+Esta opción es más estable y rápida, ideal para juegos online competitivos o descargas grandes.
+
+1. Necesitas un **cable Ethernet (LAN)**.
+2. Conecta un extremo del cable al **puerto LAN de tu consola** (generalmente está en la parte trasera).
+3. Conecta el otro extremo a un puerto libre de tu **router o módem**.
+4. En la configuración de red de tu consola, selecciona **"Conexión cableada"** o **"Ethernet"**.
+5. La consola debería detectar la conexión automáticamente.
+
+---
+
+### Pasos específicos por consola:
+
+#### 🎮 PlayStation (PS4 / PS5)
+1. Ve a **Configuración** (el icono de engranaje).
+2. Selecciona **Red** > **Configurar conexión a Internet**.
+3. Elige **Usar Wi-Fi** o **Usar cable Ethernet**.
+4. Sigue las instrucciones en pantalla.
+
+#### 🟢 Xbox (Series X/S / One)
+1. Presiona el botón **Xbox** en el mando para abrir el menú guía.
+2. Ve a **Perfil y sistema** > **Configuración** > **General** > **Configuración de red**.
+3. Selecciona **Configuración básica** o **Configuración avanzada**.
+4. Elige **Inalámbrico** o **Cableado** y sigue los pasos.
+
+#### 🔴 Nintendo Switch
+1. Ve a **Configuración** (el icono de engranaje en el menú principal).
+2. Selecciona **Internet** > **Configuración de Internet**.
+3. Busca tu red Wi-Fi, selecciónala e introduce la contraseña.
+4. Haz clic en **Conectar**.
+
+---
+
+### 💡 Consejos útiles:
+- **Reinicia el router**: Si no te conecta, prueba de apagar y encender tu router de internet.
+- **Distancia**: Si usas Wi-Fi, asegúrate de que la consola no esté muy lejos del router o detrás de muchas paredes.
+- **Prueba de conexión**: Después de conectar, la consola suele hacer una prueba automática. Si falla, revisa que la contraseña sea correcta o que tu plan de internet esté activo.
+
+¿Qué consola tienes exactamente? Si me lo dices, puedo darte instrucciones aún más precisas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Héctor
+
+¡Hola Héctor! Conectar tu consola a internet es un proceso sencillo, pero los pasos exactos dependen del modelo de consola que tengas. Aquí te dejo una guía general para las consolas más comunes:
+
+### 🎮 **PlayStation (PS4 / PS5)**
+1. Ve a **Configuración** (el ícono de engranaje).
+2. Selecciona **Red** o **Internet**.
+3. Elige **Configurar conexión a Internet**.
+4. Selecciona:
+   - **Conexión por cable Ethernet**: Si tienes un cable de red, conéctalo directamente a la consola y al router.
+   - **Conexión inalámbrica (Wi-Fi)**: Selecciona tu red Wi-Fi, ingresa la contraseña y confirma.
+5. Haz una **prueba de conexión** para verificar que todo funcione.
+
+### 🟢 **Xbox (One / Series S / Series X)**
+1. Presiona el botón **Xbox** en el control y ve a **Configuración** (ícono de engranaje).
+2. Selecciona **General** > **Red**.
+3. Elige **Configurar red inalámbrica** (para Wi-Fi) o **Configurar red con cable** (si usas Ethernet).
+4. Selecciona tu red Wi-Fi, ingresa la contraseña y guarda.
+5. Verifica la conexión en la misma pantalla de red.
+
+### 🍄 **Nintendo Switch**
+1. Ve a **Configuración** (ícono de engranaje en la pantalla principal).
+2. Selecciona **Internet** > **Configurar conexión a Internet**.
+3. Elige tu red Wi-Fi y ingresa la contraseña.
+4. Haz una **prueba de conexión** para asegurarte de que está bien conectada.
+
+### 💡 **Consejos generales:**
+- **Cable Ethernet**: Si es posible, usa un cable de red para mayor estabilidad y menor latencia (ideal para juegos online).
+- **Contraseña Wi-Fi**: Asegúrate de ingresarla correctamente (mayúsculas, minúsculas y símbolos).
+- **Reiniciar el router**: Si no te conecta, prueba reiniciando tu router/modem.
+
+¿Qué consola tienes exactamente? Así puedo darte instrucciones más específicas si lo necesitas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Mauricio
+
+¡Hola, Mauricio! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Elige el tipo de conexión
+*   **Wi-Fi (Inalámbrico):** Es la opción más común y fácil. Solo necesitas estar cerca de tu router.
+*   **Cable Ethernet (Con cable):** Es la opción más estable y rápida, ideal para juegos competitivos online. Conectas un cable de red directamente desde tu router a la consola.
+
+---
+
+### 2. Pasos generales (para PlayStation, Xbox y Nintendo Switch)
+
+1.  **Enciende tu consola** y ve al menú principal.
+2.  Busca la sección de **"Ajustes"** o **"Configuración"** (suele tener un icono de engranaje ⚙️).
+3.  Dentro de Ajustes, busca **"Red"** o **"Conexión a Internet"**.
+4.  Selecciona **"Configurar conexión a Internet"** o **"Buscar redes"**.
+5.  **Si usas Wi-Fi:**
+    *   La consola buscará las redes disponibles.
+    *   Selecciona el nombre de tu red Wi-Fi (SSID).
+    *   Introduce la contraseña de tu Wi-Fi.
+    *   Espera a que diga "Conectado".
+6.  **Si usas Cable Ethernet:**
+    *   Conecta el cable a la consola y al router.
+    *   En la opción de conexión, selecciona **"Conexión por cable"** o **"Ethernet"**.
+    *   La consola debería conectarse automáticamente.
+
+---
+
+### 3. Consejos por consola
+
+#### 🎮 PlayStation (PS4 / PS5)
+*   Ve a **Ajustes** > **Red** > **Configurar conexión a Internet**.
+*   Si tienes problemas, prueba la opción **"Probar conexión a Internet"** para ver si hay errores.
+*   En PS5, también puedes activar el modo "Ahorro de energía" para la red si no la usas mucho, pero para juegos online es mejor dejarla activa.
+
+#### 🟢 Xbox (One / Series X|S)
+*   Ve a **Configuración** > **General** > **Red**.
+*   Selecciona **"Configurar red inalámbrica"** o **"Configurar red con cable"**.
+*   Xbox tiene una herramienta útil llamada **"Solucionar problemas de red"** que puede ayudarte si la conexión es lenta.
+
+#### 🟠 Nintendo Switch
+*   Ve a **Ajustes del sistema** (el icono de la tuerca) > **Internet** > **Configuración de Internet**.
+*   Selecciona **"Buscar redes"**.
+*   Elige tu red e introduce la contraseña.
+*   *Nota:* La Switch tiene un modo "Ahorro de energía" para la red que puedes activar si no la usas durante mucho tiempo.
+
+---
+
+### 4. Solución de problemas comunes
+*   **Contraseña incorrecta:** Asegúrate de escribir bien la contraseña de tu Wi-Fi (las mayúsculas y minúsculas importan).
+*   **Router reiniciado:** Si no conecta, prueba de apagar y encender tu router de internet.
+*   **Distancia:** Si usas Wi-Fi, asegúrate de que la consola no esté muy lejos del router o detrás de muchas paredes.
+*   **Actualizaciones:** A veces, la consola necesita una actualización de sistema para mejorar la conexión.
+
+¿Qué consola tienes exactamente? Si me dices el modelo, puedo darte instrucciones más detalladas. 😊
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Felipe
+
+¡Hola, Felipe! Conectar tu consola a internet es un proceso bastante sencillo, pero los pasos exactos pueden variar ligeramente dependiendo del modelo que tengas (PlayStation, Xbox o Nintendo Switch).
+
+Aquí te dejo una guía general que funciona para la mayoría de las consolas modernas, así como algunos consejos específicos:
+
+### 1. Elige el tipo de conexión
+*   **Wi-Fi (Inalámbrico):** Es la opción más común y fácil. Solo necesitas estar cerca de tu router.
+*   **Cable Ethernet (Con cable):** Es la opción más estable y rápida, ideal para juegos competitivos online. Necesitas un cable de red (RJ45) y un puerto libre en tu router.
+
+---
+
+### 2. Pasos generales (para PlayStation, Xbox y Nintendo Switch)
+
+1.  **Enciende tu consola** y ve al **Menú de Configuración** o **Ajustes**.
+2.  Busca la sección llamada **"Red"**, **"Internet"** o **"Conexión a Internet"**.
+3.  Selecciona **"Configurar conexión a Internet"** o **"Buscar redes"**.
+4.  **Si usas Wi-Fi:**
+    *   La consola buscará las redes disponibles.
+    *   Selecciona el nombre de tu red Wi-Fi (SSID).
+    *   Ingresa la **contraseña** de tu Wi-Fi.
+    *   Espera a que la consola se conecte y realice una prueba de conexión.
+5.  **Si usas Cable Ethernet:**
+    *   Conecta un extremo del cable al puerto de red de tu consola y el otro al router.
+    *   En la configuración de red, selecciona **"Conexión por cable"** o **"Ethernet"**.
+    *   La consola debería detectar la conexión automáticamente.
+
+---
+
+### 3. Consejos por consola
+
+*   **PlayStation (PS4/PS5):**
+    *   Ve a *Configuración > Red > Conectar a Internet*.
+    *   Si tienes problemas, prueba la opción "Configuración rápida" primero. Si no funciona, usa "Configuración personalizada" para ajustar DNS si es necesario.
+
+*   **Xbox (One/Series X|S):**
+    *   Ve a *Configuración > General > Red > Estado de la red*.
+    *   Selecciona "Configurar red inalámbrica" o "Configurar red con cable".
+    *   Xbox suele tener una herramienta de diagnóstico muy útil si la conexión falla.
+
+*   **Nintendo Switch:**
+    *   Ve a *Configuración de sistema > Internet > Configuración de Internet*.
+    *   Elige "Buscar redes".
+    *   **Nota:** La Switch tiene un modo "Portátil" y "TV". Asegúrate de que la señal Wi-Fi sea fuerte, ya que su antena no es tan potente como la de otras consolas.
+
+---
+
+### 4. Solución de problemas comunes
+
+*   **Verifica la contraseña:** Asegúrate de que la contraseña del Wi-Fi sea correcta (mayúsculas/minúsculas importan).
+*   **Reinicia el router:** Apaga tu router, espera 10 segundos y enciéndelo de nuevo. Esto soluciona muchos problemas.
+*   **Distancia:** Si usas Wi-Fi, acerca la consola al router o elimina obstáculos (paredes gruesas, metales).
+*   **Actualizaciones:** Asegúrate de que tu consola tenga el sistema operativo actualizado, ya que a veces las actualizaciones mejoran la compatibilidad con redes.
+
+Si me dices **qué consola tienes exactamente** (por ejemplo: PS5, Xbox Series S, Nintendo Switch OLED, etc.), puedo darte instrucciones más detalladas paso a paso. 😊
+

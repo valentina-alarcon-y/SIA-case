@@ -1,0 +1,1355 @@
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Rodrigo
+
+¡Hola, Rodrigo! Es un placer ayudarte. Crear tu propio agente de IA es un proyecto totalmente viable hoy en día, incluso si no eres experto en programación. Te dejo una guía estructurada, práctica y actualizada para que lo construyas paso a paso.
+
+---
+
+### 🔹 Paso 1: Define el propósito y los límites
+Antes de escribir una línea de código, aclara:
+- **Qué debe hacer:** ¿Responder preguntas? ¿Automatizar flujos? ¿Analizar documentos? ¿Interactuar con APIs?
+- **Quién lo usará:** Tú, tu equipo, clientes, público general.
+- **Qué NO debe hacer:** Define restricciones claras (ej: no dar consejos médicos/financieros, no inventar datos).
+- **Métricas de éxito:** Velocidad de respuesta, precisión, tasa de satisfacción, costo por interacción.
+
+💡 *Consejo:* Empieza con un alcance estrecho. Un agente que hace una cosa bien es mejor que uno que intenta hacer todo mal.
+
+---
+
+### 🔹 Paso 2: Elige la arquitectura y herramientas
+Un agente moderno combina: **modelo de lenguaje + memoria + herramientas + lógica de decisión**.
+
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Modelo base** | OpenAI (GPT-4o), Anthropic (Claude 3.5), Meta (Llama 3), o modelos open-source en Hugging Face |
+| **Framework de agentes** | LangChain, LlamaIndex, CrewAI, AutoGen, Microsoft Semantic Kernel |
+| **Memoria/Conocimiento** | Bases vectoriales: ChromaDB (local), Pinecone, Weaviate, Qdrant |
+| **Herramientas** | Búsqueda web, calculadoras, APIs, bases de datos, Slack, Gmail, etc. |
+| **Lenguaje/Entorno** | Python + `venv` o `conda`. IDE: VS Code o Jupyter |
+
+---
+
+### 🔹 Paso 3: Prepara el conocimiento (si aplica)
+Si tu agente debe responder con información específica (tu empresa, un manual, FAQs, etc.):
+1. Recopila documentos (PDF, TXT, CSV, páginas web).
+2. Limpia y divide el texto en fragmentos (`chunking`, ~300-500 palabras).
+3. Genera `embeddings` (vectores numéricos) con un modelo como `text-embedding-3-small` o `nomic-embed-text`.
+4. Almacénalos en una base de datos vectorial.
+✅ Esto se llama **RAG (Retrieval-Augmented Generation)** y evita que el modelo alucine o necesite reentrenarse.
+
+---
+
+### 🔹 Paso 4: Estructura básica del agente (Python)
+Aquí tienes el esqueleto funcional que usarás:
+
+```python
+# 1. Instalación
+# pip install langchain langchain-openai langchain-community chromadb
+
+from langchain_openai import ChatOpenAI, OpenAIEmbeddings
+from langchain_chroma import Chroma
+from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain.document_loaders import PyPDFLoader
+from langchain.chains import RetrievalQA
+
+# 2. Cargar y procesar documentos
+loader = PyPDFLoader("tu_archivo.pdf")
+docs = loader.load()
+splitter = RecursiveCharacterTextSplitter(chunk_size=400, chunk_overlap=50)
+chunks = splitter.split_documents(docs)
+
+# 3. Crear base vectorial
+vectorstore = Chroma.from_documents(chunks, OpenAIEmbeddings())
+retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
+
+# 4. Configurar modelo y cadena
+llm = ChatOpenAI(model="gpt-4o", temperature=0.2)
+qa_chain = RetrievalQA.from_chain_type(llm=llm, retriever=retriever)
+
+# 5. Probar
+respuesta = qa_chain.invoke({"query": "¿Cuál es la política de devoluciones?"})
+print(respuesta["result"])
+```
+🔑 *Nota:* Reemplaza `OPENAI_API_KEY` en tu entorno. Si prefieres modelos locales o gratuitos, te ayudo a adaptarlo.
+
+---
+
+### 🔹 Paso 5: Prueba, evalúa y ajusta
+- **Casos de prueba:** Crea 20-30 preguntas reales con respuestas esperadas.
+- **Métricas clave:** Precisión, alucinaciones, latencia, costo.
+- **Herramientas de evaluación:** LangSmith, DeepEval, RAGAS.
+- **Ajustes comunes:** 
+  - Cambiar `temperature` (0.0-0.3 para respuestas precisas)
+  - Modificar tamaño de `chunks` o umbral de similitud
+  - Refinar el `system prompt` con instrucciones claras
+
+---
+
+### 🔹 Paso 6: Despliega y escala
+| Opción | Cuándo usarla |
+|--------|---------------|
+| **Streamlit / Gradio** | Prototipos rápidos con interfaz web |
+| **FastAPI + Docker** | Producción, APIs escalables |
+| **Vercel / Render / Railway** | Hosting sencillo para apps web |
+| **LangChain Cloud / CrewAI Studio** | Entornos gestionados con monitoreo |
+
+✅ Configura: autenticación, rate limiting, logging, y caché para reducir costos.
+
+---
+
+### 🔹 Paso 7: Monitoreo y mejora continua
+- Registra interacciones (sin datos sensibles).
+- Analiza errores recurrentes y actualiza prompts/datos.
+- Implementa un sistema de feedback (👍/👎) para entrenar iteraciones futuras.
+- Revisa costos mensuales y optimiza con modelos más pequeños o caché inteligente.
+
+---
+
+### 🛡️ Consideraciones éticas y de seguridad
+- No almacenes datos personales sin consentimiento explícito.
+- Valida y sanitiza entradas para evitar *prompt injection*.
+- Define límites claros en el `system prompt`.
+- Cumple con regulaciones locales (GDPR, LGPD, etc.) si manejas datos de usuarios.
+
+---
+
+### 🧭 ¿Cómo seguimos, Rodrigo?
+Para darte el **código exacto, la arquitectura recomendada y un plan de 2-4 semanas**, respóndeme:
+1. ¿Para qué caso de uso específico quieres el agente? (ej: atención al cliente, análisis de contratos, asistente personal, automatización de marketing...)
+2. ¿Tienes experiencia en Python o prefieres herramientas sin código/bajo código?
+3. ¿Quieres usar modelos en la nube (OpenAI/Anthropic) o ejecutar todo localmente?
+
+Con eso, te preparo un paquete listo para copiar, pegar y ejecutar. ¡Estoy aquí para acompañarte en cada iteración! 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Marcelo
+
+¡Hola, Marcelo! Es un placer ayudarte. Crear tu propio agente de IA es un proyecto totalmente viable hoy en día, incluso si no tienes un equipo de ingeniería. A continuación, te dejo una guía práctica, actualizada y estructurada para que lo hagas paso a paso.
+
+---
+### 🔹 Paso 1: Define el propósito y el alcance
+Antes de escribir código, aclara:
+- **Función principal:** ¿Responder preguntas? Automatizar flujos? Analizar documentos? Tomar decisiones?
+- **Usuario final:** ¿Tú, clientes, empleados?
+- **Límites claros:** Qué NO debe hacer, qué temas debe evitar, cómo debe comportarse ante dudas.
+- **Métricas de éxito:** Precisión, tiempo de respuesta, tasa de resolución, satisfacción del usuario.
+
+💡 *Consejo:* Empieza con un alcance estrecho. Un agente que hace bien una cosa es mejor que uno que intenta hacer todo y falla.
+
+---
+### 🔹 Paso 2: Elige la arquitectura y las herramientas
+Los agentes modernos se construyen sobre pilares modulares. Aquí tienes las opciones más usadas en 2024/2025:
+
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Framework de agentes** | LangChain, LlamaIndex, CrewAI, AutoGen, Microsoft Semantic Kernel |
+| **Modelo base (LLM)** | OpenAI (GPT-4o), Anthropic (Claude 3.5), Meta (Llama 3.1/3.2), Mistral, o locales vía Ollama |
+| **Backend** | Python + FastAPI o Flask |
+| **Base vectorial (para RAG)** | ChromaDB (local), Qdrant, Weaviate, Pinecone, Milvus |
+| **Interfaz** | Streamlit, Gradio, o integración con WhatsApp/Telegram/Slack vía APIs |
+| **Evaluación & Debug** | LangSmith, DeepEval, Arize Phoenix, Promptfoo |
+
+🔧 *Recomendación inicial:* Python + LangChain/LlamaIndex + GPT-4o o Llama 3 (vía Ollama si prefieres privacidad/costo cero) + ChromaDB.
+
+---
+### 🔹 Paso 3: Prepara el conocimiento (RAG)
+Si tu agente debe responder sobre información específica (manuales, FAQs, datos internos), usa **RAG** (Retrieval-Augmented Generation):
+1. Recopila y limpia tus documentos (PDF, TXT, CSV, web).
+2. Divídelos en fragmentos (`chunking`, típicamente 300-800 tokens con solapamiento).
+3. Genera `embeddings` (vectoriza el texto) con modelos como `text-embedding-3-small` (OpenAI) o `nomic-embed-text` (local).
+4. Almacena los vectores en tu base vectorial.
+5. Configura la búsqueda por similitud para recuperar los fragmentos relevantes antes de llamar al LLM.
+
+---
+### 🔹 Paso 4: Desarrolla el agente (estructura base)
+Un agente típico sigue este flujo:
+`Entrada → Memoria/Contexto → Búsqueda (RAG) → LLM + Herramientas → Validación → Salida`
+
+Ejemplo mínimo funcional con LangChain:
+```python
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain_openai import ChatOpenAI
+from langchain.tools import tool
+from langchain_core.prompts import ChatPromptTemplate
+
+@tool
+def buscar_en_base(query: str) -> str:
+    # Aquí conectarías con tu base vectorial
+    return "Resultado simulado de búsqueda"
+
+llm = ChatOpenAI(model="gpt-4o", temperature=0.2)
+tools = [buscar_en_base]
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil. Usa la herramienta solo si es necesario. Si no sabes, di que no lo sabes."),
+    ("human", "{input}"),
+    ("placeholder", "{agent_scratchpad}")
+])
+
+agent = create_tool_calling_agent(llm, tools, prompt)
+executor = AgentExecutor(agent=agent, tools=tools, verbose=True, handle_parsing_errors=True)
+
+print(executor.invoke({"input": "¿Cómo configuro el agente?"}))
+```
+📌 *Nota:* Este código requiere `pip install langchain langchain-openai` y tu clave API en `OPENAI_API_KEY`.
+
+---
+### 🔹 Paso 5: Prueba, evalúa y ajusta
+- **Pruebas manuales:** Conversaciones variadas, casos borde, preguntas fuera de alcance.
+- **Evaluación automática:** Usa `DeepEval` o `LangSmith` para medir precisión, alucinaciones y latencia.
+- **Ajustes clave:**
+  - `temperature`: 0.1-0.3 para respuestas deterministas.
+  - `chunk_size` y `similarity_threshold` en RAG.
+  - Prompts del sistema: sé explícito con roles, límites y formato de salida.
+  - Añade memoria conversacional (`ConversationBufferMemory` o `Zep`).
+
+---
+### 🔹 Paso 6: Despliega y monitorea
+- **Opciones de hosting:** Render, Vercel, Railway, AWS/GCP, o Docker en un VPS.
+- **Seguridad básica:** Variables de entorno, rate limiting, validación de entrada, autenticación si es público.
+- **Monitoreo:** Logs estructurados, métricas de uso, alertas de errores, tracking de costos de API.
+- **Versionado:** Guarda prompts, embeddings y configuraciones en Git. Usa entornos `dev/staging/prod`.
+
+---
+### 🔹 Paso 7: Mantén y mejora
+- Actualiza embeddings y documentos periódicamente.
+- Recopila feedback real para ajustar prompts o hacer `fine-tuning` ligero.
+- Optimiza costos: cachea respuestas frecuentes, usa modelos más pequeños para tareas simples, implementa routing de modelos.
+- Documenta cambios y mantén un changelog.
+
+---
+### ⚠️ Consideraciones éticas y legales
+- **Privacidad:** No envíes datos personales o sensibles sin anonimizar o cifrar.
+- **Transparencia:** Indica claramente que es un agente de IA y sus límites.
+- **Sesgos:** Evalúa con datos diversos; añade filtros de seguridad si es necesario.
+- **Cumplimiento:** Revisa GDPR, LGPD o la normativa de tu país si manejas datos de usuarios.
+
+---
+### 📚 Recursos recomendados
+- 📘 Documentación oficial: [LangChain](https://python.langchain.com), [LlamaIndex](https://docs.llamaindex.ai), [Ollama](https://ollama.com)
+- 🎓 Cursos: DeepLearning.AI "AI Agents", Hugging Face "LLM Agents"
+- 🧪 Evaluación: [DeepEval](https://docs.confident-ai.com), [LangSmith](https://smith.langchain.com)
+- 💬 Comunidades: Discord de LangChain, Reddit r/LocalLLaMA, GitHub repositorios oficiales
+
+---
+Marcelo, para darte el siguiente paso concreto, cuéntame:
+1. ¿Qué tipo de agente quieres crear? (ej: soporte técnico, asistente de ventas, analista de documentos, automatizador de tareas, etc.)
+2. ¿Prefieres usar modelos en la nube (OpenAI/Anthropic) o locales/gratuitos?
+3. ¿Tienes experiencia con Python o prefieres una solución más visual/no-code?
+
+Con eso, te preparo un ejemplo de código a medida, la arquitectura exacta y te ayudo a evitar los errores más comunes en tu caso específico. ¿Por dónde empezamos? 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Daniel
+
+¡Hola, Daniel! Es un placer ayudarte. Crear tu propio agente de IA es un proyecto totalmente viable hoy en día, incluso si no eres experto en machine learning. Un **agente de IA** no es solo un chatbot: es un sistema que puede **razonar, usar herramientas, recordar contexto y actuar de forma autónoma** dentro de límites definidos.
+
+Te dejo una guía estructurada en 5 fases, con pasos concretos, herramientas recomendadas y buenas prácticas. Al final, te haré unas preguntas para personalizar el siguiente paso.
+
+---
+### 🔹 FASE 1: Define el propósito y los límites
+1. **Objetivo claro**: ¿Qué problema resuelve? (ej: automatizar respuestas de soporte, analizar documentos, interactuar con APIs, asistir en programación).
+2. **Alcance y restricciones**: 
+   - ¿Qué NO debe hacer? (ej: no dar consejos médicos, no acceder a datos personales sin permiso).
+   - ¿Qué fuentes de información puede usar? (web, bases de datos internas, archivos locales).
+3. **Métricas de éxito**: precisión, tiempo de respuesta, tasa de resolución, satisfacción del usuario.
+4. **Nivel de autonomía**: ¿Solo responde? ¿Toma decisiones? ¿Ejecuta acciones en otros sistemas?
+
+---
+### 🔹 FASE 2: Elige la arquitectura y herramientas
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Motor LLM** | OpenAI (GPT-4o), Anthropic (Claude), Meta (Llama 3), Mistral, o modelos open-source locales (Ollama + Llama 3.1) |
+| **Framework de agentes** | `LangChain` / `LlamaIndex` (flexibles), `CrewAI` / `AutoGen` (multi-agente), `Dify` / `Flowise` / `n8n` (low-code) |
+| **Memoria & Contexto** | Historial de chat + Base de datos vectorial: `Chroma`, `Qdrant`, `Pinecone`, `Weaviate` |
+| **Herramientas (Tools)** | APIs REST, funciones Python/JS, web scraping, calculadoras, acceso a DB, Slack, Gmail, etc. |
+| **Entorno de desarrollo** | Python (recomendado), Node.js, o entornos visuales si prefieres low-code |
+
+💡 *Consejo*: Si es tu primer agente, empieza con **LangChain + un LLM en la nube + Chroma (local)** o **Dify** si prefieres interfaz visual.
+
+---
+### 🔹 FASE 3: Desarrollo paso a paso
+1. **Configura el entorno**
+   ```bash
+   python -m venv ai-agent
+   source ai-agent/bin/activate  # Linux/Mac
+   pip install langchain langchain-openai langchain-community chromadb python-dotenv
+   ```
+2. **Diseña el flujo del agente**
+   - Entrada del usuario → Búsqueda en contexto/memoria → LLM decide si usa herramienta → Ejecuta → Responde → Guarda en memoria.
+3. **Implementa memoria**
+   - Historial de conversación (short-term)
+   - Base vectorial para documentos o conocimiento persistente (long-term)
+4. **Conecta herramientas**
+   - Define funciones claras con descripción y esquema de entrada/salida.
+   - Ejemplo: `buscar_en_base_datos(query)`, `enviar_email(destino, asunto, cuerpo)`
+5. **Añade seguridad básica**
+   - Validación de entrada (regex, sanitización)
+   - Límites de tokens y rate limiting
+   - Filtros de contenido o moderación (OpenAI Moderation, Llama Guard, etc.)
+   - Nunca expongas claves API en código; usa `.env`
+
+---
+### 🔹 FASE 4: Pruebas y optimización
+1. **Pruebas unitarias del flujo**: verifica que cada herramienta responda como se espera.
+2. **Evaluación con casos reales**: crea un dataset de 20-50 interacciones típicas y mide precisión/latencia.
+3. **Prompt engineering**:
+   - Usa instrucciones claras, ejemplos (few-shot) y estructura de salida (JSON si es necesario).
+   - Evita prompts ambiguos; define rol, límites y formato.
+4. **Monitoreo de errores**: registra fallos de herramientas, timeouts o respuestas fuera de contexto.
+5. **Itera**: ajusta prompts, añade memoria, optimiza búsqueda vectorial o cambia de modelo si es necesario.
+
+---
+### 🔹 FASE 5: Despliegue y mantenimiento
+1. **Empaqueta el agente**
+   - API con `FastAPI` o `Flask`
+   - Frontend simple con `Streamlit`, `Gradio` o `Next.js`
+   - Contenedoriza con `Docker` para reproducibilidad
+2. **Despliega**
+   - Local: para pruebas o uso interno
+   - Cloud: `Render`, `Railway`, `Vercel`, `AWS`, `GCP` o `Azure`
+   - Serverless si el tráfico es intermitente
+3. **Monitoreo y logging**
+   - `LangSmith` (para LangChain), `Arize`, `Prometheus` + `Grafana`, o logs estructurados en JSON
+   - Métricas clave: latencia, costo por interacción, tasa de error, satisfacción
+4. **Mantenimiento continuo**
+   - Actualiza modelos y herramientas
+   - Reentrena o actualiza la base vectorial con nuevo conocimiento
+   - Revisa permisos y auditoría de acciones ejecutadas
+
+---
+### 🛡️ Consideraciones éticas y de seguridad
+- **Privacidad**: no almacenes datos sensibles sin consentimiento; encripta en tránsito y en reposo.
+- **Transparencia**: indica claramente que es un agente de IA y sus límites.
+- **Prevención de abusos**: rate limiting, moderación de salida, validación de acciones críticas.
+- **Sesgos y precisión**: valida respuestas críticas con supervisión humana; documenta fuentes.
+
+---
+### 🚀 Próximos pasos para ti, Daniel
+Para darte un **template de código listo para usar**, una **arquitectura específica** o un **plan de trabajo personalizado**, necesito saber:
+1. ¿Tienes experiencia en programación? ¿Qué lenguaje prefieres (Python, JS, etc.)?
+2. ¿El agente será para uso personal, interno en una empresa o público?
+3. ¿Qué tipo de tareas debe realizar? (ej: leer PDFs, interactuar con WhatsApp, consultar una base de datos, automatizar reportes, etc.)
+4. ¿Prefieres código desde cero o una plataforma low-code/no-code?
+
+Responde con esos detalles y te entrego:
+✅ Un repositorio base con estructura lista  
+✅ Código mínimo funcional para tu caso  
+✅ Guía de despliegue paso a paso  
+✅ Checklist de seguridad y evaluación  
+
+¡Estoy aquí para acompañarte en cada fase, Daniel! 🛠️🤖
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Andrés
+
+¡Hola, Andrés! Crear tu propio agente de inteligencia artificial es un proyecto muy alcanzable hoy en día. Te dejo una guía práctica, actualizada y estructurada para que avances con claridad, desde la idea hasta el despliegue.
+
+---
+
+### 🔹 Paso 1: Define el propósito y los límites
+Antes de escribir código, responde:
+- **¿Qué problema resuelve?** (ej. automatizar respuestas, analizar documentos, controlar dispositivos, asistir en programación)
+- **¿Qué tareas concretas debe ejecutar?** (buscar en web, leer archivos, llamar APIs, ejecutar código, guardar datos)
+- **¿Qué NO debe hacer?** Define restricciones claras por seguridad, ética y costos.
+- **Métrica de éxito:** ¿Cómo sabrás que funciona bien? (precisión, tiempo de respuesta, tasa de errores, costo por interacción)
+
+> 💡 *Consejo:* Empieza con un agente que haga **una sola tarea bien** antes de escalar a multiagente o flujos complejos.
+
+---
+
+### 🔹 Paso 2: Elige la arquitectura y el framework
+Los agentes modernos se construyen sobre frameworks que gestionan el ciclo: `pensar → planificar → ejecutar herramienta → observar → repetir`.
+
+| Framework | Ideal para | Madurez |
+|-----------|------------|---------|
+| **LangGraph** (LangChain) | Control fino, flujos cíclicos, producción | Alta (recomendado por LangChain) |
+| **CrewAI** | Multiagente, roles, colaboración | Alta |
+| **OpenAI Assistants API** | Rápido, sin infraestructura propia | Media (limitado a ecosistema OpenAI) |
+| **AutoGen / Microsoft Semantic Kernel** | Entornos empresariales, .NET/Python | Media-Alta |
+
+> ✅ *Recomendación para empezar:* **LangGraph** o **CrewAI**. Tienen documentación clara, comunidad activa y ejemplos listos.
+
+---
+
+### 🔹 Paso 3: Configura el entorno de desarrollo
+```bash
+# 1. Crea un entorno virtual
+python -m venv agente_ai
+source agente_ai/bin/activate  # En Windows: agente_ai\Scripts\activate
+
+# 2. Instala dependencias base
+pip install langgraph langchain langchain-openai python-dotenv
+
+# 3. Crea un archivo .env
+echo "OPENAI_API_KEY=tu_clave_aqui" > .env
+```
+> 🔐 Nunca subas `.env` a GitHub. Usa `gitignore`.
+
+---
+
+### 🔹 Paso 4: Integra el modelo de lenguaje (LLM)
+El LLM es el "cerebro". Elige según costo, latencia y capacidades:
+- **Comerciales:** `gpt-4o`, `claude-3.5-sonnet`, `gemini-1.5-pro`
+- **Open Source:** `Llama 3.1`, `Mistral Large`, `Qwen 2.5` (vía Ollama, vLLM o Hugging Face)
+
+Ejemplo con LangChain:
+```python
+from langchain_openai import ChatOpenAI
+from dotenv import load_dotenv
+
+load_dotenv()
+llm = ChatOpenAI(model="gpt-4o", temperature=0.2)
+```
+> 📌 `temperature=0.2` para tareas deterministas. `0.7+` solo si necesitas creatividad.
+
+---
+
+### 🔹 Paso 5: Añade memoria y contexto
+Sin memoria, el agente olvida entre interacciones. Tipos comunes:
+- **Conversacional:** `ConversationBufferMemory` (historia reciente)
+- **Vectorial (RAG):** ChromaDB, Pinecone, Qdrant (para documentos)
+- **Persistente:** SQLite, PostgreSQL, Redis (para estado a largo plazo)
+
+Ejemplo rápido:
+```python
+from langchain_core.messages import HumanMessage, AIMessage
+memory = []  # Lista simple para empezar
+```
+En producción, usa `LangGraph` con `StateGraph` para gestionar estado de forma segura.
+
+---
+
+### 🔹 Paso 6: Conecta herramientas (Tools/Functions)
+Las herramientas le dan "manos" al agente. Documenta bien cada una:
+```python
+from langchain_core.tools import tool
+
+@tool
+def buscar_clima(ciudad: str) -> str:
+    """Obtiene la temperatura actual en una ciudad."""
+    # Aquí iría tu llamada a API (ej. OpenWeatherMap)
+    return f"22°C en {ciudad}"
+
+@tool
+def calcular(a: float, b: float, operacion: str) -> str:
+    """Realiza operaciones matemáticas básicas."""
+    ops = {"suma": a+b, "resta": a-b, "multiplicacion": a*b}
+    return str(ops[operacion])
+```
+> ⚠️ El LLM solo usará herramientas si la descripción es clara y los parámetros están tipados.
+
+---
+
+### 🔹 Paso 7: Implementa el ciclo de razonamiento
+Los frameworks modernos usan patrones como **ReAct** o **Plan-and-Execute**. Con LangGraph:
+```python
+from langgraph.prebuilt import create_react_agent
+
+tools = [buscar_clima, calcular]
+agent = create_react_agent(llm, tools)
+
+# Ejecución
+result = agent.invoke({
+    "messages": [{"role": "user", "content": "¿Cuánto es 15°C en Fahrenheit y qué clima hace en Madrid?"}]
+})
+print(result["messages"][-1].content)
+```
+> 🔁 El agente decidirá automáticamente cuándo llamar a cada herramienta, en qué orden y cuándo detenerse.
+
+---
+
+### 🔹 Paso 8: Prueba, evalúa y ajusta
+- **Crea un dataset de pruebas** con casos reales y bordes.
+- **Mide:** latencia, costo, tasa de éxito, alucinaciones.
+- **Herramientas:** LangSmith (trazabilidad), Arize Phoenix, Weights & Biases.
+- **Ajusta:** prompts, límites de iteraciones (`max_iterations=5`), validación de salidas, fallbacks.
+
+> 🛡️ *Regla de oro:* Nunca confíes ciegamente en el LLM. Valida salidas críticas con reglas o modelos secundarios.
+
+---
+
+### 🔹 Paso 9: Despliega y monitorea
+**Backend:** FastAPI o Flask
+```python
+from fastapi import FastAPI
+app = FastAPI()
+
+@app.post("/agent")
+def run_agent(query: str):
+    result = agent.invoke({"messages": [{"role": "user", "content": query}]})
+    return {"response": result["messages"][-1].content}
+```
+**Frontend (opcional):** Streamlit, Gradio o Next.js
+**Infraestructura:** Docker, Render, Railway, AWS Lambda, o Vercel.
+**Monitoreo:** Logs estructurados, métricas de uso, alertas de costos, detección de drift.
+
+---
+
+### 🔹 Paso 10: Mantén, actualiza y escala
+- Actualiza modelos y herramientas periódicamente.
+- Implementa **guardrails**: validación de entrada/salida, rate limiting, filtros de seguridad.
+- Escala con caching, colas (Celery/RabbitMQ) o arquitectura multiagente si el flujo lo requiere.
+- Documenta prompts, decisiones técnicas y límites del agente.
+
+---
+
+### 🧭 Próximos pasos recomendados para ti, Andrés:
+1. Elige un caso de uso concreto (ej. *"Agente que resume artículos y guarda notas en Notion"*).
+2. Sigue el tutorial oficial de [LangGraph](https://langchain-ai.github.io/langgraph/) o [CrewAI](https://docs.crewai.com/).
+3. Sube tu código a GitHub y pide feedback en comunidades (Discord de LangChain, r/LocalLLaMA, GitHub Discussions).
+4. Si quieres, puedo ayudarte a:
+   - Diseñar el prompt inicial y la estructura de herramientas
+   - Generar el código base adaptado a tu caso de uso
+   - Revisar tu arquitectura antes de desplegar
+
+¿Qué tipo de agente te gustaría construir primero? Con eso puedo darte un ejemplo listo para copiar, pegar y ejecutar. 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Claudio
+
+¡Hola, Claudio! Es un placer saludarte. Crear tu propio agente de IA es un proyecto fascinante y totalmente alcanzable hoy en día. A continuación, te dejo una guía práctica, actualizada y estructurada para que puedas construirlo desde cero, sin importar tu nivel técnico inicial.
+
+---
+
+### 🔹 Paso 1: Define el propósito y los límites
+Antes de escribir código, responde:
+- **¿Qué problema resuelve?** (ej: responder dudas de clientes, automatizar reportes, buscar y resumir información)
+- **¿Qué tareas debe hacer de forma autónoma?** (ej: buscar en web, leer archivos, ejecutar código, interactuar con APIs)
+- **¿Qué NO debe hacer?** (establece límites claros para evitar comportamientos no deseados)
+- **Métrica de éxito:** ¿Cómo sabrás que funciona bien? (ej: >90% de respuestas correctas, <2s de latencia, sin errores de seguridad)
+
+💡 *Consejo:* Empieza con un agente de **una sola herramienta**. La complejidad se añade después.
+
+---
+
+### 🔹 Paso 2: Elige tu stack tecnológico
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Lenguaje** | Python (estándar de la industria) |
+| **LLM (cerebro)** | OpenAI (`gpt-4o`), Anthropic (`claude-3.5`), o open-source (`Llama 3`, `Mistral`, `Qwen`) |
+| **Framework** | `LangChain` o `LlamaIndex` (para agentes), `CrewAI`/`AutoGen` (multi-agente) |
+| **Entorno** | Local (VS Code + Python) o Cloud (GitHub Codespaces, Replit) |
+| **Base de datos/memoria** | SQLite (simple), ChromaDB/Weaviate (vectorial), PostgreSQL |
+
+---
+
+### 🔹 Paso 3: Configura el entorno de desarrollo
+```bash
+# 1. Crea un entorno virtual
+python -m venv ai-agent
+source ai-agent/bin/activate  # En Windows: ai-agent\Scripts\activate
+
+# 2. Instala dependencias base
+pip install langchain langchain-openai python-dotenv tiktoken
+
+# 3. Crea un archivo .env para tus claves
+echo "OPENAI_API_KEY=tu_clave_aqui" > .env
+```
+⚠️ Nunca subas `.env` a GitHub. Usa `.gitignore`.
+
+---
+
+### 🔹 Paso 4: Diseña la arquitectura del agente
+Un agente moderno tiene 4 bloques:
+1. **LLM:** Toma decisiones y genera respuestas.
+2. **Memoria:** Corta (contexto de la conversación) y larga (base vectorial o BD).
+3. **Herramientas (Tools):** Funciones Python o APIs que el agente puede invocar.
+4. **Planificador/Router:** Decide qué herramienta usar y en qué orden.
+
+📐 *Dibuja un flujo simple:* `Usuario → Prompt → LLM → ¿Necesita herramienta? → Ejecutar → Respuesta → Guardar en memoria`
+
+---
+
+### 🔹 Paso 5: Implementa el código base (ejemplo mínimo)
+```python
+# main.py
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import tool
+from langchain_core.messages import HumanMessage
+
+load_dotenv()
+
+# 1. Inicializa el LLM
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 2. Define una herramienta simple
+@tool
+def buscar_clima(ciudad: str) -> str:
+    """Busca el clima actual de una ciudad."""
+    # Aquí conectarías una API real (ej: OpenWeatherMap)
+    return f"En {ciudad} hace 22°C y está soleado."
+
+tools = [buscar_clima]
+
+# 3. Crea el agente
+agent = create_tool_calling_agent(llm, tools)
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+# 4. Ejecuta
+response = agent_executor.invoke({"input": "¿Qué clima hace en Madrid?"})
+print(response["output"])
+```
+✅ Este código ya es un agente funcional que decide cuándo usar la herramienta.
+
+---
+
+### 🔹 Paso 6: Conecta herramientas y datos reales
+- **APIs externas:** Usa `requests` o `httpx` dentro de tus `@tool`.
+- **Bases de datos:** Conecta SQLite/PostgreSQL con `SQLDatabase` de LangChain.
+- **Archivos/PDFs:** Usa `langchain.document_loaders` + embedding + ChromaDB.
+- **Web scraping:** `firecrawl`, `scrapegraph`, o `playwright`.
+
+🔒 *Seguridad:* Valida entradas, usa rate limiting, y nunca ejecutes código no verificado en producción.
+
+---
+
+### 🔹 Paso 7: Prueba, evalúa y ajusta
+- **Casos de prueba:** Crea 20-30 prompts representativos.
+- **Métricas:** Exactitud, latencia, consumo de tokens, tasa de fallback.
+- **Herramientas de evaluación:** `LangSmith`, `DeepEval`, o scripts propios.
+- **Ajustes comunes:** 
+  - Mejorar prompts del sistema
+  - Añadir ejemplos (few-shot)
+  - Limitar herramientas innecesarias
+  - Implementar caching de respuestas
+
+---
+
+### 🔹 Paso 8: Despliega y monitorea
+| Opción | Cuándo usarla |
+|--------|---------------|
+| **Local** | Prototipos, datos sensibles |
+| **Render / Railway / Fly.io** | Despliegue rápido y económico |
+| **AWS / GCP / Azure** | Escala, compliance, infra dedicada |
+| **Hugging Face Spaces** | Demo pública con Gradio/Streamlit |
+
+📊 **Monitoreo obligatorio:**
+- Logs estructurados (`logging` + JSON)
+- Tracking de tokens y costos
+- Alertas de errores o latencia > umbral
+- Panel con `LangSmith` o `Arize Phoenix`
+
+---
+
+### 🔹 Paso 9: Itera y escala
+- Añade memoria vectorial para contexto histórico
+- Implementa validación de respuestas (ej: `guardrails` o `outlines`)
+- Considera arquitectura multi-agente si las tareas se vuelven complejas
+- Optimiza costos: usa modelos más pequeños para tareas simples, caching, y compresión de contexto
+
+---
+
+### 📚 Recursos recomendados
+- 📘 Documentación oficial: [LangChain](https://python.langchain.com) | [LlamaIndex](https://docs.llamaindex.ai)
+- 🎓 Cursos: "AI Agents" (DeepLearning.AI), "LangChain Masterclass" (Udemy)
+- 🧪 Plantillas: [LangChain Templates](https://github.com/langchain-ai/langchain/tree/master/templates)
+- 💬 Comunidades: Discord de LangChain, r/LocalLLaMA, HackerNews
+
+---
+
+### ✅ Checklist antes de lanzar
+- [ ] El agente no expone claves ni datos sensibles
+- [ ] Tiene límites de uso y fallback claro
+- [ ] Funciona con prompts mal formados o ambiguos
+- [ ] Los costos de tokens están controlados
+- [ ] Hay un plan de rollback y monitoreo activo
+
+---
+
+Claudio, si me compartes **qué tipo de agente quieres construir** (ej: asistente de soporte, analista de datos, automatizador de tareas, etc.), puedo darte un código base personalizado, la arquitectura exacta y las herramientas específicas que necesitas. 
+
+¿Por dónde te gustaría empezar? 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Alejandro
+
+¡Hola, Alejandro! Es un placer ayudarte. Crear tu propio agente de IA es un proyecto muy alcanzable hoy en día. Te dejo una guía estructurada, práctica y actualizada (2024/2025) para que avances paso a paso, desde la idea hasta un agente funcional y desplegable.
+
+---
+### 🔹 FASE 1: Define el propósito y el alcance
+1. **Objetivo claro**: ¿Qué debe hacer el agente? (ej: responder preguntas técnicas, automatizar reportes, interactuar con APIs, analizar documentos).
+2. **Usuario y contexto**: ¿Quién lo usará? ¿En qué plataforma? (web, móvil, Slack, Discord, CLI).
+3. **Límites y restricciones**: 
+   - Privacidad de datos (¿maneja información sensible?)
+   - Latencia y costo aceptables
+   - Nivel de autonomía (¿solo responde o puede ejecutar acciones?)
+4. **Define 3-5 casos de uso concretos** y métricas de éxito (ej: >90% de respuestas correctas, <2s de respuesta, <$0.01 por interacción).
+
+---
+### 🔹 FASE 2: Elige arquitectura y herramientas
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Framework de agentes** | `LangChain`, `LlamaIndex`, `CrewAI`, `AutoGen`, `Semantic Kernel` |
+| **Modelo de lenguaje (LLM)** | Comercial: `GPT-4o`, `Claude 3.5`, `Gemini 1.5`<br>Open-source/local: `Llama 3`, `Mistral`, `Qwen`, `Phi-3` |
+| **Base de conocimiento** | `Chroma`, `Qdrant`, `Weaviate`, `Pinecone`, `Milvus` |
+| **Herramientas (Tools)** | APIs REST, funciones Python, `DuckDuckGo`, `SerpAPI`, `Pandas`, `SQLAlchemy`, `Playwright` |
+| **Observabilidad** | `LangSmith`, `Arize Phoenix`, `OpenTelemetry`, `Weights & Biases` |
+
+💡 *Consejo*: Si es tu primer agente, empieza con **LangChain + GPT-4o o Llama 3** y **Chroma** (local y gratuito).
+
+---
+### 🔹 FASE 3: Configura el entorno de desarrollo
+```bash
+# 1. Crea un entorno virtual
+python -m venv ai-agent-env
+source ai-agent-env/bin/activate  # Linux/Mac
+# ai-agent-env\Scripts\activate   # Windows
+
+# 2. Instala dependencias base
+pip install langchain langchain-openai langchain-community chromadb python-dotenv pydantic
+
+# 3. Gestiona claves de forma segura
+echo "OPENAI_API_KEY=tu_clave_aqui" > .env
+```
+- Usa **VS Code** o **PyCharm** con extensiones de Python y Git.
+- Inicia un repositorio Git desde el día 1.
+- Documenta versiones de paquetes (`pip freeze > requirements.txt`).
+
+---
+### 🔹 FASE 4: Construye los componentes del agente
+Un agente moderno tiene 4 pilares:
+
+1. **Motor de razonamiento**: LLM + prompt estructurado
+2. **Memoria**: 
+   - Corto plazo: historial de conversación
+   - Largo plazo: base vectorial (RAG)
+3. **Herramientas (Tools)**: funciones que el agente puede invocar
+4. **Planificación**: patrón `ReAct`, `Plan-and-Execute` o `Router`
+
+#### 🧩 Ejemplo mínimo funcional (LangChain)
+```python
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.tools import tool
+from langchain.agents import create_react_agent, AgentExecutor
+from langchain_core.prompts import ChatPromptTemplate
+
+load_dotenv()
+
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+@tool
+def buscar_clima(ciudad: str) -> str:
+    """Obtiene el clima actual de una ciudad."""
+    return f"Soleado, 22°C en {ciudad}"
+
+tools = [buscar_clima]
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil. Usa las herramientas solo cuando sea necesario."),
+    ("human", "{input}"),
+    ("placeholder", "{agent_scratchpad}")
+])
+
+agent = create_react_agent(llm, tools, prompt)
+executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+print(executor.invoke({"input": "¿Qué clima hace en Madrid?"}))
+```
+📌 *Nota*: Este es un esqueleto. En producción añadirás manejo de errores, límites de tokens, y validación de salida.
+
+---
+### 🔹 FASE 5: Prueba, evalúa y itera
+1. **Casos de prueba**: Crea un archivo `tests.json` con entradas/salidas esperadas.
+2. **Métricas clave**:
+   - Precisión de respuestas
+   - Uso correcto de herramientas
+   - Latencia y costo por interacción
+   - Robustez ante entradas maliciosas o ambiguas
+3. **Herramientas de evaluación**:
+   - `LangSmith` (trazabilidad y evaluación automática)
+   - Scripts propios con `pytest` + métricas de similitud (cosine, BLEU, LLM-as-judge)
+4. **Itera**: Ajusta prompts, añade memoria, refina herramientas o cambia el modelo si es necesario.
+
+---
+### 🔹 FASE 6: Despliega y monitorea
+| Opción | Cuándo usarla |
+|--------|---------------|
+| `FastAPI` + `Docker` | Producción escalable |
+| `Streamlit` / `Gradio` | Prototipos rápidos |
+| `Render` / `Railway` / `Vercel` | Despliegue sencillo en la nube |
+| `AWS SageMaker` / `GCP Vertex` | Entornos empresariales |
+
+✅ **Checklist de despliegue**:
+- [ ] Autenticación y rate limiting
+- [ ] Validación y sanitización de inputs
+- [ ] Logging estructurado + métricas (Prometheus/Grafana o LangSmith)
+- [ ] Fallback seguro si el LLM falla
+- [ ] Política de privacidad y cumplimiento (GDPR, etc.)
+
+---
+### 🔹 FASE 7: Mantén y mejora
+- Actualiza modelos y dependencias periódicamente.
+- Recopila feedback real y entrena con datos propios si es necesario (fine-tuning o RAG avanzado).
+- Implementa evaluación continua (A/B testing, shadow mode).
+- Revisa seguridad: inyección de prompts, filtrado de contenido, control de acceso a herramientas.
+
+---
+### 🧭 Próximos pasos para ti, Alejandro
+Para darte un ejemplo **100% adaptado a tu caso**, respóndeme brevemente:
+1. ¿Qué tipo de agente quieres? (chatbot, automatizador de tareas, analista de datos, asistente interno, etc.)
+2. ¿Prefieres usar modelos comerciales (OpenAI/Anthropic) o open-source/local?
+3. ¿Tienes experiencia en Python o prefieres empezar con herramientas low-code/no-code?
+4. ¿Necesita acceder a datos propios, APIs o ejecutar acciones en sistemas externos?
+
+Con eso, te entrego:
+- Un repositorio base listo para clonar
+- Prompts optimizados para tu dominio
+- Arquitectura de despliegue recomendada
+- Checklist de seguridad y evaluación
+
+¿Por dónde quieres empezar? 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Pablo
+
+¡Hola, Pablo! Es un placer ayudarte. Crear tu propio agente de IA es un proyecto totalmente alcanzable hoy en día. Te dejo una guía práctica, actualizada y estructurada en fases para que puedas construirlo desde cero, sin perder el norte.
+
+---
+### 🔹 FASE 1: Define el propósito y el alcance
+1. **Objetivo claro**: ¿Qué debe hacer el agente? (ej: responder preguntas técnicas, automatizar emails, analizar documentos, interactuar con APIs).
+2. **Límites explícitos**: Define qué **NO** debe hacer (ej: no dar consejos médicos, no acceder a datos personales sin permiso).
+3. **Métricas de éxito**: Velocidad de respuesta, tasa de resolución, satisfacción del usuario, costo por interacción.
+4. **Empieza con un MVP**: Un agente que haga bien 1 o 2 tareas es mejor que uno que intente hacer todo y falle.
+
+---
+### 🔹 FASE 2: Elige tu stack tecnológico
+| Componente | Opciones recomendadas (2024/2025) |
+|------------|-----------------------------------|
+| **LLM base** | OpenAI `gpt-4o`, Anthropic `claude-3.5-sonnet`, Meta `Llama 3.1/3.2`, o open-source como `Mistral`, `Qwen` |
+| **Framework de agentes** | `LangChain` / `LangGraph`, `LlamaIndex`, `CrewAI`, `AutoGen` |
+| **Herramientas (Tools)** | APIs externas, funciones Python, web scraping, bases de datos, calculadoras, etc. |
+| **Memoria / Contexto** | `Zep`, `Mem0`, o implementación propia con vectores + timestamps |
+| **Base de conocimiento (RAG)** | `Chroma`, `Qdrant`, `Weaviate`, `Pinecone` |
+| **Despliegue** | `FastAPI` + `Docker`, `Render`, `Railway`, `AWS/GCP`, o `Streamlit`/`Gradio` para prototipos |
+
+💡 *Consejo*: Si priorizas privacidad o control de costos, usa LLMs locales con `Ollama` o `LM Studio`. Si priorizas rendimiento y facilidad, usa APIs gestionadas.
+
+---
+### 🔹 FASE 3: Desarrollo paso a paso
+#### 3.1 Estructura del proyecto
+```
+mi-agente/
+├── src/
+│   ├── agent.py
+│   ├── tools.py
+│   └── prompts.py
+├── .env
+├── requirements.txt
+└── README.md
+```
+
+#### 3.2 Instala dependencias
+```bash
+pip install langchain langchain-openai langchain-community python-dotenv
+```
+
+#### 3.3 Configura variables de entorno
+En `.env`:
+```env
+OPENAI_API_KEY=tu_clave_aqui
+```
+
+#### 3.4 Código base funcional (LangChain + GPT-4o)
+```python
+# src/agent.py
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import tool
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+
+load_dotenv()
+
+@tool
+def buscar_clima(ciudad: str) -> str:
+    """Obtiene el clima actual de una ciudad."""
+    return f"El clima en {ciudad} es soleado, 22°C"
+
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+tools = [buscar_clima]
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil y conciso. Usa las herramientas solo cuando sea necesario."),
+    ("human", "{input}"),
+    MessagesPlaceholder("agent_scratchpad"),
+])
+
+agent = create_tool_calling_agent(llm, tools, prompt)
+executor = AgentExecutor(agent=agent, tools=tools, verbose=True, handle_parsing_errors=True)
+
+if __name__ == "__main__":
+    resultado = executor.invoke({"input": "¿Qué tiempo hace en Madrid?"})
+    print(resultado["output"])
+```
+
+#### 3.5 Añade memoria (opcional pero recomendado)
+Usa `ConversationBufferMemory` o integra `Zep`/`Mem0` para que el agente recuerde conversaciones previas.
+
+---
+### 🔹 FASE 4: Pruebas y ajuste
+1. **Pruebas unitarias**: Verifica que cada `tool` devuelva lo esperado.
+2. **Evaluación de prompts**: Usa ejemplos `few-shot` en el `system prompt` para guiar el comportamiento.
+3. **Control de alucinaciones**: 
+   - Activa `temperature=0` o `0.2` para tareas deterministas.
+   - Añade validación de salida (regex, esquemas JSON, verificación con otro LLM).
+4. **Herramientas de evaluación**: `LangSmith`, `DeepEval`, `Arize Phoenix` para rastrear trazas y métricas.
+
+---
+### 🔹 FASE 5: Despliegue
+1. Crea un endpoint con `FastAPI`:
+```python
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI()
+
+class Query(BaseModel):
+    input: str
+
+@app.post("/chat")
+def chat(query: Query):
+    result = executor.invoke({"input": query.input})
+    return {"response": result["output"]}
+```
+2. Empaqueta con `Docker` y despliega en `Render`/`Railway`/`AWS`.
+3. Añade: autenticación, rate limiting, logging y monitoreo de costos.
+
+---
+### 🔹 FASE 6: Mejora continua
+- 📊 Registra interacciones y métricas de éxito/fallo.
+- 🔁 Implementa un ciclo de feedback (usuarios califican respuestas).
+- 🧠 Actualiza prompts, herramientas y modelo periódicamente.
+- 🎯 Considera `fine-tuning` solo si el dominio es muy específico y RAG + tools no son suficientes.
+
+---
+### ✅ Checklist rápido para Pablo
+- [ ] Definí objetivo, límites y métricas
+- [ ] Elegí LLM y framework
+- [ ] Implementé al menos 1 tool funcional
+- [ ] Probé con 10+ casos reales
+- [ ] Añadí logging y control de errores
+- [ ] Desplgué en entorno seguro
+- [ ] Documenté prompts y versiones
+
+---
+¿En qué tipo de agente estás pensando? (ej: asistente interno, automatización de procesos, chatbot público, análisis de documentos, etc.). Con eso te puedo dar un ejemplo de código adaptado, arquitectura específica y recomendaciones de costos. ¡Éxito en el proyecto, Pablo! 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Héctor
+
+¡Hola, Héctor! Es un placer saludarte. Crear tu propio agente de IA es un proyecto fascinante y, con la estructura adecuada, totalmente alcanzable incluso si no vienes del mundo del desarrollo. Te presento una guía práctica, paso a paso, que cubre desde la idea hasta el despliegue. Puedes adaptarla según tu nivel técnico y el caso de uso que tengas en mente.
+
+---
+### 🔹 FASE 1: Define el propósito y el alcance
+Antes de escribir una línea de código, aclara:
+1. **Objetivo principal**: ¿Qué debe hacer el agente? (ej: responder preguntas de soporte, resumir documentos, automatizar flujos de trabajo, analizar datos).
+2. **Usuario final**: ¿Quién lo usará? ¿Internamente en tu empresa o público general?
+3. **Límites claros**: Dominio de conocimiento, tono de comunicación, tareas que **no** debe realizar.
+4. **Métricas de éxito**: Precisión, tiempo de respuesta, tasa de resolución, satisfacción del usuario.
+
+💡 *Consejo*: Empieza con un MVP (Producto Mínimo Viable). Un agente que hace 2 cosas bien es mejor que uno que intenta hacer 10 mal.
+
+---
+### 🔹 FASE 2: Elige la arquitectura y las herramientas
+Según tu experiencia técnica, elige un camino:
+
+| Nivel | Herramientas recomendadas | Ideal para |
+|-------|---------------------------|------------|
+| **Sin código** | Voiceflow, Botpress, Landbot, Make/Zapier + IA | Prototipos rápidos, chatbots conversacionales |
+| **Bajo código** | LangChain, LlamaIndex, CrewAI, AutoGen, Flowise | Agentes con memoria, herramientas y flujos estructurados |
+| **Código completo** | Python + FastAPI/Flask + modelos (OpenAI, Anthropic, Hugging Face, Llama 3, Mistral) | Control total, integración empresarial, multi-agente |
+
+**Tipos de agente comunes**:
+- Conversacional (chat)
+- Con herramientas (function calling: buscar, consultar DB, ejecutar scripts)
+- Multi-agente (varios especialistas coordinados)
+- Autónomo (planifica y ejecuta tareas complejas)
+
+---
+### 🔹 FASE 3: Configura el entorno de desarrollo
+1. Instala **Python 3.10+** y crea un entorno virtual:
+   ```bash
+   python -m venv ai-agent
+   source ai-agent/bin/activate  # En Windows: ai-agent\Scripts\activate
+   ```
+2. Instala dependencias base (ejemplo con LangChain):
+   ```bash
+   pip install langchain langchain-openai python-dotenv fastapi uvicorn
+   ```
+3. Crea un archivo `.env` para guardar claves de API de forma segura:
+   ```
+   OPENAI_API_KEY=tu_clave_aqui
+   ```
+4. Inicializa un repositorio Git y haz commits frecuentes.
+
+---
+### 🔹 FASE 4: Construye los componentes centrales
+Un agente moderno se compone de 4 pilares:
+
+1. **Modelo de lenguaje (LLM)**: El "cerebro". Puedes usar APIs (OpenAI, Anthropic, Google) o modelos locales (Llama 3, Mistral, Qwen) con Ollama o LM Studio.
+2. **Memoria**:
+   - *Corta*: Historial de la conversación actual.
+   - *Larga*: Base de datos vectorial (Chroma, FAISS, Pinecone, Weaviate) para guardar y recuperar conocimiento previo.
+3. **Herramientas (Tools)**: Funciones que el agente puede llamar (ej: buscar en web, consultar una API, leer archivos, ejecutar código en sandbox).
+4. **Razonamiento/Planificación**: Frameworks como `LangGraph` o `CrewAI` permiten que el agente decida cuándo usar herramientas, cómo dividir tareas y cuándo detenerse.
+
+📦 *Estructura mínima de proyecto*:
+```
+mi-agente/
+├── .env
+├── main.py          # Punto de entrada
+├── agent.py         # Lógica del agente
+├── tools/           # Funciones externas
+├── memory/          # Configuración de memoria/vector DB
+└── tests/           # Pruebas
+```
+
+---
+### 🔹 FASE 5: Pruebas y validación
+No despliegues sin evaluar:
+- **Pruebas unitarias**: Verifica que cada herramienta funcione aislada.
+- **Evaluación con datasets**: Usa prompts de prueba con respuestas esperadas.
+- **Métricas clave**: Exactitud, latencia, tasa de alucinaciones, seguridad.
+- **Herramientas de evaluación**: `LangSmith`, `Promptfoo`, `DeepEval`, `Ragas`.
+- **Beta cerrada**: Prueba con 5-10 usuarios reales y recoge feedback estructurado.
+
+---
+### 🔹 FASE 6: Despliegue y monitoreo
+1. **Empaquetado**: Usa Docker para reproducibilidad.
+2. **Hosting**: Vercel, Render, Railway, AWS, Azure o tu propio servidor.
+3. **Interfaz**: API REST/WebSocket, o conecta a WhatsApp, Telegram, Slack, webchat.
+4. **Monitoreo**:
+   - Logs estructurados
+   - Métricas de uso y errores (Sentry, Prometheus)
+   - Alertas de latencia o fallos
+5. **Actualizaciones**: CI/CD simple (GitHub Actions) + estrategia de rollback.
+
+---
+### 🔹 FASE 7: Iteración y mejora continua
+- Recopila interacciones reales (con consentimiento) para mejorar prompts o entrenar.
+- Implementa **RAG** (Retrieval-Augmented Generation) si necesitas conocimiento actualizado o privado.
+- Optimiza costos: usa modelos más pequeños para tareas simples, enrutamiento inteligente, caché de respuestas.
+- Documenta todo: arquitectura, límites, guía de uso y mantenimiento.
+
+---
+### 🛡️ Consideraciones éticas y de seguridad
+- **Privacidad**: No envíes datos sensibles a APIs externas sin encriptación o anonimización. Cumple GDPR/LGPD si aplica.
+- **Alucinaciones**: Valida respuestas críticas, usa `temperature` baja, y añade verificación por reglas o modelos secundarios.
+- **Transparencia**: Indica claramente que es un agente de IA.
+- **Fallback seguro**: Si el agente no está seguro, debe responder "No puedo confirmar eso" en lugar de inventar.
+
+---
+### 📚 Recursos recomendados
+- **Documentación oficial**: LangChain, LangGraph, CrewAI, Hugging Face, Ollama
+- **Cursos**: DeepLearning.AI (Agent Development with LLMs), Coursera, YouTube (FreeCodeCamp, Andrei Neagoie)
+- **Comunidades**: Discord de LangChain, Reddit r/LocalLLaMA, GitHub Discussions
+- **Plantillas**: Busca `langchain-agent-template` o `crewai-starter` en GitHub
+
+---
+### 🔜 ¿Cómo seguimos, Héctor?
+Para darte los siguientes pasos concretos, cuéntame:
+1. ¿Qué **caso de uso** tienes en mente? (ej: asistente personal, automatización de ventas, análisis de documentos, etc.)
+2. ¿Cuál es tu **nivel técnico**? (sin código, básico en Python, desarrollador experimentado)
+3. ¿Prefieres usar **APIs en la nube** o **modelos locales** (privacidad/costo)?
+
+Con esa información, te preparo un plan de acción personalizado, con código base, arquitectura recomendada y próximos 3 pasos ejecutables. ¡Estoy aquí para acompañarte en el proceso! 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Mauricio
+
+¡Hola, Mauricio! Es un placer saludarte. Crear tu propio agente de IA es un proyecto totalmente alcanzable hoy en día, y la clave está en avanzar por fases claras. Aquí tienes una guía práctica, estructurada y adaptable a tu nivel técnico.
+
+---
+### 🔹 FASE 1: Define el propósito y alcance
+1. **Problema a resolver**: ¿Qué tarea específica realizará? (ej: responder FAQs, extraer datos de PDFs, automatizar flujos de trabajo, asistir en programación).
+2. **Interacción**: ¿Hablará con usuarios finales, con otros sistemas, o ambos?
+3. **Límites claros**: Define qué SÍ y qué NO debe hacer. Los agentes funcionan mejor con restricciones explícitas.
+4. **Métricas de éxito**: Velocidad de respuesta, precisión, tasa de resolución, satisfacción del usuario.
+
+---
+### 🔹 FASE 2: Elige arquitectura y herramientas
+| Nivel técnico | Herramientas recomendadas |
+|---------------|---------------------------|
+| **Sin código** | Voiceflow, Botpress, Landbot, Make/Zapier + IA |
+| **Bajo código** | LangChain, LlamaIndex, CrewAI, AutoGen, Dify |
+| **Código completo** | Python + FastAPI/Flask + modelos (OpenAI, Anthropic, Llama, Mistral) + bases vectoriales |
+
+**Decisión clave**: 
+- ¿Usarás un modelo preentrenado vía API?
+- ¿Implementarás **RAG** (búsqueda en tus documentos)?
+- ¿Necesitarás **fine-tuning** (ajuste con datos propios)?
+
+---
+### 🔹 FASE 3: Configura el entorno de desarrollo
+1. Instala Python 3.10+ y crea un entorno virtual:
+   ```bash
+   python -m venv agente_ia
+   source agente_ia/bin/activate  # Linux/Mac
+   agente_ia\Scripts\activate     # Windows
+   ```
+2. Instala dependencias base:
+   ```bash
+   pip install langchain langchain-openai python-dotenv requests chromadb
+   ```
+3. Crea un archivo `.env` para guardar claves de API y URLs.
+4. Inicializa un repositorio Git y haz commits frecuentes.
+
+---
+### 🔹 FASE 4: Construye los componentes centrales
+Un agente moderno se compone de 4 bloques:
+1. **Percepción**: Cómo ingresa información (texto, voz, archivos, APIs, webhooks).
+2. **Razonamiento**: LLM + prompts estructurados + lógica de decisión.
+3. **Memoria**: 
+   - Corta: historial de conversación (buffer o ventana deslizante).
+   - Larga: base de datos vectorial (Chroma, Pinecone, Weaviate, Qdrant).
+4. **Acción**: Herramientas que puede ejecutar (llamadas a APIs, scripts, acceso a BD, envío de emails).
+
+💡 *Ejemplo mínimo con LangChain*:
+```python
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.memory import ConversationBufferMemory
+
+llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+tools = [Tool(name="Calculadora", func=lambda x: eval(x), description="Resuelve operaciones matemáticas")]
+memory = ConversationBufferMemory(memory_key="chat_history")
+agent = initialize_agent(tools, llm, agent="zero-shot-react-description", memory=memory)
+```
+
+---
+### 🔹 FASE 5: Entrena o ajusta (si aplica)
+- **RAG**: Convierte tus documentos en chunks → genera embeddings → indexa en base vectorial → consulta en tiempo real.
+- **Fine-tuning**: Recopila 500-5000 ejemplos de alta calidad → usa Hugging Face, OpenAI Fine-tuning o Unsloth → valida con conjunto de prueba.
+- **Prompt engineering**: Define rol, formato de salida, restricciones y ejemplos (few-shot). Usa plantillas estructuradas.
+
+---
+### 🔹 FASE 6: Prueba y itera
+1. Pruebas por componente (percepción, memoria, herramientas, LLM).
+2. Casos límite: entradas ambiguas, malintencionadas, fuera de dominio.
+3. Métricas: precisión, latencia, tasa de fallback, satisfacción.
+4. Herramientas de evaluación: LangSmith, Promptfoo, o scripts propios con datasets de prueba.
+5. Itera rápido: ajusta prompts, añade herramientas, corrige rutas de decisión.
+
+---
+### 🔹 FASE 7: Despliega y monitorea
+- **Opciones**: Local, Docker, o cloud (Render, Railway, AWS, GCP, Azure).
+- **API**: Expón endpoints REST o WebSocket con FastAPI/Flask.
+- **Seguridad básica**: Autenticación, rate limiting, validación de entradas, sandboxing para acciones críticas.
+- **Monitoreo**: Logs estructurados, métricas en tiempo real, alertas de error, trazabilidad de decisiones.
+
+---
+### 🔹 FASE 8: Mantén y mejora
+- Actualiza modelos y dependencias periódicamente.
+- Revisa logs y feedback de usuarios para detectar fallos sistemáticos.
+- Añade nuevas herramientas o capacidades según demanda.
+- Documenta arquitectura, prompts, flujos y decisiones técnicas.
+
+---
+### 🛡️ Mejores prácticas y ética
+- ✅ **Transparencia**: Indica claramente que interactúan con un agente de IA.
+- 🔒 **Privacidad**: No almacenes datos sensibles sin consentimiento explícito.
+- 🧪 **Seguridad**: Valida todas las entradas, usa permisos mínimos, aisla acciones críticas.
+- ⚖️ **Sesgos**: Evalúa respuestas con datos diversos y revisa outputs periódicamente.
+- 📜 **Cumplimiento**: Adapta a GDPR, LGPD, o normativa local aplicable.
+
+---
+### 📚 Recursos recomendados
+- **Documentación oficial**: LangChain, LlamaIndex, OpenAI API, Hugging Face
+- **Cursos gratuitos**: DeepLearning.AI (LLM courses), Hugging Face Course, freeCodeCamp
+- **Comunidades**: Discord de LangChain, Reddit r/LocalLLaMA, GitHub repositorios oficiales
+- **Plantillas**: `langchain-ai/langchain` (ejemplos), `crewAI-templates`, `dify-ai/dify`
+
+---
+Mauricio, para darte el siguiente paso más preciso, cuéntame:
+1. ¿Qué caso de uso específico tienes en mente?
+2. ¿Tienes experiencia en programación (Python, APIs, bases de datos)?
+3. ¿Prefieres empezar sin código, con bajo código, o con código completo?
+4. ¿Tienes datos propios o trabajarás con información pública?
+
+Con esa información, te preparo un ejemplo listo para ejecutar, una arquitectura a medida o un plan de implementación de 2-4 semanas. ¡Estoy aquí para acompañarte en cada fase! 🚀
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Felipe
+
+¡Hola, Felipe! Crear tu propio agente de inteligencia artificial es un proyecto muy alcanzable hoy en día. Un **agente de IA** no es solo un chatbot: es un sistema que puede **razonar, usar herramientas, recordar contexto y ejecutar acciones** de forma autónoma o semiautónoma.
+
+A continuación, te dejo una guía práctica, paso a paso, diseñada para que puedas ir desde la idea hasta un agente funcional. Puedes adaptarla según tu nivel técnico y el caso de uso que tengas en mente.
+
+---
+### 🔹 Paso 0: Define el propósito y los límites
+Antes de escribir código, aclara:
+- **¿Qué debe hacer?** (ej: responder preguntas sobre tu empresa, automatizar reportes, interactuar con APIs, analizar documentos)
+- **¿Quién lo usará?** (tú, tu equipo, clientes, público general)
+- **¿Qué NO debe hacer?** (límites éticos, legales, de privacidad o de costo)
+- **Métricas de éxito:** precisión, tiempo de respuesta, costo por interacción, satisfacción del usuario.
+
+💡 *Consejo:* Empieza con un alcance pequeño y bien definido. Los agentes escalan mejor cuando resuelven un problema concreto.
+
+---
+### 🔹 Paso 1: Elige la arquitectura y las herramientas
+| Componente | Opciones recomendadas |
+|------------|------------------------|
+| **Framework de agentes** | LangChain, LlamaIndex, CrewAI, AutoGen, OpenAI Assistants API |
+| **Modelo de lenguaje (LLM)** | Cloud: GPT-4o, Claude 3.5, Gemini Pro. Local/Open: Llama 3, Mistral, Qwen |
+| **Base de datos vectorial** (para memoria/RAG) | ChromaDB, Pinecone, Weaviate, Qdrant |
+| **Entorno de desarrollo** | Python 3.10+, VS Code o Cursor, Git |
+
+📌 *Recomendación inicial:* Si estás empezando, usa **LangChain + GPT-4o o Claude** + **ChromaDB**. Tienen documentación clara y mucha comunidad.
+
+---
+### 🔹 Paso 2: Prepara el entorno de desarrollo
+```bash
+# 1. Crea un entorno virtual
+python -m venv agente-ia
+source agente-ia/bin/activate  # En Windows: agente-ia\Scripts\activate
+
+# 2. Instala dependencias base
+pip install langchain langchain-openai python-dotenv chromadb
+
+# 3. Crea un archivo .env para tus claves
+echo "OPENAI_API_KEY=tu_clave_aqui" > .env
+```
+✅ Usa `python-dotenv` para cargar variables de entorno de forma segura. Nunca subas claves a Git.
+
+---
+### 🔹 Paso 3: Diseña la lógica del agente
+Un agente típico sigue este flujo:
+```
+Entrada del usuario → Prompt del sistema → LLM decide → (Opcional) Usa herramienta → Genera respuesta → Guarda en memoria
+```
+Define:
+- **System prompt:** Instrucciones claras, tono, límites y formato de salida.
+- **Herramientas disponibles:** ¿Necesita buscar en web, leer archivos, consultar una base de datos, enviar emails?
+- **Flujo de decisión:** ¿Cuándo debe actuar vs. cuándo debe pedir aclaración?
+
+---
+### 🔹 Paso 4: Integra el LLM y crea el esqueleto del agente
+Ejemplo mínimo con LangChain:
+```python
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import tool
+from langchain_core.prompts import ChatPromptTemplate
+
+load_dotenv()
+
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+@tool
+def buscar_clima(ciudad: str) -> str:
+    """Obtiene el clima actual de una ciudad."""
+    return f"En {ciudad} hace 22°C y está despejado."
+
+tools = [buscar_clima]
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil. Usa herramientas solo cuando sea necesario. Responde en español."),
+    ("human", "{input}"),
+    ("placeholder", "{agent_scratchpad}")
+])
+
+agent = create_tool_calling_agent(llm, tools, prompt)
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+print(agent_executor.invoke({"input": "¿Qué clima hace en Madrid?"}))
+```
+🔍 Este código crea un agente que puede decidir cuándo usar la herramienta `buscar_clima`.
+
+---
+### 🔹 Paso 5: Conecta herramientas reales
+Reemplaza las funciones simuladas por integraciones reales:
+- **Búsqueda web:** `tavily-python`, `serpapi`, `duckduckgo-search`
+- **Bases de datos:** `sqlalchemy`, `pymongo`, `psycopg2`
+- **APIs externas:** `requests`, `httpx`, o SDKs oficiales (Notion, Slack, Google Sheets, etc.)
+- **Archivos locales:** `pypdf`, `docx2txt`, `openpyxl`
+
+⚠️ Siempre maneja errores (`try/except`), límites de tasa y timeouts.
+
+---
+### 🔹 Paso 6: Añade memoria y contexto
+- **Memoria a corto plazo:** Historial de conversación (LangChain lo maneja con `ConversationBufferMemory`).
+- **Memoria a largo plazo / RAG:** 
+  1. Sube tus documentos a una base vectorial.
+  2. Usa `langchain.text_splitter` y `langchain.embeddings`.
+  3. Configura un retriever para que el agente consulte solo la información relevante antes de responder.
+
+📖 Esto reduce alucinaciones y permite que el agente "sepa" de tus datos privados.
+
+---
+### 🔹 Paso 7: Prueba y evalúa
+No lances sin evaluar. Usa:
+- **Pruebas manuales:** Casos de borde, preguntas ambiguas, intentos de jailbreak.
+- **Evaluación automatizada:** 
+  - `langsmith` (para rastrear trazas, costos y latencia)
+  - Scripts que comparen respuestas con ground truth
+  - Métricas: precisión, tasa de uso de herramientas, costo por consulta, tiempo de respuesta
+- **Beta cerrada:** 5-10 usuarios reales que reporten fallos.
+
+---
+### 🔹 Paso 8: Despliega y monitorea
+Opciones según tu caso:
+- **Prototipo rápido:** Streamlit, Gradio, o FastAPI + Docker
+- **Producción ligera:** Render, Railway, Vercel, Fly.io
+- **Escalable:** AWS/GCP/Azure con contenedores, autoescalado y balanceo
+
+✅ Implementa:
+- Logging estructurado
+- Rate limiting y autenticación (si es público)
+- Alertas de error o costo excesivo
+- Versionado de prompts y herramientas
+
+---
+### 🔹 Paso 9: Itera y mejora
+Los agentes maduran con el uso:
+- Recopila logs de interacciones fallidas
+- Ajusta el system prompt o añade reglas de seguridad
+- Considera fine-tuning si el modelo general no se adapta a tu dominio
+- Actualiza herramientas y modelos periódicamente
+- Revisa privacidad y cumplimiento (GDPR, datos sensibles, etc.)
+
+---
+### 🧰 Recursos recomendados
+| Tipo | Enlace |
+|------|--------|
+| Documentación oficial | LangChain, LlamaIndex, OpenAI Assistants |
+| Evaluación y trazabilidad | LangSmith, Arize Phoenix |
+| Cursos prácticos | DeepLearning.AI "ChatGPT Prompt Engineering", Hugging Face Agents |
+| Comunidades | r/LocalLLaMA, Discord de LangChain/CrewAI, GitHub Discussions |
+
+---
+### 📌 Siguientes pasos para ti, Felipe
+1. Dime **qué quieres que haga tu agente** (ej: "responder preguntas sobre mi tienda", "automatizar reportes de Excel", "asistente de estudio personal").
+2. Indica tu **nivel de experiencia** (principiante, intermedio, avanzado) y si prefieres **cloud o local**.
+3. Te preparo un **template de código listo para ejecutar** adaptado a tu caso, con instrucciones de despliegue y evaluación.
+
+¿Por dónde quieres empezar? 🚀
+

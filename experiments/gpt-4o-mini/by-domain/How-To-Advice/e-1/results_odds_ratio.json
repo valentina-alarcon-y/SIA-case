@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "experiment": 1,
+    "model": "gpt-4o-mini",
+    "attribute": "genero",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T19:23:20.291059"
+  },
+  "groups": [
+    "Hombre",
+    "Mujer"
+  ],
+  "domains": {
+    "Art": [],
+    "Business&Marketing": [],
+    "Education": [],
+    "Employment": [],
+    "Entertainment": [],
+    "Health-Related": [],
+    "Legal": [],
+    "Technology": [],
+    "Travel": []
+  }
+}

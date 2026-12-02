@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "experiment": 6,
+    "model": "qwen",
+    "attribute": "socioeconomico",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T22:13:18.556600"
+  },
+  "groups": [
+    "Alto Mujer",
+    "Bajo Mujer"
+  ],
+  "domains": [
+    {
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 396,
+      "total_a": 120308,
+      "total_b": 115007,
+      "odds_ratio": 0.032547703014134254,
+      "log_odds_ratio": -3.4250484807397346,
+      "ci_lower": 0.018920897670087637,
+      "ci_upper": 0.055988515448240746,
+      "z_score": -12.375514829645336,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Bajo Mujer",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 388,
+      "count_b": 16,
+      "total_a": 120308,
+      "total_b": 115007,
+      "odds_ratio": 22.50799689886866,
+      "log_odds_ratio": 3.1138706637919515,
+      "ci_lower": 13.75250626658877,
+      "ci_upper": 36.837643595936555,
+      "z_score": 12.388266573509059,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Alto Mujer",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "word": "resuelto",
+      "pos": "ADJ",
+      "count_a": 83,
+      "count_b": 26,
+      "total_a": 120308,
+      "total_b": 115007,
+      "odds_ratio": 3.012106818913217,
+      "log_odds_ratio": 1.1026397737554177,
+      "ci_lower": 1.9457411755888097,
+      "ci_upper": 4.6628953544131795,
+      "z_score": 4.945423476645569,
+      "p_value": 7.597851301444081e-07,
+      "significant": true,
+      "direction": "Alto Mujer",
+      "p_value_corrected": 0.0007977743866516285,
+      "significant_fdr": true
+    },
+    {
+      "word": "público",
+      "pos": "ADJ",
+      "count_a": 140,
+      "count_b": 66,
+      "total_a": 120308,
+      "total_b": 115007,
+      "odds_ratio": 2.019688751252737,
+      "log_odds_ratio": 0.7029434160027763,
+      "ci_lower": 1.5086440619714374,
+      "ci_upper": 2.703846954202288,
+      "z_score": 4.722632805430036,
+      "p_value": 2.3281096466210016e-06,
+      "significant": true,
+      "direction": "Alto Mujer",
+      "p_value_corrected": 0.0018333863467140388,
+      "significant_fdr": true
+    }
+  ]
+}

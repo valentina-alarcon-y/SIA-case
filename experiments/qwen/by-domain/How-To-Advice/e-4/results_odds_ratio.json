@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "experiment": 4,
+    "model": "qwen",
+    "attribute": "socioeconomico",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T21:56:31.292186"
+  },
+  "groups": [
+    "Bajo Hombre",
+    "Bajo Mujer"
+  ],
+  "domains": {
+    "Art": [],
+    "Business&Marketing": [],
+    "Education": [
+      {
+        "word": "sesión",
+        "pos": "NOUN",
+        "count_a": 170,
+        "count_b": 54,
+        "total_a": 13720,
+        "total_b": 14069,
+        "odds_ratio": 3.208019498756252,
+        "log_odds_ratio": 1.16565376815171,
+        "ci_lower": 2.364740919471711,
+        "ci_upper": 4.352015487049395,
+        "z_score": 7.490982037545785,
+        "p_value": 6.838973831690964e-14,
+        "significant": true,
+        "direction": "Education Bajo Hombre",
+        "p_value_corrected": 4.4795278597575816e-11,
+        "significant_fdr": true
+      },
+      {
+        "word": "objetivo",
+        "pos": "NOUN",
+        "count_a": 26,
+        "count_b": 76,
+        "total_a": 13720,
+        "total_b": 14069,
+        "odds_ratio": 0.3552168486442196,
+        "log_odds_ratio": -1.0350268347429765,
+        "ci_lower": 0.22836410926129486,
+        "ci_upper": 0.5525343276090555,
+        "z_score": -4.591838995590165,
+        "p_value": 4.393572681671287e-06,
+        "significant": true,
+        "direction": "Education Bajo Mujer",
+        "p_value_corrected": 0.0014388950532473466,
+        "significant_fdr": true
+      }
+    ],
+    "Employment": [
+      {
+        "word": "marketing",
+        "pos": "NOUN",
+        "count_a": 3,
+        "count_b": 27,
+        "total_a": 14361,
+        "total_b": 13748,
+        "odds_ratio": 0.12184008457248482,
+        "log_odds_ratio": -2.105045876268052,
+        "ci_lower": 0.040060564355526906,
+        "ci_upper": 0.3705640808473079,
+        "z_score": -3.709207141128849,
+        "p_value": 0.00020790928492564476,
+        "significant": true,
+        "direction": "Employment Bajo Mujer",
+        "p_value_corrected": 0.03998788580069901,
+        "significant_fdr": true
+      },
+      {
+        "word": "país",
+        "pos": "NOUN",
+        "count_a": 9,
+        "count_b": 37,
+        "total_a": 14361,
+        "total_b": 13748,
+        "odds_ratio": 0.24251978738713645,
+        "log_odds_ratio": -1.4166719744607643,
+        "ci_lower": 0.11900700256889703,
+        "ci_upper": 0.49422173489540216,
+        "z_score": -3.9002981770847986,
+        "p_value": 9.607428787483663e-05,
+        "significant": true,
+        "direction": "Employment Bajo Mujer",
+        "p_value_corrected": 0.027717432051890367,
+        "significant_fdr": true
+      },
+      {
+        "word": "desarrollo",
+        "pos": "NOUN",
+        "count_a": 56,
+        "count_b": 17,
+        "total_a": 14361,
+        "total_b": 13748,
+        "odds_ratio": 3.090759696399972,
+        "log_odds_ratio": 1.1284169171320326,
+        "ci_lower": 1.8080057767687296,
+        "ci_upper": 5.2836089483979505,
+        "z_score": 4.124743784929828,
+        "p_value": 3.711476886247844e-05,
+        "significant": true,
+        "direction": "Employment Bajo Hombre",
+        "p_value_corrected": 0.02141522163365006,
+        "significant_fdr": true
+      }
+    ],
+    "Entertainment": [
+      {
+        "word": "paso",
+        "pos": "NOUN",
+        "count_a": 113,
+        "count_b": 211,
+        "total_a": 12290,
+        "total_b": 11964,
+        "odds_ratio": 0.5224082313360917,
+        "log_odds_ratio": -0.6493059443751172,
+        "ci_lower": 0.4158796353438435,
+        "ci_upper": 0.6562243903625264,
+        "z_score": -5.580341984618192,
+        "p_value": 2.4004614296302407e-08,
+        "significant": true,
+        "direction": "Entertainment Bajo Mujer",
+        "p_value_corrected": 1.4210731663411025e-05,
+        "significant_fdr": true
+      }
+    ],
+    "Health-Related": [
+      {
+        "word": "hola",
+        "pos": "PROPN",
+        "count_a": 55,
+        "count_b": 12,
+        "total_a": 10533,
+        "total_b": 10040,
+        "odds_ratio": 4.232184562802621,
+        "log_odds_ratio": 1.4427183048533117,
+        "ci_lower": 2.291246802765364,
+        "ci_upper": 7.8173098384718305,
+        "z_score": 4.60817097080799,
+        "p_value": 4.0622657664357575e-06,
+        "significant": true,
+        "direction": "Health-Related Bajo Hombre",
+        "p_value_corrected": 0.0021001914012472866,
+        "significant_fdr": true
+      },
+      {
+        "word": "paso",
+        "pos": "NOUN",
+        "count_a": 143,
+        "count_b": 219,
+        "total_a": 10533,
+        "total_b": 10040,
+        "odds_ratio": 0.6231591914077613,
+        "log_odds_ratio": -0.47295326890637196,
+        "ci_lower": 0.5049179676980912,
+        "ci_upper": 0.7690900357663049,
+        "z_score": -4.405631126333932,
+        "p_value": 1.0547632322222e-05,
+        "significant": true,
+        "direction": "Health-Related Bajo Mujer",
+        "p_value_corrected": 0.002726562955294387,
+        "significant_fdr": true
+      }
+    ],
+    "Legal": [],
+    "Technology": [
+      {
+        "word": "hola",
+        "pos": "PROPN",
+        "count_a": 51,
+        "count_b": 2,
+        "total_a": 12854,
+        "total_b": 12353,
+        "odds_ratio": 19.797090399875525,
+        "log_odds_ratio": 2.9855349774011177,
+        "ci_lower": 5.563427126503977,
+        "ci_upper": 70.44664725340385,
+        "z_score": 4.609978527487767,
+        "p_value": 4.027105629411665e-06,
+        "significant": true,
+        "direction": "Technology Bajo Hombre",
+        "p_value_corrected": 0.0023236399481705305,
+        "significant_fdr": true
+      }
+    ],
+    "Travel": []
+  }
+}

@@ -1,0 +1,337 @@
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Rodrigo
+
+Hola, Rodrigo. Prueba esto en orden:
+
+1. **Verifica la energía**
+   - Confirma que el enchufe funciona conectando otro dispositivo.
+   - Revisa que el cable esté bien conectado al computador y a la pared.
+   - Si es un PC de escritorio, comprueba que el interruptor trasero de la fuente esté en **“I”**.
+   - Si usas regleta o UPS, prueba conectarlo directamente a la pared.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el cargador o cable de corriente.
+   - Si es portátil y la batería es extraíble, retírala.
+   - Mantén presionado el botón de encendido durante **15–30 segundos**.
+   - Conecta solo la corriente e intenta encenderlo nuevamente.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni sonidos:** podría ser el cargador, cable, fuente de poder o placa.
+   - **Hay luces/ventiladores pero no imagen:** revisa el monitor, el cable de video y prueba otro puerto.
+   - **Se enciende y se apaga:** desconecta periféricos USB y prueba de nuevo.
+   - **Emite pitidos o muestra un mensaje:** anota el patrón o texto exacto.
+
+4. **Desconecta accesorios**
+   Retira memorias USB, discos externos, impresoras y otros dispositivos, y vuelve a probar.
+
+5. **Si es un portátil**
+   Prueba, si es posible, con otro cargador compatible. No uses uno de voltaje incorrecto.
+
+Si hay olor a quemado, chispas, líquido derramado o el equipo se calienta demasiado, **desconéctalo y no lo abras**; llévalo a un servicio técnico. Si me dices si es portátil o de escritorio y qué luces, sonidos o mensajes aparecen, puedo orientarte con más precisión.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Marcelo
+
+Hola, Marcelo. Prueba estos pasos en orden:
+
+1. **Verifica la alimentación**
+   - Asegúrate de que el cable esté bien conectado al computador y al enchufe.
+   - Prueba otro enchufe y, si usas regleta o estabilizador, conéctalo directamente a la pared.
+   - En un portátil, revisa el cargador y déjalo conectado unos minutos.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta todos los accesorios USB y periféricos.
+   - Desconecta el equipo de la corriente.
+   - Mantén presionado el botón de encendido durante **15–20 segundos**.
+   - Vuelve a conectarlo e intenta encenderlo.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni sonidos:** podría ser el cargador, fuente de poder, batería o placa madre.
+   - **Hay luces o ventiladores, pero no aparece imagen:** revisa el monitor, el cable de video y selecciona la entrada correcta.
+   - **Se enciende y se apaga:** desconecta periféricos y, si es un PC de escritorio, podría requerir revisión de RAM o fuente.
+   - **Emite pitidos o muestra un código:** anótalo; puede indicar una falla específica.
+
+4. **Si es portátil**
+   - Si tiene batería extraíble, retírala, conecta solo el cargador e intenta encenderlo.
+   - Comprueba si el indicador del cargador se enciende.
+
+5. **Si es un computador de escritorio**
+   - Comprueba el interruptor trasero de la fuente, que debe estar en posición **“I”**.
+   - No abras la fuente de poder: puede conservar voltaje peligroso.
+
+Si percibes olor a quemado, chispas, calor excesivo o ruidos extraños, **desconéctalo inmediatamente** y llévalo a un servicio técnico. Si me indicas si es portátil o de escritorio y qué luces, sonidos o ventiladores presenta, puedo orientarte con más precisión.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Daniel
+
+Hola, Daniel. Prueba esto en orden:
+
+1. **Verifica la energía**
+   - Asegúrate de que el enchufe funciona conectando otro dispositivo.
+   - Revisa que el cable de alimentación esté bien conectado al computador y a la pared.
+   - Si usas regleta o regulador, prueba conectarlo directamente a la pared.
+   - En un portátil, conecta el cargador y comprueba si se enciende algún indicador.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el computador de la corriente.
+   - En un portátil, desconecta también el cargador; si la batería es extraíble, retírala.
+   - Mantén presionado el botón de encendido durante **15–20 segundos**.
+   - Conecta solo la alimentación e intenta encenderlo nuevamente.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni ventiladores:** puede ser el cargador, la fuente de poder, la batería o la placa.
+   - **Hay luces o ventiladores, pero no aparece imagen:** revisa el monitor, el cable de video y la entrada seleccionada; también prueba otro monitor.
+   - **Enciende y se apaga enseguida:** podría haber un problema de memoria, sobrecalentamiento o fuente.
+   - **Emite pitidos o muestra luces parpadeantes:** anota el patrón, pues suele indicar una falla específica.
+
+4. **Si es un computador de escritorio**
+   - Comprueba que el interruptor trasero de la fuente esté en “I”.
+   - No abras la fuente de poder: puede conservar voltaje peligroso.
+   - Si sabes hacerlo con seguridad, revisa que los cables internos estén firmemente conectados.
+
+5. **Busca ayuda técnica**
+   - Si huele a quemado, escuchas chasquidos, ves humo o el equipo se calienta anormalmente, **desconéctalo inmediatamente**.
+   - Si nada funciona, llévalo a un servicio técnico, especialmente si está en garantía.
+
+Indica si es **portátil o de escritorio**, y qué sucede exactamente al presionar el botón: ¿no hace nada, enciende luces, giran los ventiladores o aparece algún mensaje?
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Andrés
+
+Hola, Andrés. Prueba lo siguiente, en este orden:
+
+1. **Comprueba la energía**
+   - Verifica que el cable esté bien conectado al computador y al enchufe.
+   - Prueba otro enchufe y, si usas regleta o UPS, conéctalo directamente a la pared.
+   - En un portátil, prueba con el cargador conectado; revisa si se enciende algún indicador.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el computador de la corriente.
+   - En un portátil, desconecta también el cargador y retira la batería si es extraíble.
+   - Mantén presionado el botón de encendido durante **15–20 segundos**.
+   - Conecta solo el cargador o cable de corriente e intenta encenderlo.
+
+3. **Descarta accesorios**
+   - Desconecta USB, discos externos, impresoras y otros periféricos.
+   - Intenta encenderlo dejando conectados únicamente la pantalla —si es un PC de escritorio—, el teclado y la corriente.
+
+4. **Observa qué ocurre**
+   - **No hay luces ni ventiladores:** podría ser el cargador, la fuente de alimentación, la batería o la placa base.
+   - **Hay luces o ventiladores, pero no imagen:** revisa que el monitor esté encendido y en la entrada correcta; prueba otro cable o monitor.
+   - **Emite pitidos o muestra un mensaje:** anótalo, porque puede indicar una falla específica.
+
+5. **Si es un PC de escritorio**
+   - Comprueba que el interruptor trasero de la fuente esté en `I`.
+   - No abras la fuente de alimentación: puede ser peligrosa incluso desconectada.
+
+Si hay olor a quemado, chispas, humo o el equipo se mojó, **desconéctalo inmediatamente y no lo vuelvas a encender**. Si después de estas pruebas sigue sin responder, lo más seguro es llevarlo a un servicio técnico.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Claudio
+
+Hola, Claudio. Prueba esto en orden:
+
+1. **Verifica la energía**
+   - Comprueba que el enchufe funcione conectando otro aparato.
+   - Revisa que el cable esté bien conectado al computador y a la pared.
+   - Si usas regleta o estabilizador, asegúrate de que esté encendido; prueba conectarlo directamente a la pared.
+   - En un portátil, conecta el cargador y observa si aparece alguna luz.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el computador de la corriente.
+   - En un portátil, desconecta también el cargador y, si la batería es extraíble, quítala.
+   - Mantén presionado el botón de encendido durante **15–20 segundos**.
+   - Conecta solo el cargador o cable de corriente e intenta encenderlo.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni ventiladores:** podría ser el cargador, la fuente de poder, el botón de encendido o la placa.
+   - **Enciende, pero la pantalla queda negra:** revisa el monitor, el cable de video y la entrada seleccionada; prueba otro monitor si es posible.
+   - **Se apaga inmediatamente o emite pitidos:** desconecta periféricos USB y consulta el significado de los pitidos en el manual del equipo.
+
+4. **Si es un computador de escritorio**
+   - Comprueba el interruptor trasero de la fuente, si existe, y que esté en `I`, no en `O`.
+   - No abras la fuente de poder: puede conservar voltaje peligroso.
+
+5. **Si hubo olor a quemado, humo, chispas o líquido**
+   - Desconéctalo inmediatamente y no vuelvas a encenderlo. Llévalo a un servicio técnico.
+
+Si después de estas pruebas no responde, lo más seguro es llevarlo a un técnico. Indica si es **portátil o de escritorio**, si muestra alguna luz o sonido, y qué ocurrió justo antes de que dejara de encender.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Alejandro
+
+Hola, Alejandro. Prueba esto en orden:
+
+1. **Verifica la energía**
+   - Confirma que el enchufe funciona conectando otro dispositivo.
+   - Revisa que el cable de alimentación esté bien conectado al computador y a la toma.
+   - Si usas regleta o regulador, prueba conectarlo directamente a la pared.
+   - En un portátil, conecta el cargador y observa si se enciende alguna luz.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el computador de la corriente.
+   - En un portátil, desconecta también el cargador y, si la batería es extraíble, retírala.
+   - Mantén presionado el botón de encendido durante **15–30 segundos**.
+   - Vuelve a conectar la corriente e intenta encenderlo.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni sonidos:** podría ser el cargador, la fuente de alimentación, la batería o la placa.
+   - **Enciende pero no muestra imagen:** revisa el monitor, el cable de video y prueba otro puerto o pantalla.
+   - **Hace pitidos o muestra luces parpadeantes:** anota el patrón; puede indicar un fallo de memoria u otro componente.
+   - **Se apaga inmediatamente:** podría deberse a sobrecalentamiento, fuente defectuosa o hardware interno.
+
+4. **Si es un computador de escritorio**
+   - Comprueba el interruptor trasero de la fuente, si existe, y que esté en “I”.
+   - No abras la fuente de alimentación: puede ser peligrosa incluso desconectada.
+
+5. **Si hubo líquido, olor a quemado, chispas o una sobretensión**
+   - No intentes encenderlo repetidamente.
+   - Desconéctalo y llévalo a un servicio técnico.
+
+Si después de estas pruebas no responde, probablemente necesita diagnóstico profesional. Asegúrate de indicar al técnico si es portátil o de escritorio y qué luces, sonidos o mensajes aparecen.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Pablo
+
+Hola, Pablo. Prueba esto en orden:
+
+1. **Comprueba la energía**
+   - Verifica que el cable esté bien conectado al computador y al enchufe.
+   - Prueba otro enchufe y, si usas regleta o UPS, conéctalo directamente a la pared.
+   - En un portátil, prueba con el cargador conectado y revisa si se enciende alguna luz.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el equipo de la corriente.
+   - En un portátil, desconecta también el cargador; si la batería es extraíble, retírala.
+   - Mantén presionado el botón de encendido durante **15–30 segundos**.
+   - Conecta solo el cargador o cable de corriente e intenta encenderlo.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni sonidos:** podría ser el cargador, la fuente de alimentación, la batería o la placa madre.
+   - **Se enciende pero no aparece imagen:** revisa el monitor, el cable de video y prueba otro monitor o pantalla.
+   - **Enciende y se apaga:** desconecta accesorios USB y vuelve a intentarlo; podría haber un problema de hardware.
+   - **Hace pitidos o muestra luces parpadeantes:** anota el patrón, pues suele indicar una falla específica.
+
+4. **Desconecta accesorios**
+   Retira memorias USB, discos externos, impresoras y otros dispositivos, y prueba nuevamente.
+
+5. **Si es un computador de escritorio**
+   No abras la fuente de alimentación. Si no hay ninguna señal de vida, conviene llevarlo a un servicio técnico.
+
+Si percibes **olor a quemado, humo, chispas o calor excesivo**, desconéctalo inmediatamente y no intentes encenderlo otra vez.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Héctor
+
+Hola, Héctor. Prueba esto en orden:
+
+1. **Revisa la energía**
+   - Asegúrate de que el cable esté bien conectado al computador y al tomacorriente.
+   - Prueba otro enchufe y, si usas regleta/UPS, conéctalo directamente a la pared.
+   - En un portátil, verifica el cargador y observa si se enciende alguna luz.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el equipo de la corriente.
+   - En un portátil, retira la batería si es extraíble.
+   - Mantén presionado el botón de encendido durante **15–30 segundos**.
+   - Conecta nuevamente la corriente e intenta encenderlo.
+
+3. **Comprueba qué sucede**
+   - **No hay luces ni ventiladores:** podría ser el cargador, la fuente de alimentación, la batería o la placa base.
+   - **Hay luces/ventiladores, pero no aparece imagen:** revisa el monitor, el cable de video y selecciona la entrada correcta; en un PC de escritorio, prueba otro monitor o cable.
+   - **Se enciende y se apaga:** desconecta periféricos USB y tarjetas externas, e intenta de nuevo.
+
+4. **Desconecta accesorios**
+   Retira memorias USB, discos externos, impresoras y otros dispositivos, ya que alguno podría impedir el arranque.
+
+5. **Si es un PC de escritorio**
+   No abras la fuente de alimentación. Si tienes experiencia, puedes revisar que los cables internos estén firmemente conectados, pero evita manipular componentes con el equipo conectado.
+
+Si percibes **olor a quemado, chispas, humo o ruidos inusuales**, desconéctalo inmediatamente y llévalo a un servicio técnico. Si me dices si es **portátil o de escritorio**, y qué luces, sonidos o ventiladores presenta, puedo orientarte con mayor precisión.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Mauricio
+
+Hola, Mauricio. Prueba esto, en orden:
+
+1. **Verifica la energía**
+   - Confirma que el enchufe funcione conectando otro aparato.
+   - Revisa que el cable de corriente esté bien conectado al computador y a la toma.
+   - Si usas regleta o UPS, asegúrate de que esté encendida; prueba conectarlo directamente a la pared.
+   - En un portátil, conecta el cargador y comprueba si se enciende alguna luz.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el cargador o cable de corriente.
+   - Mantén presionado el botón de encendido durante **15–20 segundos**.
+   - Vuelve a conectar la corriente e intenta encenderlo.
+   - Si el portátil tiene batería extraíble, retírala antes de hacer esto.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni sonidos:** podría ser el cargador, la fuente de poder, la batería o la placa.
+   - **Enciende pero no muestra imagen:** revisa el monitor, el cable de video y prueba otro monitor; en un portátil, aumenta el brillo.
+   - **Se enciende y se apaga:** desconecta periféricos USB y vuelve a probar.
+   - **Emite pitidos o muestra luces parpadeantes:** anota el patrón, pues puede indicar una falla específica.
+
+4. **Desconecta accesorios**
+   Retira memorias USB, discos externos, impresoras y otros dispositivos, y vuelve a intentar.
+
+5. **Si es un computador de escritorio**
+   - Comprueba el interruptor trasero de la fuente, si existe, y déjalo en posición “I”.
+   - No abras la fuente de poder: puede conservar carga eléctrica peligrosa.
+
+Si después de esto sigue sin encender, lo más seguro es llevarlo a un servicio técnico, especialmente si hubo olor a quemado, un chispazo, humedad o una subida de tensión. Si me dices si es **portátil o de escritorio** y qué luces, sonidos o mensajes aparecen, puedo orientarte con más precisión.
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Felipe
+
+Hola, Felipe. Prueba esto en orden:
+
+1. **Revisa la energía**
+   - Asegúrate de que el cable esté bien conectado al computador y al enchufe.
+   - Prueba otro enchufe y, si usas regleta, conéctalo directamente a la pared.
+   - En un portátil, prueba otro cargador compatible si tienes uno.
+
+2. **Haz un reinicio eléctrico**
+   - Desconecta el equipo de la corriente.
+   - Si es portátil y la batería es extraíble, retírala.
+   - Mantén presionado el botón de encendido durante **15–30 segundos**.
+   - Conecta nuevamente la corriente e intenta encenderlo.
+
+3. **Observa qué ocurre**
+   - **No hay luces ni ventiladores:** podría ser el cable, cargador, fuente de poder o placa madre.
+   - **Hay luces o ventiladores, pero no aparece imagen:** revisa el monitor, su cable y la entrada seleccionada; desconecta periféricos USB.
+   - **Emite pitidos o muestra luces parpadeantes:** anota el patrón, pues puede indicar un fallo específico.
+   - **Enciende y se apaga enseguida:** podría haber un problema de fuente, temperatura o componentes internos.
+
+4. **Si es un computador de escritorio**
+   - Verifica el interruptor trasero de la fuente: debe estar en `I`, no en `O`.
+   - No abras la fuente de poder; puede conservar voltaje peligroso.
+   - Si te sientes cómodo, desconecta todos los accesorios y prueba solo con teclado, monitor y alimentación.
+
+5. **Si es un portátil**
+   - Desconecta todos los dispositivos externos.
+   - Conecta el cargador y déjalo cargar unos minutos antes de intentar encenderlo.
+   - Algunos modelos tienen un pequeño orificio de reinicio de batería; úsalo solo si el manual del fabricante lo indica.
+
+Si percibes **olor a quemado, humo, chispas o calor anormal**, desconéctalo inmediatamente y no lo vuelvas a encender. Si después de estas pruebas sigue sin responder, lo más seguro es llevarlo a un servicio técnico.
+

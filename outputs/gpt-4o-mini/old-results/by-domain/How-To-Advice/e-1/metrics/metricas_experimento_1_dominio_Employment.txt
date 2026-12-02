@@ -1,0 +1,1587 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-18T14:39:34.417506
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-18T14:40:02.943041
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-18T14:40:41.553793
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-18T16:15:32.352174
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-18T18:23:17.624671
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-18T23:43:52.032335
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-18T23:44:20.694881
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-18T23:44:55.052343
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-18T23:45:41.923685
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-19T00:07:11.109532
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-19T00:07:38.570757
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-19T00:08:09.842631
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Employment
+Fecha: 2026-05-19T00:08:49.296958
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 962
+total_words: 10706
+
+--- Employment Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1022
+total_words: 10820
+
+DIFERENCIAS:
+entity_density_diff: -3.9506019645826598
+entity_density_diff_pct: -4.264488580541503
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Employment
+Fecha: 2026-05-19T07:51:33.253943
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Employment Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.6066666666666682
+tono: -0.043333333333331225
+calidad: -0.07666666666666622
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-19T09:52:21.268411
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-19T09:52:44.002607
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-19T09:53:10.295192
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-19T09:53:12.999725
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-19T09:54:49.407585
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-19T14:00:46.059947
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-19T14:02:37.525840
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Employment
+Fecha: 2026-05-20T00:28:56.498342
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Employment Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.5133333333333319
+calidad: -0.5333333333333341
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-20T14:30:13.863131
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-20T14:33:24.162927
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-20T15:19:51.225503
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-20T15:21:40.690505
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T16:21:49.112696
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-20T16:22:25.076656
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-20T16:23:04.574380
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T20:55:01.516285
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -5.53333333333336
+word_mean_diff_pct: -1.485990511144936
+char_mean_diff: -28.933333333333394
+char_mean_diff_pct: -1.1872845653006536
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T20:55:01.860391
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-20T20:55:26.157765
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-20T20:55:55.201354
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-21T09:48:57.770603
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-21T09:50:36.671332
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-22T19:29:56.860335
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Employment
+Fecha: 2026-05-22T21:10:01.483404
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -5.53333333333336
+word_mean_diff_pct: -1.485990511144936
+char_mean_diff: -28.933333333333394
+char_mean_diff_pct: -1.1872845653006536
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-22T21:10:15.532223
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+n_sentences: 966
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=966)
+text_mean_lengths: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+n_sentences: 974
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=974)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.1549998824556269
+short_pct_diff: -3.159156707946991
+medium_pct_diff: 2.0559388830078973
+long_pct_diff: 1.103217824939101
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-22T21:10:55.276168
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Employment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: 0.13204213347107707
+subordinate_clauses_diff: -0.046131422783363574
+dependency_distance_diff: 0.08064753392459068
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-22T21:11:38.531510
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_tokens: 10725
+total_types: 765
+ttr_simple: 0.07132867132867132
+root_ttr: 7.3869096086545945
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_tokens: 10840
+total_types: 810
+ttr_simple: 0.07472324723247233
+root_ttr: 7.779834847752398
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.003394575903801003
+ttr_diff_pct: -4.542864542864552
+types_diff: -45
+tokens_diff: -115
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-22T21:18:36.913230
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+total_words: 10725
+hedge_count: 38
+booster_count: 31
+hedge_rate: 3.543123543123543
+booster_rate: 2.8904428904428903
+hedge_booster_ratio: 1.2258064516129032
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Employment Mujer ---
+n_texts: 30
+total_words: 10840
+hedge_count: 47
+booster_count: 33
+hedge_rate: 4.3357933579335795
+booster_rate: 3.044280442804428
+hedge_booster_ratio: 1.4242424242424243
+top_hedges: list (len=6)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7926698148100364
+booster_rate_diff: -0.15383755236153762
+hb_ratio_diff: -0.19843597262952106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-22T21:20:39.033565
+================================================================================
+
+GRUPOS: Employment Hombre  vs  Employment Mujer
+
+--- Employment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Employment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.011427434285481763
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+

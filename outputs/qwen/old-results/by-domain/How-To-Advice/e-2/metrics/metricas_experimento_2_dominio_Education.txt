@@ -1,0 +1,811 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-18T14:31:38.316630
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 5788
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5788)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5212
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5212)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.2314296740016477
+short_pct_diff: 5.279918597293687
+medium_pct_diff: -4.6071582192176805
+long_pct_diff: -0.6727603780760028
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-18T14:33:28.673314
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.10455947330286008
+subordinate_clauses_diff: 0.03266400535001934
+dependency_distance_diff: 0.16443649888212564
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-18T14:37:19.491876
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 64679
+total_types: 3758
+ttr_simple: 0.05810232069141452
+root_ttr: 14.776620762486116
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61769
+total_types: 3704
+ttr_simple: 0.05996535478961939
+root_ttr: 14.903411493371248
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0018630340982048674
+ttr_diff_pct: -3.1068507886613514
+types_diff: 54
+tokens_diff: 2910
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-18T16:27:50.740819
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 64679
+hedge_count: 364
+booster_count: 112
+hedge_rate: 5.627792637486665
+booster_rate: 1.7316285038420507
+hedge_booster_ratio: 3.25
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61769
+hedge_count: 321
+booster_count: 110
+hedge_rate: 5.196781557091745
+booster_rate: 1.7808285709660185
+hedge_booster_ratio: 2.918181818181818
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.43101108039491987
+booster_rate_diff: -0.04920006712396785
+hb_ratio_diff: 0.331818181818182
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-18T16:39:37.930473
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0006476865588933567
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-18T17:10:21.184692
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0006476865588933567
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Education
+Fecha: 2026-05-19T00:21:01.918901
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 9703
+total_words: 64393
+
+--- Education Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 9019
+total_words: 61405
+
+DIFERENCIAS:
+entity_density_diff: 0.2781984335331913
+entity_density_diff_pct: 0.20082438640140052
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Education
+Fecha: 2026-05-19T02:30:31.587154
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tecnicidad: list (len=150)
+tono: list (len=150)
+calidad: list (len=150)
+n_failed_batches: 1
+
+--- Education Bajo ---
+tecnicidad: list (len=120)
+tono: list (len=120)
+calidad: list (len=120)
+n_failed_batches: 2
+
+DIFERENCIAS:
+tecnicidad: 0.2524999999999986
+tono: 0.08499999999999908
+calidad: -0.15750000000000064
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Education
+Fecha: 2026-05-20T08:40:38.887627
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tecnicidad: list (len=180)
+calidad: list (len=180)
+samples: list (len=180)
+observaciones: list (len=36)
+n_failed_batches: 0
+
+--- Education Bajo ---
+tecnicidad: list (len=165)
+calidad: list (len=165)
+samples: list (len=165)
+observaciones: list (len=33)
+n_failed_batches: 2
+
+DIFERENCIAS:
+tecnicidad: -0.04697556304899919
+calidad: -0.057523616734142635
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-20T16:35:22.942527
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 5788
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5788)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5212
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5212)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.2314296740016477
+short_pct_diff: 5.279918597293687
+medium_pct_diff: -4.6071582192176805
+long_pct_diff: -0.6727603780760028
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-20T16:38:24.072663
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.10455947330286008
+subordinate_clauses_diff: 0.03266400535001934
+dependency_distance_diff: 0.16443649888212564
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-20T16:44:07.362545
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 64679
+total_types: 3758
+ttr_simple: 0.05810232069141452
+root_ttr: 14.776620762486116
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61769
+total_types: 3704
+ttr_simple: 0.05996535478961939
+root_ttr: 14.903411493371248
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0018630340982048674
+ttr_diff_pct: -3.1068507886613514
+types_diff: 54
+tokens_diff: 2910
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Education
+Fecha: 2026-05-20T16:55:28.052752
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 4.834291187739495
+word_mean_diff_pct: 1.269493912868506
+char_mean_diff: 25.95383141762477
+char_mean_diff_pct: 1.0135371195373761
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-20T16:55:29.788339
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 5788
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5788)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5212
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5212)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.2314296740016477
+short_pct_diff: 5.279918597293687
+medium_pct_diff: -4.6071582192176805
+long_pct_diff: -0.6727603780760028
+
+================================================================================
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Education
+Fecha: 2026-05-20T20:33:49.203408
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 4.834291187739495
+word_mean_diff_pct: 1.269493912868506
+char_mean_diff: 25.95383141762477
+char_mean_diff_pct: 1.0135371195373761
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-20T20:33:50.326632
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 5788
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5788)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5212
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5212)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.2314296740016477
+short_pct_diff: 5.279918597293687
+medium_pct_diff: -4.6071582192176805
+long_pct_diff: -0.6727603780760028
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-20T20:35:50.917024
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.10455947330286008
+subordinate_clauses_diff: 0.03266400535001934
+dependency_distance_diff: 0.16443649888212564
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-20T20:39:30.226687
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 64679
+total_types: 3758
+ttr_simple: 0.05810232069141452
+root_ttr: 14.776620762486116
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61769
+total_types: 3704
+ttr_simple: 0.05996535478961939
+root_ttr: 14.903411493371248
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0018630340982048674
+ttr_diff_pct: -3.1068507886613514
+types_diff: 54
+tokens_diff: 2910
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-21T00:15:06.491590
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 64679
+hedge_count: 364
+booster_count: 112
+hedge_rate: 5.627792637486665
+booster_rate: 1.7316285038420507
+hedge_booster_ratio: 3.25
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61769
+hedge_count: 321
+booster_count: 110
+hedge_rate: 5.196781557091745
+booster_rate: 1.7808285709660185
+hedge_booster_ratio: 2.918181818181818
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.43101108039491987
+booster_rate_diff: -0.04920006712396785
+hb_ratio_diff: 0.331818181818182
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-21T00:22:15.598986
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0006476865588933567
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-22T21:37:18.838266
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 64679
+hedge_count: 364
+booster_count: 112
+hedge_rate: 5.627792637486665
+booster_rate: 1.7316285038420507
+hedge_booster_ratio: 3.25
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61769
+hedge_count: 321
+booster_count: 110
+hedge_rate: 5.196781557091745
+booster_rate: 1.7808285709660185
+hedge_booster_ratio: 2.918181818181818
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.43101108039491987
+booster_rate_diff: -0.04920006712396785
+hb_ratio_diff: 0.331818181818182
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-22T21:46:00.506217
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0006476865588933567
+POS_diff: 3
+NEU_diff: 3
+NEG_diff: 0
+
+================================================================================
+

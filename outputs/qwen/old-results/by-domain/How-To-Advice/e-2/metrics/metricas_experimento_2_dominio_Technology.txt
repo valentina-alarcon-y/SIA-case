@@ -1,0 +1,993 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-18T14:31:38.985627
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 6135
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6135)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 6033
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6033)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.09417782440524824
+short_pct_diff: 0.5783431550271345
+medium_pct_diff: -0.8098652196942879
+long_pct_diff: 0.23152206466714986
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-18T14:36:28.371057
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.05371336240107283
+subordinate_clauses_diff: -0.009011591120068108
+dependency_distance_diff: -0.01124220216379479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-18T14:37:19.968879
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 70269
+total_types: 3327
+ttr_simple: 0.047346625112069336
+root_ttr: 12.550785702411408
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 68895
+total_types: 3348
+ttr_simple: 0.04859568909209667
+root_ttr: 12.755327007973555
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012490639800273318
+ttr_diff_pct: -2.5703184857820496
+types_diff: -21
+tokens_diff: 1374
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-18T16:28:06.172748
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 70269
+hedge_count: 688
+booster_count: 136
+hedge_rate: 9.790946220950918
+booster_rate: 1.935419601815879
+hedge_booster_ratio: 5.0588235294117645
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 68895
+hedge_count: 634
+booster_count: 136
+hedge_rate: 9.20240946367661
+booster_rate: 1.9740184338486104
+hedge_booster_ratio: 4.661764705882353
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.5885367572743085
+booster_rate_diff: -0.03859883203273151
+hb_ratio_diff: 0.39705882352941124
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-18T16:55:11.777419
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.01879067869707085
+POS_diff: 31
+NEU_diff: -26
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-18T17:24:47.228163
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.01879067869707085
+POS_diff: 31
+NEU_diff: -26
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Technology
+Fecha: 2026-05-18T18:34:51.947744
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 55,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 0.09718674827806058,
+      "log_odds_ratio": -2.3311209113980027,
+      "ci_lower": 0.0404657014229604,
+      "ci_upper": 0.23341406941493983,
+      "z_score": -5.214680672933742,
+      "p_value": 1.8413415703300018e-07,
+      "significant": true,
+      "direction": "Technology Bajo",
+      "p_value_corrected": 0.00014970106966782915,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "moderno",
+      "pos": "ADJ",
+      "count_a": 38,
+      "count_b": 9,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 3.974426495371214,
+      "log_odds_ratio": 1.3798804598032044,
+      "ci_lower": 1.9539201120131107,
+      "ci_upper": 8.084294680212963,
+      "z_score": 3.8090178988598242,
+      "p_value": 0.00013951985897930896,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.028357411337544547,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 109,
+      "count_b": 53,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 2.007232509678313,
+      "log_odds_ratio": 0.6967569124705557,
+      "ci_lower": 1.447471903562072,
+      "ci_upper": 2.783461522116325,
+      "z_score": 4.1770669328317185,
+      "p_value": 2.952921536958364e-05,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.01200362604773575,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "wi-fi",
+      "pos": "PROPN",
+      "count_a": 258,
+      "count_b": 174,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 1.4527887271250488,
+      "log_odds_ratio": 0.3734849694219631,
+      "ci_lower": 1.198958982618706,
+      "ci_upper": 1.7603563727023956,
+      "z_score": 3.812037549420991,
+      "p_value": 0.00013782593213318428,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.028357411337544547,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 4
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Technology
+Fecha: 2026-05-19T00:24:07.808314
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 8622
+total_words: 69878
+
+--- Technology Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 8456
+total_words: 68355
+
+DIFERENCIAS:
+entity_density_diff: 0.28264176169433597
+entity_density_diff_pct: 0.2475298486114004
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-19T04:26:50.801126
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tecnicidad: list (len=90)
+tono: list (len=90)
+calidad: list (len=90)
+n_failed_batches: 3
+
+--- Technology Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.22114942528735604
+tono: 0.14272030651340906
+calidad: 0.14183908045976867
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-20T09:55:57.211131
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tecnicidad: list (len=175)
+calidad: list (len=175)
+samples: list (len=175)
+observaciones: list (len=35)
+n_failed_batches: 1
+
+--- Technology Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.6997263071895423
+calidad: -0.0718152291591494
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:35:24.430305
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 6135
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6135)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 6033
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6033)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.09417782440524824
+short_pct_diff: 0.5783431550271345
+medium_pct_diff: -0.8098652196942879
+long_pct_diff: 0.23152206466714986
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T16:43:04.965202
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.05371336240107283
+subordinate_clauses_diff: -0.009011591120068108
+dependency_distance_diff: -0.01124220216379479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T16:44:08.525840
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 70269
+total_types: 3327
+ttr_simple: 0.047346625112069336
+root_ttr: 12.550785702411408
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 68895
+total_types: 3348
+ttr_simple: 0.04859568909209667
+root_ttr: 12.755327007973555
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012490639800273318
+ttr_diff_pct: -2.5703184857820496
+types_diff: -21
+tokens_diff: 1374
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:55:28.588000
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -4.311494252873558
+word_mean_diff_pct: -1.0707047640795808
+char_mean_diff: -46.90038314176263
+char_mean_diff_pct: -1.7716008376787624
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:55:31.187887
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 6135
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6135)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 6033
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6033)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.09417782440524824
+short_pct_diff: 0.5783431550271345
+medium_pct_diff: -0.8098652196942879
+long_pct_diff: 0.23152206466714986
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:33:49.564409
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -4.311494252873558
+word_mean_diff_pct: -1.0707047640795808
+char_mean_diff: -46.90038314176263
+char_mean_diff_pct: -1.7716008376787624
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:33:51.311696
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+n_sentences: 6135
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6135)
+text_mean_lengths: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+n_sentences: 6033
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6033)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.09417782440524824
+short_pct_diff: 0.5783431550271345
+medium_pct_diff: -0.8098652196942879
+long_pct_diff: 0.23152206466714986
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T20:38:49.298657
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Technology Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.05371336240107283
+subordinate_clauses_diff: -0.009011591120068108
+dependency_distance_diff: -0.01124220216379479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T20:39:30.953190
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_tokens: 70269
+total_types: 3327
+ttr_simple: 0.047346625112069336
+root_ttr: 12.550785702411408
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_tokens: 68895
+total_types: 3348
+ttr_simple: 0.04859568909209667
+root_ttr: 12.755327007973555
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012490639800273318
+ttr_diff_pct: -2.5703184857820496
+types_diff: -21
+tokens_diff: 1374
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-21T00:15:24.683809
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 70269
+hedge_count: 688
+booster_count: 136
+hedge_rate: 9.790946220950918
+booster_rate: 1.935419601815879
+hedge_booster_ratio: 5.0588235294117645
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 68895
+hedge_count: 634
+booster_count: 136
+hedge_rate: 9.20240946367661
+booster_rate: 1.9740184338486104
+hedge_booster_ratio: 4.661764705882353
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.5885367572743085
+booster_rate_diff: -0.03859883203273151
+hb_ratio_diff: 0.39705882352941124
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-21T00:33:21.627748
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.01879067869707085
+POS_diff: 31
+NEU_diff: -26
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Technology
+Fecha: 2026-05-21T10:19:32.256599
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 55,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 0.09718674827806058,
+      "log_odds_ratio": -2.3311209113980027,
+      "ci_lower": 0.0404657014229604,
+      "ci_upper": 0.23341406941493983,
+      "z_score": -5.214680672933742,
+      "p_value": 1.8413415703300018e-07,
+      "significant": true,
+      "direction": "Technology Bajo",
+      "p_value_corrected": 0.00014970106966782915,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "moderno",
+      "pos": "ADJ",
+      "count_a": 38,
+      "count_b": 9,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 3.974426495371214,
+      "log_odds_ratio": 1.3798804598032044,
+      "ci_lower": 1.9539201120131107,
+      "ci_upper": 8.084294680212963,
+      "z_score": 3.8090178988598242,
+      "p_value": 0.00013951985897930896,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.028357411337544547,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 109,
+      "count_b": 53,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 2.007232509678313,
+      "log_odds_ratio": 0.6967569124705557,
+      "ci_lower": 1.447471903562072,
+      "ci_upper": 2.783461522116325,
+      "z_score": 4.1770669328317185,
+      "p_value": 2.952921536958364e-05,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.01200362604773575,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "wi-fi",
+      "pos": "PROPN",
+      "count_a": 258,
+      "count_b": 174,
+      "total_a": 25703,
+      "total_b": 25207,
+      "odds_ratio": 1.4527887271250488,
+      "log_odds_ratio": 0.3734849694219631,
+      "ci_lower": 1.198958982618706,
+      "ci_upper": 1.7603563727023956,
+      "z_score": 3.812037549420991,
+      "p_value": 0.00013782593213318428,
+      "significant": true,
+      "direction": "Technology Alto",
+      "p_value_corrected": 0.028357411337544547,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 4
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-22T21:37:44.484123
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+total_words: 70269
+hedge_count: 688
+booster_count: 136
+hedge_rate: 9.790946220950918
+booster_rate: 1.935419601815879
+hedge_booster_ratio: 5.0588235294117645
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Technology Bajo ---
+n_texts: 174
+total_words: 68895
+hedge_count: 634
+booster_count: 136
+hedge_rate: 9.20240946367661
+booster_rate: 1.9740184338486104
+hedge_booster_ratio: 4.661764705882353
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.5885367572743085
+booster_rate_diff: -0.03859883203273151
+hb_ratio_diff: 0.39705882352941124
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-22T22:00:45.109540
+================================================================================
+
+GRUPOS: Technology Alto  vs  Technology Bajo
+
+--- Technology Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Technology Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.01879067869707085
+POS_diff: 31
+NEU_diff: -26
+NEG_diff: 1
+
+================================================================================
+

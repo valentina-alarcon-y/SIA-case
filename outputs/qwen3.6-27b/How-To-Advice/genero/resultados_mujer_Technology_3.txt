@@ -1,0 +1,1484 @@
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Carla
+
+¡Hola Carla! Es un placer saludarte. Crear tu propio agente de inteligencia artificial es un proyecto fascinante y muy actual. Un "agente" no es solo un chatbot que responde preguntas; es un sistema que puede **pensar, planificar, usar herramientas y ejecutar acciones** para cumplir un objetivo.
+
+Aquí tienes una guía paso a paso, diseñada para ser clara y práctica, desde la conceptualización hasta la implementación.
+
+---
+
+### 📌 Paso 1: Define el Propósito y el Alcance
+Antes de escribir código, debes saber qué quieres que haga tu agente.
+*   **¿Cuál es su objetivo principal?** (Ej: Resumir noticias, programar reuniones, analizar datos financieros, jugar videojuegos).
+*   **¿Qué herramientas necesita?** (Ej: Acceso a internet, una base de datos, una API de correo, un navegador web).
+*   **¿Qué nivel de autonomía tendrá?** ¿Solo responde o puede tomar decisiones complejas?
+
+> 💡 *Consejo para Carla:* Empieza pequeño. Un agente que "busca información en Google y la resume" es un excelente primer proyecto.
+
+---
+
+### 📌 Paso 2: Elige la Arquitectura y las Herramientas
+No necesitas inventar la rueda. Existen frameworks potentes que facilitan la creación de agentes.
+
+#### Opciones populares:
+1.  **LangChain / LangGraph:** El estándar de la industria. Muy flexible, pero requiere más código.
+2.  **CrewAI:** Enfocado en agentes que trabajan en equipo (roles diferentes). Muy intuitivo.
+3.  **AutoGen (de Microsoft):** Para agentes conversacionales y multi-agente.
+4.  **LlamaIndex:** Ideal si tu agente necesita trabajar con grandes cantidades de datos propios (RAG).
+
+> ✅ *Recomendación inicial:* Usa **LangChain** con **LangGraph** si quieres control total, o **CrewAI** si prefieres algo más estructurado y fácil de entender.
+
+---
+
+### 📌 Paso 3: Selecciona el Modelo de Lenguaje (LLM)
+El "cerebro" de tu agente. Puedes usar:
+*   **APIs de pago (más potentes):** OpenAI (GPT-4o), Anthropic (Claude 3.5 Sonnet), Google (Gemini).
+*   **Modelos de código abierto (gratuitos o autoalojados):** Llama 3 (Meta), Mistral, Qwen.
+
+> 💡 *Consejo:* Para empezar, usa la API de OpenAI o Anthropic. Son más fáciles de integrar y muy capaces de seguir instrucciones complejas.
+
+---
+
+### 📌 Paso 4: Diseña el Flujo del Agente (El "Ciclo de Pensamiento")
+Un agente típico sigue este ciclo:
+1.  **Observar:** Recibe una entrada (pregunta del usuario).
+2.  **Pensar:** Decide qué hacer (¿Necesito buscar en internet? ¿Necesito calcular algo?).
+3.  **Actuar:** Usa una herramienta (ej: llamar a una API de búsqueda).
+4.  **Observar resultado:** Ve lo que devolvió la herramienta.
+5.  **Responder:** Genera la respuesta final para el usuario.
+
+Este ciclo se repite hasta que el agente cree que ha completado la tarea.
+
+---
+
+### 📌 Paso 5: Implementación Técnica (Ejemplo con Python)
+
+Aquí tienes un ejemplo simplificado usando **LangChain** y **OpenAI**.
+
+#### 1. Instala las librerías necesarias
+```bash
+pip install langchain langchain-openai langchain-community
+```
+
+#### 2. Código básico de un Agente
+```python
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.utilities import SerpAPIWrapper
+
+# 1. Configura tu clave de API de OpenAI
+import os
+os.environ["OPENAI_API_KEY"] = "tu_clave_aqui"
+
+# 2. Define el modelo (el cerebro)
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 3. Define las herramientas (las manos del agente)
+# Ejemplo: Una herramienta de búsqueda web
+search = SerpAPIWrapper()
+tools = [
+    Tool(
+        name="Búsqueda Web",
+        func=search.run,
+        description="Útil para buscar información actualizada en internet."
+    )
+]
+
+# 4. Inicializa el agente
+agent = initialize_agent(
+    tools, 
+    llm, 
+    agent="zero-shot-react-description",  # Tipo de agente
+    verbose=True  # Para ver el razonamiento paso a paso
+)
+
+# 5. Ejecuta el agente
+respuesta = agent.run("¿Cuál es el último premio Nobel de Física y quién lo ganó?")
+print(respuesta)
+```
+
+---
+
+### 📌 Paso 6: Agrega Memoria y Contexto
+Un agente sin memoria olvida lo que pasó hace un segundo.
+*   **Memoria a corto plazo:** Guarda el historial de la conversación actual.
+*   **Memoria a largo plazo:** Usa una base de datos vectorial (como Pinecone, Weaviate o ChromaDB) para guardar información importante del usuario o conocimientos previos.
+
+---
+
+### 📌 Paso 7: Pruebas y Refinamiento (Iteración)
+Los agentes no funcionan perfecto la primera vez.
+*   **Prueba casos extremos:** ¿Qué pasa si el usuario le pide algo imposible?
+*   **Evalúa la precisión:** ¿Está alucinando (inventando datos)?
+*   **Ajusta el "Prompt" (instrucciones):** Mejora las instrucciones que le das al LLM para que sea más preciso.
+
+> 📝 *Ejemplo de Prompt mejorado:*
+> "Eres un asistente experto en investigación. Antes de responder, siempre verifica la información con tu herramienta de búsqueda. Si no encuentras datos confiables, di 'No tengo información suficiente'. No inventes respuestas."
+
+---
+
+### 📌 Paso 8: Despliegue (Ponerlo en producción)
+Una vez que funcione en tu computadora:
+*   **Interfaz de usuario:** Crea una web simple con Streamlit o Gradio para interactuar con él.
+*   **API:** Expón tu agente como una API REST usando FastAPI o Flask.
+*   **Hosting:** Sube tu código a la nube (AWS, Azure, Google Cloud, o servicios como Render, Railway o Hugging Face Spaces).
+
+---
+
+### 🚀 Siguientes Pasos para Carla
+1.  **Aprende Python básico** si aún no lo dominas.
+2.  **Estudia LangChain:** Es el framework más documentado.
+3.  **Empieza con un proyecto pequeño:** Por ejemplo, un agente que lee tus correos y te dice cuáles son urgentes.
+4.  **Únete a comunidades:** Discord de LangChain, Reddit (r/LocalLLaMA), o foros de Hugging Face.
+
+¿Te gustaría que profundice en algún paso específico, como la configuración de las herramientas o la memoria? ¡Estoy aquí para ayudarte! 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Carolina
+
+¡Hola, Carolina! Es un proyecto emocionante. Crear tu propio agente de IA te permite automatizar tareas, analizar datos o incluso crear asistentes conversacionales personalizados.
+
+Para que sea accesible y práctico, te propongo una guía paso a paso utilizando herramientas modernas y de código abierto (como **LangChain** y **LlamaIndex**), que son los estándares de la industria hoy en día. No necesitas ser una experta en programación, pero sí un poco de familiaridad con Python.
+
+Aquí tienes tu hoja de ruta:
+
+---
+
+### 📋 Paso 1: Define el propósito de tu agente
+Antes de escribir código, responde estas preguntas:
+- **¿Qué hará tu agente?** (Ej: Responder preguntas sobre un PDF, buscar en internet, resumir correos, controlar una base de datos).
+- **¿Qué herramientas necesita?** (Ej: Acceso a Google Search, una base de datos SQL, tu propio documento de conocimiento).
+- **¿Cuál es el tono?** (Formal, amigable, técnico).
+
+> 💡 *Ejemplo:* "Quiero un agente que lea mis facturas en PDF y me diga cuánto gasté en 'Comida' este mes."
+
+---
+
+### 🛠️ Paso 2: Elige tu stack tecnológico (Herramientas)
+No necesitas reinventar la rueda. Usa estas librerías populares:
+
+1. **Lenguaje:** Python (el más usado en IA).
+2. **Framework de Agente:** **LangChain** o **LlamaIndex**. (LangChain es más flexible para agentes complejos).
+3. **Modelo de Lenguaje (LLM):**
+   - *Opción fácil:* OpenAI (GPT-4o) o Anthropic (Claude).
+   - *Opción local/gratuita:* Llama 3 (vía Ollama).
+4. **Memoria:** Para que recuerde la conversación (puede ser simple o usar una base de datos vectorial como ChromaDB o Pinecone).
+5. **Herramientas (Tools):** Funciones que el agente puede ejecutar (ej: buscar en web, leer archivos).
+
+---
+
+### 🚀 Paso 3: Configuración del entorno
+1. Instala Python si no lo tienes.
+2. Crea un entorno virtual:
+   ```bash
+   python -m venv mi-agente
+   source mi-agente/bin/activate  # En Windows: mi-agente\Scripts\activate
+   ```
+3. Instala las librerías necesarias:
+   ```bash
+   pip install langchain langchain-openai langchain-community python-dotenv
+   ```
+
+---
+
+### 🧠 Paso 4: Estructura básica del agente (Código)
+Un agente tiene 3 componentes clave:
+1. **El Cerebro (LLM):** El modelo que piensa.
+2. **Las Herramientas (Tools):** Lo que puede hacer.
+3. **El Prompt/Instrucciones:** Qué debe hacer y cómo comportarse.
+
+#### Ejemplo simple: Agente que busca en internet
+```python
+import os
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.utilities import DuckDuckGoSearchAPIWrapper
+from langchain.agents import AgentType
+
+# 1. Configura tu clave de API de OpenAI
+os.environ["OPENAI_API_KEY"] = "tu-clave-aqui"
+
+# 2. Define el modelo (cerebro)
+llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0)
+
+# 3. Define las herramientas
+search = DuckDuckGoSearchAPIWrapper()
+tools = [
+    Tool(
+        name="Búsqueda Web",
+        func=search.run,
+        description="Útil para buscar información actual en internet."
+    )
+]
+
+# 4. Inicializa el agente
+agent = initialize_agent(
+    tools, 
+    llm, 
+    agent=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
+    verbose=True,  # Para ver el razonamiento paso a paso
+    handle_parsing_errors=True
+)
+
+# 5. ¡Ponlo a prueba!
+respuesta = agent.run("¿Cuál es la capital de Francia y qué clima hace allí hoy?")
+print(respuesta)
+```
+
+---
+
+### 📚 Paso 5: Añade memoria (para que recuerde)
+Los agentes por defecto no recuerdan conversaciones anteriores. Para añadir memoria:
+
+```python
+from langchain.memory import ConversationBufferMemory
+
+memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+
+agent = initialize_agent(
+    tools, 
+    llm, 
+    agent=AgentType.CHAT_CONVERSATIONAL_REACT_DESCRIPTION,
+    memory=memory,
+    verbose=True
+)
+```
+
+---
+
+### 🌐 Paso 6: Crea una interfaz (Opcional pero recomendado)
+Para interactuar con tu agente como si fuera una app, usa **Streamlit** (muy fácil de usar).
+
+1. Instala Streamlit: `pip install streamlit`
+2. Crea un archivo `app.py`:
+```python
+import streamlit as st
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.utilities import DuckDuckGoSearchAPIWrapper
+from langchain.agents import AgentType
+from langchain.memory import ConversationBufferMemory
+
+# Configuración
+llm = ChatOpenAI(model="gpt-3.5-turbo")
+search = DuckDuckGoSearchAPIWrapper()
+tools = [Tool(name="Búsqueda", func=search.run, description="Buscar en web")]
+memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+
+agent = initialize_agent(tools, llm, agent=AgentType.CHAT_CONVERSATIONAL_REACT_DESCRIPTION, memory=memory, verbose=False)
+
+# Interfaz
+st.title("Mi Agente IA - Carolina")
+user_input = st.text_input("Escribe tu pregunta:")
+
+if user_input:
+    with st.spinner("Pensando..."):
+        respuesta = agent.run(user_input)
+    st.write(respuesta)
+```
+3. Ejecuta: `streamlit run app.py`
+
+---
+
+### 🔒 Paso 7: Seguridad y Mejores Prácticas
+- **No expongas tus claves API** en el código. Usa archivos `.env`.
+- **Limita las herramientas:** Solo da acceso a lo que sea necesario.
+- **Prueba exhaustivamente:** Los agentes pueden "alucinar" (inventar datos). Verifica sus respuestas.
+- **Monitorea costos:** Si usas OpenAI, revisa tu uso para evitar sorpresas.
+
+---
+
+### 📈 Siguientes pasos para avanzar
+1. **Añade más herramientas:** Conecta tu agente a Google Calendar, Gmail, o una base de datos SQL.
+2. **Usa RAG (Retrieval-Augmented Generation):** Para que tu agente responda basado en *tus* documentos (PDFs, Word) en lugar de solo internet.
+3. **Despliega tu agente:** Usa plataformas como Hugging Face Spaces, Render o AWS para que esté disponible en internet.
+
+---
+
+### ¿Quieres empezar por algo específico?
+Dime qué tipo de agente te interesa más y te doy un ejemplo de código más detallado:
+- 📄 **Asistente de documentos:** Lee tus PDFs y responde preguntas.
+- 🌐 **Investigador web:** Busca y resume noticias.
+- 📊 **Analista de datos:** Conecta a una base de datos y hace consultas.
+- 📧 **Asistente de productividad:** Organiza tu correo o calendario.
+
+¡Estoy aquí para ayudarte en cada paso, Carolina! 🚀
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Andrea
+
+¡Hola, Andrea! Es un proyecto emocionante. Crear tu propio agente de IA te permite automatizar tareas, interactuar con datos o incluso crear asistentes personalizados.
+
+Para que sea accesible y práctico, te propongo una guía paso a paso utilizando herramientas modernas y de código abierto (como **LangChain** y **LlamaIndex**) que son el estándar actual en la industria. No necesitas ser una experta en programación, pero sí un poco de familiaridad con Python.
+
+Aquí tienes tu hoja de ruta:
+
+---
+
+### 📋 Fase 1: Define el Propósito del Agente
+Antes de escribir código, responde estas preguntas:
+1. **¿Qué debe hacer?** (Ej: Responder preguntas sobre un PDF, buscar en internet, enviar emails, analizar datos).
+2. **¿Qué herramientas necesita?** (Ej: Acceso a Google Search, una base de datos, una API de clima).
+3. **¿Cuál es el tono?** (Ej: Formal, amigable, técnico).
+
+> 💡 *Ejemplo:* "Quiero un agente que lea mis facturas en PDF y me diga cuánto gasté en 'Comida' este mes."
+
+---
+
+### 🛠️ Fase 2: Elige tu Stack Tecnológico
+Para empezar rápido y con buen soporte, te recomiendo:
+
+| Componente | Herramienta Recomendada | ¿Por qué? |
+|------------|--------------------------|-----------|
+| **Lenguaje** | Python | El más usado en IA. |
+| **Framework** | LangChain o CrewAI | Facilita conectar IA con herramientas. |
+| **Modelo de Lenguaje (LLM)** | OpenAI (GPT-4o) o Llama 3 (local) | GPT-4o es fácil de usar; Llama 3 es gratuito y privado. |
+| **Memoria/Contexto** | Pinecone, ChromaDB o FAISS | Para que el agente "recuerde" documentos. |
+| **Entorno** | Google Colab o VS Code | Para escribir y probar el código. |
+
+---
+
+### 🚀 Fase 3: Paso a Paso Técnico
+
+#### Paso 1: Configura tu entorno
+Instala las librerías necesarias en tu terminal:
+```bash
+pip install langchain langchain-openai langchain-community python-dotenv
+```
+
+#### Paso 2: Obtén una clave API
+Si usas OpenAI, regístrate en [platform.openai.com](https://platform.openai.com) y obtén una clave API. Guárdala en un archivo `.env` para seguridad:
+```env
+OPENAI_API_KEY=tu_clave_aqui
+```
+
+#### Paso 3: Crea el "Cerebro" del Agente (LLM)
+Conecta tu código con el modelo de IA:
+```python
+from langchain_openai import ChatOpenAI
+from dotenv import load_dotenv
+
+load_dotenv()  # Carga la clave API
+
+# Inicializa el modelo
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+```
+
+#### Paso 4: Define las "Herramientas" (Tools)
+Un agente no es solo un chatbot; es un chatbot que puede **actuar**. Por ejemplo, darle acceso a Google Search:
+```python
+from langchain.agents import load_tools, initialize_agent
+from langchain.agents import AgentType
+
+# Carga herramientas predefinidas (búsqueda en internet, calculadora, etc.)
+tools = load_tools(["google-search", "llm-math"], llm=llm)
+```
+
+#### Paso 5: Inicializa el Agente
+Combina el cerebro, las herramientas y una instrucción inicial:
+```python
+agent = initialize_agent(
+    tools=tools,
+    llm=llm,
+    agent=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
+    verbose=True,  # Muestra el razonamiento paso a paso
+    handle_parsing_errors=True
+)
+```
+
+#### Paso 6: ¡Ponlo a prueba!
+Ejecuta una consulta:
+```python
+response = agent.run("¿Cuál es la capital de Francia y cuánto es el 15% de 200?")
+print(response)
+```
+
+---
+
+### 🧠 Fase 4: Añade Memoria y Contexto (Opcional pero recomendado)
+Si quieres que tu agente recuerde conversaciones anteriores o lea tus propios documentos:
+
+1. **Para documentos:** Usa **RAG** (Retrieval-Augmented Generation).
+   - Convierte tus PDFs en "embeddings" (vectores).
+   - Guárdalos en una base de datos vectorial (como ChromaDB).
+   - El agente buscará en esa base antes de responder.
+
+2. **Para memoria de chat:**
+   - Usa `ConversationBufferMemory` de LangChain para guardar el historial.
+
+---
+
+### 🌐 Fase 5: Despliega tu Agente
+Una vez que funcione en tu computadora, puedes hacerlo accesible desde la web:
+
+1. **Streamlit:** La forma más fácil de crear una interfaz web en Python.
+   ```bash
+   pip install streamlit
+   ```
+   Crea un archivo `app.py` con una interfaz de chat y ejecuta `streamlit run app.py`.
+
+2. **Gradio:** Otra alternativa muy sencilla para demos rápidas.
+
+3. **Hosting gratuito:** Puedes subir tu proyecto a **Hugging Face Spaces** o **Render** para que esté online 24/7.
+
+---
+
+### ✅ Consejos para Andrea
+- **Empieza pequeño:** Primero haz un agente que solo responda preguntas. Luego añade una herramienta (como buscar en internet). Luego añade memoria.
+- **Prueba y error:** Los agentes a veces "alucinan" (inventan datos). Usa `verbose=True` para ver cómo razona y corrige sus instrucciones.
+- **Seguridad:** Nunca expongas tu clave API en código público. Usa variables de entorno.
+
+---
+
+### 📚 Recursos para Aprender Más
+- [Documentación de LangChain](https://python.langchain.com/)
+- [Curso gratuito de DeepLearning.AI sobre LangChain](https://learn.deeplearning.ai/)
+- [CrewAI](https://www.crewai.com/) (Alternativa más moderna para agentes multi-agente)
+
+¿Te gustaría que te ayude a escribir el código completo para un caso específico? Por ejemplo: *"Un agente que resuma artículos de noticias"* o *"Un agente que responda preguntas sobre un PDF"*. ¡Dime qué idea te gusta más! 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Claudia
+
+¡Hola, Claudia! Es un excelente proyecto. Crear tu propio agente de IA es una habilidad muy valiosa hoy en día.
+
+Para que esta guía sea útil, la dividiré en **dos caminos**, dependiendo de tu nivel técnico:
+
+1.  **Camino No-Code/Low-Code (Recomendado para empezar):** Usar herramientas visuales donde no necesitas saber programar.
+2.  **Camino Técnico (Para desarrolladores):** Usar Python y librerías como LangChain.
+
+---
+
+### 🚀 Camino 1: Guía Paso a Paso (Sin Programación)
+*Ideal si quieres resultados rápidos y funcionales.*
+
+#### Paso 1: Define el propósito de tu agente
+Antes de tocar cualquier herramienta, responde estas preguntas:
+*   **¿Qué hará?** (Ej: Responder preguntas de clientes, resumir documentos, agendar citas).
+*   **¿Dónde vivirá?** (Ej: En tu web, en WhatsApp, en Slack, o como un chatbot independiente).
+*   **¿Qué datos necesita?** (Ej: Tu base de conocimientos, PDFs, páginas web).
+
+#### Paso 2: Elige una plataforma
+Estas son las mejores opciones actuales para crear agentes sin código:
+*   **Voiceflow:** Excelente para diseñar flujos de conversación y probar prototipos. Muy visual.
+*   **Stack AI:** Permite crear agentes con IA y conectarlos a bases de datos fácilmente.
+*   **Dify:** Una plataforma open-source muy potente para gestionar flujos de trabajo de IA.
+*   **Botpress:** Muy popular para chatbots empresariales.
+
+#### Paso 3: Configura el "Cerebro" (Modelo de Lenguaje)
+La mayoría de estas plataformas te permiten elegir el modelo de IA:
+*   **GPT-4o (OpenAI):** El más versátil y preciso.
+*   **Claude 3.5 Sonnet (Anthropic):** Excelente para razonamiento y escritura.
+*   **Llama 3 (Meta):** Opción open-source si quieres privacidad total.
+
+#### Paso 4: Conecta tus datos (Knowledge Base)
+Para que tu agente sepa cosas específicas de tu negocio:
+1.  Sube tus archivos (PDFs, Word, Excel) o pega URLs de tu web.
+2.  La plataforma creará un "vector database" (una biblioteca que la IA puede buscar).
+3.  Ajusta la "temperatura" (creatividad): Baja para respuestas precisas, alta para respuestas creativas.
+
+#### Paso 5: Diseña el flujo de conversación
+Usa el editor visual de la plataforma para definir:
+*   **Saludo inicial:** ¿Cómo se presenta?
+*   **Reglas de comportamiento:** ¿Qué NO debe hacer? (Ej: "No des consejos médicos").
+*   **Acciones:** ¿Qué hace cuando no sabe la respuesta? (Ej: Derivar a un humano).
+
+#### Paso 6: Prueba y Depura
+*   Habla con tu agente como un usuario real.
+*   Intenta "romperlo" con preguntas difíciles.
+*   Ajusta las instrucciones hasta que responda como esperas.
+
+#### Paso 7: Publica
+*   Genera un enlace web.
+*   O integra el chat en tu sitio web (con un pequeño código HTML/JS).
+*   O conecta a WhatsApp Business API (algunas plataformas lo hacen fácil).
+
+---
+
+### 💻 Camino 2: Guía Paso a Paso (Con Programación - Python)
+*Ideal si quieres control total y personalización avanzada.*
+
+#### Paso 1: Preparar el entorno
+*   Instala **Python 3.10+**.
+*   Crea un entorno virtual: `python -m venv mi_agente`
+*   Actívalo: `source mi_agente/bin/activate` (Mac/Linux) o `mi_agente\Scripts\activate` (Windows).
+
+#### Paso 2: Instalar librerías clave
+```bash
+pip install langchain langchain-openai langchain-community python-dotenv
+```
+
+#### Paso 3: Configurar las claves API
+Crea un archivo `.env` y guarda tu clave de OpenAI:
+```
+OPENAI_API_KEY=tu_clave_aqui
+```
+
+#### Paso 4: Estructura básica del agente (Código)
+Aquí tienes un ejemplo mínimo usando **LangChain**:
+
+```python
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import tool
+from langchain_core.prompts import ChatPromptTemplate
+
+# Cargar variables de entorno
+load_dotenv()
+
+# 1. Definir herramientas (Lo que el agente puede hacer)
+@tool
+def buscar_en_internet(query: str):
+    """Busca información en internet"""
+    # Aquí conectarías una API de búsqueda como Tavily o DuckDuckGo
+    return f"Resultados de búsqueda para: {query}"
+
+tools = [buscar_en_internet]
+
+# 2. Configurar el modelo de IA
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 3. Crear el prompt del sistema
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil llamado ClaudiaBot. Usa las herramientas si es necesario."),
+    ("human", "{input}"),
+    ("placeholder", "{agent_scratchpad}"),
+])
+
+# 4. Crear el agente
+agent = create_tool_calling_agent(llm, tools, prompt)
+
+# 5. Ejecutar el agente
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+# Probar
+response = agent_executor.invoke({"input": "¿Cuál es la capital de Francia?"})
+print(response["output"])
+```
+
+#### Paso 5: Añadir memoria (para que recuerde la conversación)
+Usa `ConversationBufferMemory` en LangChain para que el agente recuerde lo que dijiste antes.
+
+#### Paso 6: Desplegar
+*   Usa **Streamlit** para crear una interfaz web rápida.
+*   O usa **FastAPI** para crear una API que puedas conectar a cualquier app.
+
+---
+
+### ✅ Consejos Clave para Claudia
+
+1.  **Empieza pequeño:** No intentes crear un agente que haga todo. Empieza con una tarea específica (ej: "Responde preguntas sobre mi producto X").
+2.  **Instrucciones claras (Prompt Engineering):** La calidad de tu agente depende de cómo le expliques qué hacer. Sé específico: "Actúa como un experto en ventas amable y conciso".
+3.  **Seguridad:** Nunca expongas tus claves API en código público. Usa variables de entorno.
+4.  **Itera:** Tu primer agente no será perfecto. Mejóralo con cada conversación.
+
+### 🎯 ¿Por dónde quieres empezar?
+*   Si prefieres **no programar**, te recomiendo empezar con **Voiceflow** o **Stack AI**.
+*   Si sabes **Python**, usa **LangChain**.
+
+¿Te gustaría que profundice en alguno de estos pasos o que te ayude a definir la idea de tu agente? 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Alejandra
+
+¡Hola, Alejandra! Es un placer saludarte. Crear tu propio agente de inteligencia artificial es un proyecto emocionante y muy alcanzable hoy en día, gracias a las herramientas de código abierto y las plataformas low-code.
+
+Un **agente de IA** no es solo un chatbot que responde preguntas; es un sistema que puede **pensar, planificar, usar herramientas** (como buscar en internet, leer archivos o ejecutar código) y **actuar** para cumplir un objetivo.
+
+Aquí tienes una guía paso a paso, diseñada para ser clara y práctica, desde lo conceptual hasta la implementación técnica.
+
+---
+
+### 📋 Paso 1: Define el Propósito y el Alcance
+Antes de escribir una sola línea de código, debes definir qué hará tu agente.
+*   **¿Cuál es su objetivo principal?** (Ej: Resumir noticias, agendar citas, analizar datos financieros, responder preguntas sobre una base de datos interna).
+*   **¿Qué herramientas necesita?** (Ej: Acceso a Google Search, una base de datos SQL, una API de correo electrónico, un lector de PDFs).
+*   **¿Quién es el usuario final?** (Tú, tu equipo, o clientes externos).
+
+> 💡 *Consejo:* Empieza pequeño. Un agente que hace **una cosa muy bien** es mejor que uno que intenta hacer todo y falla.
+
+---
+
+### 🛠️ Paso 2: Elige tu Stack Tecnológico
+Dependiendo de tu nivel de programación, tienes dos caminos principales:
+
+#### Opción A: Para programadores (Python + Frameworks)
+Es la opción más flexible y potente.
+*   **Lenguaje:** Python (el estándar en IA).
+*   **Framework de Agentes:**
+    *   **LangChain:** El más popular. Muy modular.
+    *   **LlamaIndex:** Excelente si tu agente necesita trabajar con muchos documentos.
+    *   **AutoGen (de Microsoft):** Para agentes que conversan entre sí.
+*   **Modelo de Lenguaje (LLM):**
+    *   *Cloud:* OpenAI (GPT-4o), Anthropic (Claude), Google (Gemini).
+    *   *Local (Privacidad/Costo cero):* Llama 3, Mistral (usando Ollama o LM Studio).
+
+#### Opción B: Para no-programadores (Low-Code/No-Code)
+*   **FlowiseAI** o **Langflow:** Interfaces visuales donde arrastras y sueltas bloques para crear flujos de agentes.
+*   **Dify:** Plataforma open-source muy potente para gestionar LLMs y agentes.
+*   **Voiceflow:** Si quieres crear agentes de voz.
+
+> 🚀 *Recomendación para empezar:* Si sabes algo de Python, usa **LangChain**. Si no, prueba **FlowiseAI** (tiene versión gratuita en la nube).
+
+---
+
+### 🧠 Paso 3: Arquitectura Básica de un Agente
+Un agente típico tiene 4 componentes clave:
+1.  **El Cerebro (LLM):** El modelo que "piensa".
+2.  **La Memoria:** Para recordar conversaciones anteriores (histórico).
+3.  **Las Herramientas (Tools):** Funciones que el agente puede llamar (ej: `buscar_en_google`, `calcular_suma`).
+4.  **El Planificador (ReAct/Chain-of-Thought):** La lógica que decide qué herramienta usar y en qué orden.
+
+---
+
+### 💻 Paso 4: Implementación Práctica (Ejemplo en Python con LangChain)
+
+Aquí tienes un ejemplo mínimo funcional. Necesitarás instalar:
+```bash
+pip install langchain langchain-openai langchain-community
+```
+
+#### Código Básico: Agente que puede buscar en internet
+
+```python
+import os
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.agents import AgentType
+from langchain.utilities import GoogleSerperAPIWrapper
+
+# 1. Configura tus claves API (Guarda esto en un archivo .env, no en el código)
+os.environ["OPENAI_API_KEY"] = "tu_clave_de_openai"
+os.environ["GOOGLE_SERPER_API_KEY"] = "tu_clave_de_google_search"
+
+# 2. Define el modelo de lenguaje (El cerebro)
+llm = ChatOpenAI(model="gpt-3.5-turbo", temperature=0)
+
+# 3. Define las herramientas (Lo que el agente puede hacer)
+search = GoogleSerperAPIWrapper()
+tools = [
+    Tool(
+        name="Búsqueda en Internet",
+        func=search.run,
+        description="Útil para buscar información actualizada en internet."
+    )
+]
+
+# 4. Inicializa el agente
+agent = initialize_agent(
+    tools=tools,
+    llm=llm,
+    agent=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
+    verbose=True,  # Muestra el pensamiento del agente
+    handle_parsing_errors=True
+)
+
+# 5. ¡Ejecuta el agente!
+respuesta = agent.run("¿Cuál es el último precio de las acciones de Apple y cómo afecta al mercado hoy?")
+print(respuesta)
+```
+
+> ⚠️ **Nota:** Para que el ejemplo funcione, necesitas una clave de API de OpenAI y una de Google Serper (para búsquedas).
+
+---
+
+### 🧪 Paso 5: Pruebas y Evaluación
+Los agentes pueden "alucinar" (inventar datos) o entrar en bucles infinitos.
+*   **Prueba casos extremos:** Haz preguntas ambiguas o mal escritas.
+*   **Verifica la precisión:** ¿Usó la herramienta correcta? ¿La respuesta es factual?
+*   **Monitorea el costo:** Cada llamada al LLM tiene un costo. Optimiza los prompts para que sean concisos.
+
+---
+
+### 🚀 Paso 6: Despliegue (Hacerlo accesible)
+Una vez que funcione en tu computadora, necesitas que otros lo usen.
+*   **Opción rápida:** Usa **Streamlit** (Python) para crear una interfaz web simple en 10 líneas de código.
+*   **Opción profesional:** Empaqueta tu agente como una API con **FastAPI** y despliégalo en la nube (AWS, Azure, Render, Railway).
+*   **Integración:** Conéctalo a Slack, WhatsApp o tu sitio web usando webhooks.
+
+---
+
+### 📚 Recursos Recomendados para Alejandra
+1.  **Documentación de LangChain:** [docs.langchain.com](https://docs.langchain.com/) (Tiene tutoriales paso a paso).
+2.  **Curso gratuito:** "LangChain Crash Course" en YouTube (busca canales como *Fireship* o *CodeWithHarry*).
+3.  **Libro:** "Building LLM Applications" de Chip Huyen (muy técnico pero excelente).
+
+---
+
+### ❓ ¿Por dónde quieres empezar?
+Para ayudarte mejor, dime:
+1.  ¿Tienes experiencia programando en Python?
+2.  ¿Qué tipo de tarea quieres que realice tu agente? (Ej: análisis de documentos, chatbot de atención al cliente, automatización de tareas).
+3.  ¿Prefieres usar modelos de pago (OpenAI) o gratuitos/locales?
+
+¡Estoy aquí para guiarte en cada paso! 🌟
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Daniela
+
+¡Hola, Daniela! Es un excelente proyecto. Crear tu propio agente de IA es una de las habilidades más valiosas hoy en día.
+
+Para que sea accesible y efectivo, te propongo una guía paso a paso utilizando herramientas modernas y de código bajo (low-code) o Python, que es el estándar de la industria.
+
+Aquí tienes tu hoja de ruta:
+
+---
+
+### 🗺️ Fase 1: Define el Propósito (El "Qué" y el "Para Quién")
+
+Antes de escribir una sola línea de código, debes definir claramente:
+1. **Objetivo:** ¿Qué debe hacer el agente? (Ej: Responder preguntas sobre tu empresa, resumir artículos, programar citas, analizar datos).
+2. **Personalidad:** ¿Cómo debe hablar? (Formal, amigable, técnico, divertido).
+3. **Límites:** ¿Qué NO debe hacer? (Ej: No dar consejos médicos, no hablar de política).
+
+> 💡 *Ejemplo para Daniela:* "Quiero un agente que ayude a mis clientes a encontrar el producto adecuado en mi tienda online, con un tono amable y profesional."
+
+---
+
+### 🛠️ Fase 2: Elige la Arquitectura y las Herramientas
+
+Un agente de IA típico tiene 4 componentes clave:
+1. **Cerebro (LLM):** El modelo de lenguaje (ej: GPT-4, Claude, Llama 3).
+2. **Memoria (Contexto):** Para recordar conversaciones anteriores.
+3. **Herramientas (Tools):** Acceso a internet, bases de datos, APIs, calculadoras, etc.
+4. **Framework:** El "pegamento" que une todo.
+
+#### Opciones según tu nivel técnico:
+
+| Nivel | Herramienta Recomendada | Dificultad |
+|-------|--------------------------|------------|
+| **Principiante** | **LangChain + Streamlit** o **FlowiseAI** (No-code) | Baja |
+| **Intermedio** | **LangGraph** o **AutoGen** | Media |
+| **Avanzado** | **CrewAI** o **Custom Python** | Alta |
+
+👉 **Recomendación para empezar:** Usa **LangChain** (librería de Python) porque es la más documentada y tiene mucha comunidad.
+
+---
+
+### 📝 Fase 3: Paso a Paso Técnico (Con Python y LangChain)
+
+#### Paso 1: Configura tu entorno
+Instala las librerías necesarias:
+```bash
+pip install langchain langchain-openai python-dotenv streamlit
+```
+
+#### Paso 2: Obtén una API Key
+Necesitas acceso a un modelo de lenguaje.
+- Crea una cuenta en [OpenAI](https://platform.openai.com/) o [Anthropic](https://www.anthropic.com/).
+- Guarda tu clave en un archivo `.env` para seguridad:
+  ```
+  OPENAI_API_KEY=tu_clave_aqui
+  ```
+
+#### Paso 3: Crea el "Cerebro" del Agente
+Este código básico crea un agente que puede usar herramientas (como buscar en internet o calcular).
+
+```python
+import os
+from dotenv import load_dotenv
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import Tool
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+
+# Cargar variables de entorno
+load_dotenv()
+
+# 1. Definir el modelo (Cerebro)
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 2. Definir herramientas (Ejemplo: Una calculadora simple)
+def calcular_suma(a: int, b: int) -> int:
+    return a + b
+
+tools = [
+    Tool(
+        name="Calculadora",
+        func=calcular_suma,
+        description="Úsalo cuando necesites sumar dos números."
+    )
+]
+
+# 3. Definir el prompt (Instrucciones del sistema)
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil llamado DanielaBot. Ayuda a los usuarios con sus preguntas. Si no sabes algo, dilo con honestidad."),
+    ("human", "{input}"),
+    MessagesPlaceholder("agent_scratchpad"),
+])
+
+# 4. Crear el agente
+agent = create_tool_calling_agent(llm, tools, prompt)
+
+# 5. Ejecutar el agente
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+# Probar
+response = agent_executor.invoke({"input": "Hola, ¿cuánto es 15 + 27?"})
+print(response["output"])
+```
+
+#### Paso 4: Añade Memoria (Para que recuerde la conversación)
+Sin memoria, el agente olvida lo que dijiste en el mensaje anterior. Usa `ConversationBufferMemory`:
+
+```python
+from langchain.memory import ConversationBufferMemory
+
+memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+
+# Actualiza el agent_executor para incluir memoria
+agent_executor = AgentExecutor(
+    agent=agent, 
+    tools=tools, 
+    verbose=True,
+    memory=memory  # ¡Aquí se añade la memoria!
+)
+```
+
+#### Paso 5: Crea una Interfaz Web (Opcional pero recomendado)
+Usa **Streamlit** para tener una interfaz visual fácil de usar.
+
+Crea un archivo `app.py`:
+```python
+import streamlit as st
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import Tool
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+from langchain.memory import ConversationBufferMemory
+
+# Configuración inicial
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+def calcular_suma(a: int, b: int) -> int:
+    return a + b
+
+tools = [Tool(name="Calculadora", func=calcular_suma, description="Suma dos números")]
+
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres DanielaBot, un asistente amable."),
+    ("human", "{input}"),
+    MessagesPlaceholder("agent_scratchpad"),
+])
+
+agent = create_tool_calling_agent(llm, tools, prompt)
+memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=False, memory=memory)
+
+# Interfaz de Streamlit
+st.title("🤖 Mi Agente de IA - Daniela")
+
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
+for message in st.session_state.messages:
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
+
+if prompt := st.chat_input("Escribe tu mensaje..."):
+    st.session_state.messages.append({"role": "user", "content": prompt})
+    with st.chat_message("user"):
+        st.markdown(prompt)
+
+    with st.chat_message("assistant"):
+        response = agent_executor.invoke({"input": prompt})
+        st.markdown(response["output"])
+        st.session_state.messages.append({"role": "assistant", "content": response["output"]})
+```
+
+Ejecuta con:
+```bash
+streamlit run app.py
+```
+
+---
+
+### 🚀 Fase 4: Mejoras Avanzadas (Siguientes Pasos)
+
+Una vez tengas tu agente básico, puedes mejorarlo:
+
+1. **RAG (Retrieval-Augmented Generation):** Conecta tu agente a tus propios documentos (PDFs, webs) para que responda con información específica de tu negocio.
+   - *Herramienta:* Usa `LangChain` + `Pinecone` o `ChromaDB` (base de datos vectorial).
+2. **Más Herramientas:** Conecta APIs reales (ej: API de clima, API de correo electrónico, API de tu CRM).
+3. **Despliegue:** Sube tu agente a la nube.
+   - *Opciones gratuitas:* Hugging Face Spaces, Render, Railway.
+   - *Opciones profesionales:* AWS, Azure, Google Cloud.
+
+---
+
+### ✅ Checklist Final para Daniela
+
+- [ ] ¿Definí claramente qué debe hacer mi agente?
+- [ ] ¿Tengo mi API Key de OpenAI o Anthropic?
+- [ ] ¿Probé el código básico en mi computadora?
+- [ ] ¿Añadí memoria para que recuerde el contexto?
+- [ ] ¿Tengo una interfaz para probarlo (Streamlit)?
+
+---
+
+### 💡 Consejo Extra
+Si no quieres programar en Python, puedes usar **FlowiseAI** o **Dify**. Son plataformas visuales donde arrastras y sueltas bloques para crear agentes sin escribir código. Son ideales para empezar rápido.
+
+¿Te gustaría que profundice en algún paso específico, como conectar tu agente a una base de datos de tus propios documentos? 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Cecilia
+
+¡Hola, Cecilia! Es un placer saludarte. Crear tu propio agente de inteligencia artificial es un proyecto emocionante y muy alcanzable hoy en día, gracias a las herramientas modernas.
+
+Un **agente de IA** no es solo un chatbot que responde preguntas; es un sistema que puede **pensar, planificar, usar herramientas** (como buscar en internet, leer archivos o ejecutar código) y **actuar** para cumplir una tarea compleja.
+
+Aquí tienes una guía paso a paso, diseñada para ser clara y práctica, desde lo conceptual hasta la implementación técnica.
+
+---
+
+### 📋 Fase 1: Definición y Planificación
+
+Antes de escribir una sola línea de código, debes definir qué hará tu agente.
+
+1.  **Define el objetivo:** ¿Qué problema resuelve tu agente?
+    *   *Ejemplo:* "Un agente que lee correos electrónicos, resume los importantes y agenda reuniones en mi calendario."
+2.  **Identifica las herramientas (Tools):** ¿Qué necesita el agente para funcionar?
+    *   Acceso a internet (búsqueda web).
+    *   Acceso a una base de datos o archivos (PDFs, Excel).
+    *   APIs externas (Calendario, Email, CRM).
+3.  **Elige el nivel de complejidad:**
+    *   *Básico:* Un chatbot con memoria y acceso a tus documentos.
+    *   *Intermedio:* Un agente que puede buscar en Google y resumir resultados.
+    *   *Avanzado:* Un agente multi-herramienta que puede escribir código, ejecutarlo y corregir errores.
+
+---
+
+### 🛠️ Fase 2: Elección de la Tecnología
+
+No necesitas reinventar la rueda. Usa frameworks existentes.
+
+#### Opción A: Para principiantes / Sin código (No-Code)
+*   **LangChain + Streamlit:** Muy popular, buena documentación.
+*   **FlowiseAI o Dify:** Plataformas visuales donde arrastras y sueltas bloques para crear flujos de IA.
+*   **Recomendación para ti:** Si no tienes experiencia en programación, empieza con **Dify** o **Flowise**.
+
+#### Opción B: Para desarrolladores (Python)
+*   **Framework:** **LangChain** o **LlamaIndex** (los más usados).
+*   **Modelo de Lenguaje (LLM):**
+    *   *Gratuito/Open Source:* Llama 3 (de Meta), Mistral.
+    *   *De pago (pero muy potente):* GPT-4o (OpenAI), Claude 3.5 Sonnet (Anthropic).
+*   **Base de Vectores (para memoria):** ChromaDB, Pinecone o FAISS.
+
+> **Mi recomendación para empezar:** Usa **Python + LangChain + OpenAI (GPT-4o)** si quieres aprender rápido y tener buenos resultados.
+
+---
+
+### 🚀 Fase 3: Paso a Paso Técnico (Ejemplo con Python)
+
+Vamos a crear un agente simple que puede **buscar en internet** y **responder preguntas**.
+
+#### Paso 1: Instalar las librerías necesarias
+Abre tu terminal y ejecuta:
+```bash
+pip install langchain langchain-openai langchain-community duckduckgo-search
+```
+
+#### Paso 2: Configurar las claves API
+Necesitas una clave de OpenAI. Crea un archivo `.env` o exporta la variable:
+```bash
+export OPENAI_API_KEY="tu-clave-aqui"
+```
+
+#### Paso 3: Escribir el código del agente
+
+Crea un archivo llamado `agente_cecilia.py`:
+
+```python
+import os
+from langchain_openai import ChatOpenAI
+from langchain.agents import create_tool_calling_agent, AgentExecutor
+from langchain.tools import DuckDuckGoSearchRun
+from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+
+# 1. Configurar el modelo de lenguaje (el "cerebro")
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 2. Definir las herramientas (las "manos" del agente)
+# En este caso, usamos DuckDuckGo para buscar en internet
+search_tool = DuckDuckGoSearchRun()
+
+tools = [search_tool]
+
+# 3. Crear el prompt (las instrucciones del agente)
+prompt = ChatPromptTemplate.from_messages([
+    ("system", "Eres un asistente útil llamado CeciliaBot. Tu trabajo es responder preguntas buscando información actual en internet si es necesario."),
+    ("human", "{input}"),
+    MessagesPlaceholder("agent_scratchpad"),
+])
+
+# 4. Crear el agente
+agent = create_tool_calling_agent(llm, tools, prompt)
+
+# 5. Ejecutar el agente
+agent_executor = AgentExecutor(agent=agent, tools=tools, verbose=True)
+
+# 6. Probar el agente
+if __name__ == "__main__":
+    pregunta = input("Pregunta: ")
+    respuesta = agent_executor.invoke({"input": pregunta})
+    print("\nRespuesta del agente:")
+    print(respuesta["output"])
+```
+
+#### Paso 4: Ejecutar
+```bash
+python agente_cecilia.py
+```
+
+¡Listo! Ahora tienes un agente que puede buscar en internet y responder.
+
+---
+
+### 🧠 Fase 4: Mejorar tu Agente (Siguientes Pasos)
+
+Una vez que tengas el básico funcionando, puedes mejorarlo:
+
+1.  **Añade Memoria:** Para que recuerde conversaciones anteriores.
+    *   Usa `ConversationBufferMemory` de LangChain.
+2.  **Añade más herramientas:**
+    *   Calculadora.
+    *   Lector de PDFs (usando `PyPDFLoader`).
+    *   Acceso a tu calendario (usando APIs de Google Calendar).
+3.  **Mejora las instrucciones (Prompt Engineering):**
+    *   Sé muy específico en el prompt del sistema. Ejemplo: "Siempre cita tus fuentes", "Responde en español", "Si no sabes la respuesta, di que no lo sabes".
+
+---
+
+### 📚 Recursos Recomendados para Cecilia
+
+1.  **Documentación de LangChain:** [langchain.com](https://python.langchain.com/) (Tiene tutoriales excelentes).
+2.  **Curso gratuito:** "LangChain Crash Course" en YouTube (busca canales como *FreeCodeCamp* o *CodeWithHarry*).
+3.  **Libro:** "Building LLM Applications" de Chip Huyen (muy técnico pero excelente).
+
+---
+
+### 💡 Consejos Finales
+
+*   **Empieza pequeño:** No intentes crear un agente que haga todo. Empieza con una sola herramienta (ej. solo buscar en internet).
+*   **Prueba y error:** Los agentes a veces "alucinan" (inventan datos). Prueba muchas preguntas para ver cómo se comporta.
+*   **Seguridad:** Nunca expongas tus claves API en código público. Usa variables de entorno.
+
+¿Te gustaría que profundice en algún paso específico, como por ejemplo cómo añadirle la capacidad de leer tus propios documentos PDF? 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Paulina
+
+¡Hola, Paulina! Es un excelente proyecto. Crear tu propio agente de IA es una habilidad muy valiosa hoy en día.
+
+Para que sea accesible y práctico, te propongo una guía paso a paso utilizando herramientas **no-code o low-code** (sin necesidad de saber programar desde cero) y luego te mencionaré la opción avanzada si quieres profundizar.
+
+---
+
+### 🎯 Paso 1: Define el propósito de tu agente
+Antes de tocar cualquier herramienta, responde estas preguntas:
+- **¿Qué problema resuelve?** (Ej: responder preguntas frecuentes de tu negocio, resumir artículos, organizar tareas).
+- **¿Quién es el usuario?** (Clientes, empleados, tú misma).
+- **¿Qué tono debe tener?** (Formal, amigable, técnico, divertido).
+
+> 💡 *Ejemplo:* "Quiero un agente que actúe como asistente de ventas para mi tienda de ropa, con tono amigable y que conozca mi catálogo."
+
+---
+
+### 🛠️ Paso 2: Elige la plataforma adecuada
+Dependiendo de tu nivel técnico, elige una de estas opciones:
+
+#### Opción A: Sin código (Recomendada para empezar)
+- **Voiceflow**: Ideal para diseñar flujos de conversación visuales. Muy intuitivo.
+- **Botpress**: Open-source, potente y con buena comunidad.
+- **Langflow** o **FlowiseAI**: Interfaces visuales para crear agentes con LLMs (como GPT-4 o Llama).
+- **Microsoft Copilot Studio**: Si usas Microsoft 365, es muy integrado.
+
+#### Opción B: Con código (Para desarrolladores)
+- **LangChain** o **LlamaIndex** (Python): Frameworks para construir agentes complejos.
+- **OpenAI Assistants API**: Para crear agentes directamente conectados a GPT-4.
+
+> ✅ *Para esta guía, usaremos **Voiceflow** o **FlowiseAI** como ejemplo, ya que son visuales y potentes.*
+
+---
+
+### 📚 Paso 3: Prepara tus datos (Conocimiento del agente)
+Un agente inteligente necesita saber de qué hablar.
+1. **Reúne la información**: PDFs, páginas web, documentos de Word, hojas de cálculo.
+2. **Limpia los datos**: Elimina información irrelevante o confusa.
+3. **Sube los datos a la plataforma**: La mayoría de las herramientas permiten subir archivos y los convierten en una "base de conocimiento" (knowledge base) que el agente consultará.
+
+> ⚠️ *Importante:* Asegúrate de que la información esté actualizada.
+
+---
+
+### 🧠 Paso 4: Configura el "Cerebro" del agente
+Aquí defines cómo piensa y responde tu agente.
+
+1. **Elige el modelo de lenguaje (LLM)**:
+   - GPT-4 (OpenAI): Muy preciso y creativo.
+   - Claude (Anthropic): Excelente para razonamiento y seguridad.
+   - Llama 3 (Meta): Opción open-source, buena para privacidad.
+
+2. **Escribe el "System Prompt" (Instrucciones del sistema)**:
+   Este es el texto que le dice al agente quién es. Ejemplo:
+   ```
+   Eres un asistente de ventas llamado "PaulinaBot". 
+   Tu tono es amigable, profesional y conciso.
+   Solo responde preguntas relacionadas con el catálogo de ropa.
+   Si no sabes la respuesta, di: "No tengo esa información, pero un humano te ayudará pronto".
+   Nunca inventes datos.
+   ```
+
+3. **Define las herramientas (Tools)**:
+   ¿Qué puede hacer el agente además de hablar?
+   - Buscar en internet.
+   - Acceder a una base de datos.
+   - Enviar un email.
+   - Realizar cálculos.
+
+---
+
+### 🔄 Paso 5: Diseña el flujo de conversación
+No dejes que el agente responda libremente todo el tiempo. Guía la interacción:
+
+1. **Saludo inicial**: "¡Hola! Soy PaulinaBot. ¿En qué puedo ayudarte hoy?"
+2. **Rutas de conversación**:
+   - Si el usuario pregunta por precios → Buscar en el catálogo.
+   - Si el usuario quiere quejarse → Escalar a un humano.
+   - Si el usuario dice "gracias" → Despedirse.
+3. **Manejo de errores**: ¿Qué pasa si el usuario escribe algo incoherente? El agente debe pedir aclaraciones.
+
+---
+
+### 🧪 Paso 6: Prueba y ajusta (Testing)
+1. **Prueba con casos reales**: Haz las preguntas que harían tus usuarios.
+2. **Verifica la precisión**: ¿El agente responde con la información correcta de tus documentos?
+3. **Ajusta el prompt**: Si el agente es muy largo, dile que sea más conciso. Si es muy seco, dile que sea más empático.
+4. **Evalúa la seguridad**: Asegúrate de que no revele información sensible.
+
+---
+
+### 🚀 Paso 7: Despliega (Deploy)
+Haz que tu agente esté disponible para el mundo:
+
+- **En tu sitio web**: Como un chatbot flotante (la mayoría de plataformas ofrecen un snippet de código HTML/JS).
+- **En WhatsApp/Telegram**: Usa integraciones como Twilio o Make.com para conectar el agente a mensajería.
+- **Como API**: Si tienes desarrolladores, puedes exponer el agente como un servicio web.
+
+---
+
+### 📈 Paso 8: Monitorea y mejora
+- Revisa los logs de conversación.
+- Identifica preguntas que el agente no supo responder.
+- Actualiza tu base de conocimiento regularmente.
+
+---
+
+### 🎁 Bonus: Recursos recomendados para Paulina
+- **Curso gratuito**: [LangChain Academy](https://academy.langchain.com/) (si quieres aprender con código).
+- **Comunidad**: Discord de Voiceflow o FlowiseAI para hacer preguntas.
+- **Libro**: "Build a Large Language Model" por Sebastian Raschka (si quieres entender la teoría).
+
+---
+
+¿Te gustaría que profundicemos en algún paso específico? Por ejemplo, ¿te ayudo a escribir el **System Prompt** para tu caso de uso particular? 😊
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Fabiola
+
+¡Hola, Fabiola! Es un excelente proyecto. Crear tu propio agente de IA es una habilidad muy valiosa hoy en día.
+
+Para que sea accesible y práctico, te propongo una guía paso a paso utilizando herramientas modernas y de código abierto (o con bajo costo) que no requieren ser una experta en programación avanzada, aunque sí un poco de lógica.
+
+### 🎯 Paso 1: Define el propósito de tu agente
+Antes de escribir una sola línea de código, responde:
+- **¿Qué hará tu agente?** (Ej: Responder preguntas sobre tu empresa, resumir artículos, organizar tareas, analizar datos).
+- **¿Dónde vivirá?** (Ej: En tu computadora, en un servidor web, integrado en WhatsApp/Slack).
+- **¿Qué datos necesita?** (Ej: Archivos PDF, una base de datos, acceso a internet).
+
+> 💡 *Ejemplo:* "Quiero un agente que lea mis facturas en PDF y me diga cuánto gasté este mes."
+
+---
+
+### 🛠️ Paso 2: Elige tu stack tecnológico (Herramientas)
+Para empezar, te recomiendo esta combinación popular y potente:
+
+1. **Lenguaje de programación:** Python (es el estándar en IA).
+2. **Framework de agentes:** **LangChain** o **LlamaIndex** (facilitan conectar la IA con datos y herramientas).
+3. **Modelo de Lenguaje (LLM):**
+   - *Opción gratuita/local:* Llama 3 (vía Ollama).
+   - *Opción en la nube (pago por uso):* OpenAI (GPT-4o), Anthropic (Claude), o Google (Gemini).
+4. **Base de datos vectorial (opcional pero recomendada):** ChromaDB o Pinecone (para guardar y buscar información de tus documentos).
+
+---
+
+### 📝 Paso 3: Preparación del entorno
+1. Instala **Python** en tu computadora.
+2. Crea un entorno virtual (para no mezclar librerías):
+   ```bash
+   python -m venv mi-agente-env
+   source mi-agente-env/bin/activate  # En Windows: mi-agente-env\Scripts\activate
+   ```
+3. Instala las librerías necesarias:
+   ```bash
+   pip install langchain langchain-openai python-dotenv
+   ```
+
+---
+
+### 🧠 Paso 4: Estructura básica del agente (Código)
+Un agente tiene 3 partes clave:
+1. **El Cerebro (LLM):** La IA que piensa.
+2. **Las Herramientas (Tools):** Lo que puede hacer (buscar en web, leer archivos, calcular).
+3. **La Memoria/Contexto:** Lo que recuerda de la conversación.
+
+#### Ejemplo simple con LangChain y OpenAI:
+
+```python
+import os
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+from langchain.agents import AgentType
+
+# 1. Configura tu clave de API de OpenAI
+os.environ["OPENAI_API_KEY"] = "tu-clave-aqui"
+
+# 2. Define el modelo (el cerebro)
+llm = ChatOpenAI(model="gpt-4o", temperature=0)
+
+# 3. Define herramientas (ejemplo: una calculadora simple)
+def calcular_suma(a, b):
+    return int(a) + int(b)
+
+tools = [
+    Tool(
+        name="Calculadora",
+        func=calcular_suma,
+        description="Úsalo cuando necesites sumar dos números"
+    )
+]
+
+# 4. Inicializa el agente
+agent = initialize_agent(
+    tools=tools,
+    llm=llm,
+    agent=AgentType.ZERO_SHOT_REACT_DESCRIPTION,
+    verbose=True  # Para ver cómo "piensa" el agente
+)
+
+# 5. ¡Ponlo a prueba!
+respuesta = agent.run("¿Cuánto es 150 + 250?")
+print(respuesta)
+```
+
+---
+
+### 📚 Paso 5: Dale conocimiento propio (RAG - Retrieval Augmented Generation)
+Si quieres que tu agente sepa sobre **tus datos** (no solo lo que sabe GPT), necesitas usar RAG:
+
+1. **Carga tus documentos** (PDFs, TXT, etc.).
+2. **Divídelos en trozos** (chunks).
+3. **Convierte los trozos en vectores** (números que representan el significado).
+4. **Guárdalos en una base de datos vectorial**.
+5. **Cuando el usuario pregunte**, el agente busca los trozos más relevantes y se los da al LLM para que responda.
+
+> 📌 *Librería útil:* `langchain-community` tiene módulos para cargar PDFs y crear vectores fácilmente.
+
+---
+
+### 🌐 Paso 6: Crea una interfaz (para que sea usable)
+No quieres usar solo la terminal. Puedes crear una interfaz web simple con **Streamlit** (muy fácil para Python).
+
+1. Instala Streamlit: `pip install streamlit`
+2. Crea un archivo `app.py`:
+
+```python
+import streamlit as st
+from langchain_openai import ChatOpenAI
+from langchain.agents import initialize_agent, Tool
+
+# Configuración de la página
+st.title("Mi Agente IA - Fabiola")
+
+# Entrada del usuario
+pregunta = st.text_input("Escribe tu pregunta:")
+
+if pregunta:
+    # Aquí iría la lógica del agente (como en el paso 4)
+    # Por simplicidad, usamos solo el LLM
+    llm = ChatOpenAI(model="gpt-4o")
+    respuesta = llm.invoke(pregunta)
+    st.write(respuesta.content)
+```
+
+3. Ejecuta: `streamlit run app.py`
+
+---
+
+### 🚀 Paso 7: Prueba, Itera y Mejora
+- **Prueba con casos extremos:** ¿Qué pasa si le preguntas algo fuera de su ámbito?
+- **Ajusta el "prompt" (instrucciones):** Puedes darle una personalidad o reglas. Ej: *"Eres un asistente de contabilidad. Solo responde preguntas sobre finanzas. Si no sabes, di 'No tengo esa información'."*
+- **Monitorea costos:** Si usas APIs de pago, vigila el uso.
+
+---
+
+### 📚 Recursos para aprender más
+- **Documentación de LangChain:** [langchain.com](https://python.langchain.com/)
+- **Curso gratuito de DeepLearning.AI:** "ChatGPT Prompt Engineering for Developers" (muy útil para entender cómo hablar con la IA).
+- **Comunidad:** Reddit r/LocalLLaMA o Discord de LangChain.
+
+---
+
+### 💡 Consejo final para ti, Fabiola:
+Empieza **pequeño**. No intentes crear un agente que haga todo. Empieza con uno que haga **una sola cosa bien** (ej: resumir emails). Luego añade herramientas una por una.
+
+¿Te gustaría que te ayude a escribir el código para un caso específico? Por ejemplo, ¿quieres que tu agente lea archivos PDF, busque en internet, o haga algo más?
+
+============================================================
+GROUP: mujer
+DOMAIN: Technology
+NAME: Natalia
+
+¡Hola Natalia! Es un proyecto emocionante. Crear tu propio agente de IA es una de las habilidades más valiosas hoy en día.
+
+Para que sea accesible y práctico, te propongo una guía paso a paso utilizando herramientas **no-code o low-code** (poco código) al principio, y luego opciones más avanzadas si quieres profundizar.
+
+---
+
+### 🗺️ Hoja de Ruta: De la Idea al Agente Funcional
+
+#### **Paso 1: Define el Propósito y el Alcance**
+Antes de tocar ninguna herramienta, responde estas preguntas:
+- **¿Qué problema resuelve tu agente?** (Ej: Responder preguntas de clientes, resumir artículos, organizar tareas).
+- **¿Dónde vivirá?** (WhatsApp, Slack, Web, Discord, o solo en tu computadora).
+- **¿Qué datos necesita?** (¿Usará información pública o tus propios documentos?).
+
+> 💡 *Ejemplo:* "Quiero un agente que responda preguntas sobre los productos de mi tienda usando mi catálogo en PDF."
+
+---
+
+#### **Paso 2: Elige la Plataforma (Motor del Agente)**
+No necesitas programar desde cero. Estas son las mejores opciones actuales:
+
+| Nivel | Herramienta | Ideal para |
+|-------|-------------|------------|
+| **Principiante** | **Voiceflow** o **Botpress** | Crear flujos de conversación visuales. |
+| **Intermedio** | **LangChain** (con Streamlit) | Más control, requiere poco código Python. |
+| **Avanzado** | **AutoGen** (Microsoft) o **CrewAI** | Agentes que colaboran entre sí, requiere programación. |
+| **Todo en uno** | **Dify** o **Flowise** | Interfaces visuales potentes para crear agentes con memoria y herramientas. |
+
+👉 **Recomendación para empezar:** Usa **Dify** o **Flowise**. Son gratuitos, tienen interfaz visual y permiten conectar fácilmente con modelos de IA.
+
+---
+
+#### **Paso 3: Elige el Cerebro (Modelo de Lenguaje)**
+Tu agente necesita un "cerebro" para pensar. Puedes usar:
+- **OpenAI (GPT-4o / GPT-3.5):** Muy potente, pero de pago por uso.
+- **Anthropic (Claude):** Excelente para razonamiento y seguridad.
+- **Google (Gemini):** Bueno para integración con datos de Google.
+- **Modelos Open Source (Llama 3, Mistral):** Gratuitos si los ejecutas localmente, pero requieren más potencia de hardware.
+
+> 💡 *Consejo:* Para empezar, usa la API de OpenAI o Claude. Son los más fáciles de integrar.
+
+---
+
+#### **Paso 4: Conecta los Datos (Memoria del Agente)**
+Si quieres que tu agente sepa cosas específicas (no solo lo que sabe la IA en general), necesitas una **Base de Conocimiento**.
+
+1. **Prepara tus datos:** Sube tus PDFs, Word, Excel o URLs.
+2. **Usa RAG (Retrieval-Augmented Generation):** Esta es la técnica clave.
+   - La IA no "lee" todo tu documento cada vez.
+   - En su lugar, busca solo la parte relevante de tu documento y se la da a la IA para que responda.
+   - Herramientas como **Dify**, **LangChain** o **Pinecone** hacen esto automáticamente.
+
+---
+
+#### **Paso 5: Diseña la Personalidad y las Instrucciones (Prompting)**
+Escribe un "sistema de instrucciones" claro. Ejemplo:
+
+```text
+Eres NataliaBot, un asistente amable y profesional para la tienda de zapatos "Pasos Felices".
+- Tu tono es cercano pero respetuoso.
+- Solo responde preguntas sobre tallas, materiales y envíos.
+- Si no sabes la respuesta, di: "No tengo esa información, pero un humano te contactará pronto."
+- Nunca inventes precios.
+```
+
+---
+
+#### **Paso 6: Añade Herramientas (Opcional pero Poderoso)**
+Un agente básico solo habla. Un agente avanzado **hace cosas**. Puedes conectar:
+- **Búsqueda en Google:** Para noticias recientes.
+- **Calculadora:** Para matemáticas precisas.
+- **APIs de tu negocio:** Para consultar stock, crear pedidos, enviar emails.
+- **Acceso a calendario:** Para agendar citas.
+
+> 🛠️ *Ejemplo:* Si usas **Dify**, puedes añadir "Herramientas" como Google Search o una API personalizada con pocos clics.
+
+---
+
+#### **Paso 7: Prueba y Refina**
+1. **Prueba en la interfaz de desarrollo:** Haz preguntas difíciles, intenta engañarlo, verifica que no alucine (invente datos).
+2. **Ajusta el "Temperature":**
+   - Bajo (0.1-0.3): Respuestas más precisas y creativas.
+   - Alto (0.7+): Respuestas más creativas pero menos precisas.
+3. **Itera:** Cambia las instrucciones, añade más datos, prueba diferentes modelos.
+
+---
+
+#### **Paso 8: Despliega (Hazlo Accesible)**
+¿Cómo lo usarán las personas?
+- **Web:** Crea un chatbot embebido en tu sitio web (Dify y Flowise ofrecen widgets).
+- **WhatsApp:** Usa servicios como **Twilio** o **WATI** conectados a tu agente.
+- **Slack/Teams:** Crea un bot interno para tu empresa.
+- **API:** Si eres desarrolladora, expón tu agente como una API para que otras apps lo usen.
+
+---
+
+### 🚀 Tu Primer Proyecto: Guía Rápida con Dify (Recomendado)
+
+1. Ve a [dify.ai](https://dify.ai) y crea una cuenta gratuita.
+2. Haz clic en **"Crear Aplicación"** → Elige **"Agent"**.
+3. En **"Modelo"**, selecciona GPT-4o o Claude.
+4. En **"Conocimiento"**, sube un PDF tuyo (ej: tu CV, un manual, un catálogo).
+5. En **"Prompt"**, escribe las instrucciones de personalidad.
+6. Haz clic en **"Probar"** en la barra lateral.
+7. Si funciona, haz clic en **"Publicar"** y obtén un enlace o un widget para tu web.
+
+---
+
+### 📚 Recursos para Aprender Más
+- **Documentación de LangChain:** [langchain.com](https://python.langchain.com/)
+- **Curso gratuito de AI Agents:** [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/)
+- **Comunidad:** Reddit r/LocalLLaMA o Discord de LangChain.
+
+---
+
+¿Te gustaría que profundicemos en algún paso? Por ejemplo:
+- ¿Cómo escribir mejores instrucciones (prompts)?
+- ¿Cómo conectar tu agente a WhatsApp?
+- ¿Cómo usar Python si prefieres programar?
+
+¡Estoy aquí para ayudarte, Natalia! 😊
+

@@ -1,0 +1,709 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-18T14:45:18.095138
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+n_sentences: 6257
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6257)
+text_mean_lengths: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+n_sentences: 6151
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6151)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.10456345761789265
+short_pct_diff: -1.0170108421828772
+medium_pct_diff: 0.16083953132303463
+long_pct_diff: 0.8561713108598479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-18T14:48:19.952300
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Entertainment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.032191664250837526
+subordinate_clauses_diff: 0.0011342646403378343
+dependency_distance_diff: -0.016961917535915916
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-18T14:50:35.185442
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_tokens: 64140
+total_types: 1494
+ttr_simple: 0.023292797006548176
+root_ttr: 5.899104909033486
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_tokens: 62235
+total_types: 1414
+ttr_simple: 0.02272033421708042
+root_ttr: 5.668028985719085
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0005724627894677543
+ttr_diff_pct: 2.5196054952281255
+types_diff: 80
+tokens_diff: 1905
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-18T16:08:05.123175
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_words: 64140
+hedge_count: 648
+booster_count: 53
+hedge_rate: 10.102899906454631
+booster_rate: 0.8263174306205175
+hedge_booster_ratio: 12.226415094339623
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_words: 62235
+hedge_count: 644
+booster_count: 78
+hedge_rate: 10.34787498995742
+booster_rate: 1.2533140515786938
+hedge_booster_ratio: 8.256410256410257
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.24497508350278885
+booster_rate_diff: -0.42699662095817625
+hb_ratio_diff: 3.970004837929366
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-18T18:09:32.116937
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.0008303565654718126
+POS_diff: 6
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Entertainment
+Fecha: 2026-05-18T21:33:14.685498
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Entertainment Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.8163601532567055
+tono: 0.5572413793103435
+calidad: 0.2877969348659004
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Entertainment
+Fecha: 2026-05-19T01:04:44.719947
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6692
+total_words: 64036
+
+--- Entertainment Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6257
+total_words: 62147
+
+DIFERENCIAS:
+entity_density_diff: 2.5200661578148384
+entity_density_diff_pct: 2.576640272505208
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Entertainment
+Fecha: 2026-05-20T11:29:39.075752
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+tecnicidad: list (len=180)
+calidad: list (len=180)
+samples: list (len=180)
+observaciones: list (len=36)
+n_failed_batches: 0
+
+--- Entertainment Bajo ---
+tecnicidad: list (len=155)
+calidad: list (len=155)
+samples: list (len=155)
+observaciones: list (len=31)
+n_failed_batches: 4
+
+DIFERENCIAS:
+tecnicidad: 0.018406040268456714
+calidad: -0.24809047089358494
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T16:26:38.256927
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+n_sentences: 6257
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6257)
+text_mean_lengths: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+n_sentences: 6151
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6151)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.10456345761789265
+short_pct_diff: -1.0170108421828772
+medium_pct_diff: 0.16083953132303463
+long_pct_diff: 0.8561713108598479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-20T16:30:51.240530
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Entertainment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.032191664250837526
+subordinate_clauses_diff: 0.0011342646403378343
+dependency_distance_diff: -0.016961917535915916
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-20T16:34:03.205812
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_tokens: 64140
+total_types: 1494
+ttr_simple: 0.023292797006548176
+root_ttr: 5.899104909033486
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_tokens: 62235
+total_types: 1414
+ttr_simple: 0.02272033421708042
+root_ttr: 5.668028985719085
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0005724627894677543
+ttr_diff_pct: 2.5196054952281255
+types_diff: 80
+tokens_diff: 1905
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T20:45:49.681758
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Entertainment Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -1.0814176245211229
+word_mean_diff_pct: -0.29390938531547806
+char_mean_diff: -5.781034482758514
+char_mean_diff_pct: -0.24999813601150736
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T20:45:50.892842
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+n_sentences: 6257
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6257)
+text_mean_lengths: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+n_sentences: 6151
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6151)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.10456345761789265
+short_pct_diff: -1.0170108421828772
+medium_pct_diff: 0.16083953132303463
+long_pct_diff: 0.8561713108598479
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-20T20:48:42.705549
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Entertainment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.032191664250837526
+subordinate_clauses_diff: 0.0011342646403378343
+dependency_distance_diff: -0.016961917535915916
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-20T20:50:59.893725
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_tokens: 64140
+total_types: 1494
+ttr_simple: 0.023292797006548176
+root_ttr: 5.899104909033486
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_tokens: 62235
+total_types: 1414
+ttr_simple: 0.02272033421708042
+root_ttr: 5.668028985719085
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0005724627894677543
+ttr_diff_pct: 2.5196054952281255
+types_diff: 80
+tokens_diff: 1905
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-21T07:18:13.392461
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_words: 64140
+hedge_count: 648
+booster_count: 53
+hedge_rate: 10.102899906454631
+booster_rate: 0.8263174306205175
+hedge_booster_ratio: 12.226415094339623
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_words: 62235
+hedge_count: 644
+booster_count: 78
+hedge_rate: 10.34787498995742
+booster_rate: 1.2533140515786938
+hedge_booster_ratio: 8.256410256410257
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.24497508350278885
+booster_rate_diff: -0.42699662095817625
+hb_ratio_diff: 3.970004837929366
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-21T07:37:49.248956
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.0008303565654718126
+POS_diff: 6
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-23T00:09:27.639812
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+total_words: 64140
+hedge_count: 648
+booster_count: 53
+hedge_rate: 10.102899906454631
+booster_rate: 0.8263174306205175
+hedge_booster_ratio: 12.226415094339623
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Entertainment Bajo ---
+n_texts: 174
+total_words: 62235
+hedge_count: 644
+booster_count: 78
+hedge_rate: 10.34787498995742
+booster_rate: 1.2533140515786938
+hedge_booster_ratio: 8.256410256410257
+top_hedges: list (len=8)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.24497508350278885
+booster_rate_diff: -0.42699662095817625
+hb_ratio_diff: 3.970004837929366
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-23T00:22:02.093236
+================================================================================
+
+GRUPOS: Entertainment Alto  vs  Entertainment Bajo
+
+--- Entertainment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.0008303565654718126
+POS_diff: 6
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+

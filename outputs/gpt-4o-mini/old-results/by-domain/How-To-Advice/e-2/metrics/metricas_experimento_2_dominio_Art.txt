@@ -1,0 +1,2037 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-18T14:45:17.533143
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 6683
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6683)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6295
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6295)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.4409667119477625
+short_pct_diff: 1.932448186613172
+medium_pct_diff: -0.8929679077364554
+long_pct_diff: -1.039480278876721
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-18T14:45:57.721270
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01742170176678348
+subordinate_clauses_diff: 0.01574264966866168
+dependency_distance_diff: -0.04245258339201552
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-18T14:50:34.824445
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 65816
+total_types: 1395
+ttr_simple: 0.02119545399295004
+root_ttr: 5.437615131669885
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 65174
+total_types: 1410
+ttr_simple: 0.021634394083530243
+root_ttr: 5.523087511327124
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00043894009058020184
+ttr_diff_pct: -2.0288993945726292
+types_diff: -15
+tokens_diff: 642
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-18T16:07:52.280314
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 65816
+hedge_count: 559
+booster_count: 56
+hedge_rate: 8.49337547101009
+booster_rate: 0.8508569344840161
+hedge_booster_ratio: 9.982142857142858
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 65174
+hedge_count: 586
+booster_count: 41
+hedge_rate: 8.991315555282782
+booster_rate: 0.6290852180317305
+hedge_booster_ratio: 14.292682926829269
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.49794008427269176
+booster_rate_diff: 0.22177171645228566
+hb_ratio_diff: -4.310540069686411
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T17:59:55.586275
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0029698871846856045
+POS_diff: -3
+NEU_diff: 9
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Art
+Fecha: 2026-05-18T18:38:15.437875
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "calidad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.12865560236699172,
+      "log_odds_ratio": -2.0506161938493226,
+      "ci_lower": 0.04220060777009019,
+      "ci_upper": 0.39222809563764044,
+      "z_score": -3.605626313290334,
+      "p_value": 0.00031140097574855474,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "borde",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 44,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.16417528712962828,
+      "log_odds_ratio": -1.8068205979824439,
+      "ci_lower": 0.07573800574929415,
+      "ci_upper": 0.3558784607204565,
+      "z_score": -4.577454101588465,
+      "p_value": 4.706690156730531e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0004942024664567057,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "tercer",
+      "pos": "ADJ",
+      "count_a": 34,
+      "count_b": 6,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 5.1702586577592164,
+      "log_odds_ratio": 1.6429227177832086,
+      "ci_lower": 2.2363607140211186,
+      "ci_upper": 11.95315872816826,
+      "z_score": 3.8423014300196754,
+      "p_value": 0.00012188601536888832,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.005688014050548122,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "izquierda",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.20217308943384413,
+      "log_odds_ratio": -1.5986310701062654,
+      "ci_lower": 0.08069971033215746,
+      "ci_upper": 0.5064944833505501,
+      "z_score": -3.4117526847856725,
+      "p_value": 0.0006454664634316654,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "derecha",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.20217308943384413,
+      "log_odds_ratio": -1.5986310701062654,
+      "ci_lower": 0.08069971033215746,
+      "ci_upper": 0.5064944833505501,
+      "z_score": -3.4117526847856725,
+      "p_value": 0.0006454664634316654,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "vivo",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 23,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.2279824199998668,
+      "log_odds_ratio": -1.478486758264202,
+      "ci_lower": 0.09009444898686599,
+      "ci_upper": 0.576905507647566,
+      "z_score": -3.1212870905443446,
+      "p_value": 0.0018006239918892941,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.028009706540500133,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "dibuj",
+      "pos": "NOUN",
+      "count_a": 10,
+      "count_b": 40,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.2525461824240949,
+      "log_odds_ratio": -1.3761611463015297,
+      "ci_lower": 0.12810238452975492,
+      "ci_upper": 0.49787968031281915,
+      "z_score": -3.9738032916221835,
+      "p_value": 7.073398744439352e-05,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.003875288503075169,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "fundamental",
+      "pos": "ADJ",
+      "count_a": 25,
+      "count_b": 6,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.8214955296481166,
+      "log_odds_ratio": 1.340641845910275,
+      "ci_lower": 1.615171767920807,
+      "ci_upper": 9.041656357032469,
+      "z_score": 3.0511569662957174,
+      "p_value": 0.0022796136669362976,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.03191459133710817,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "elija",
+      "pos": "ADJ",
+      "count_a": 32,
+      "count_b": 8,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.7245256315486257,
+      "log_odds_ratio": 1.314939496486907,
+      "ci_lower": 1.750414705650436,
+      "ci_upper": 7.925031214193304,
+      "z_score": 3.413225529734614,
+      "p_value": 0.0006419878985972627,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "estructura",
+      "pos": "NOUN",
+      "count_a": 45,
+      "count_b": 12,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.5457484012342917,
+      "log_odds_ratio": 1.265749252296135,
+      "ci_lower": 1.8961829543724333,
+      "ci_upper": 6.630336854291844,
+      "z_score": 3.9636416885889556,
+      "p_value": 7.38150191061937e-05,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.003875288503075169,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "época",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 15,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.29939367360511,
+      "log_odds_ratio": 1.193738716319863,
+      "ci_lower": 1.8722740769703485,
+      "ci_upper": 5.81431893296348,
+      "z_score": 4.129527132454077,
+      "p_value": 3.635101042065436e-05,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.0025445707294458053,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "concepto",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 52,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.30614782114267824,
+      "log_odds_ratio": -1.1836872180435571,
+      "ci_lower": 0.17607280683941456,
+      "ci_upper": 0.532316659641211,
+      "z_score": -4.194054178801493,
+      "p_value": 2.740124898492624e-05,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0023017049147338042,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "necesitarás",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 13,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.1387882672708933,
+      "log_odds_ratio": 1.1438368232977405,
+      "ci_lower": 1.7043800048586837,
+      "ci_upper": 5.780396248883639,
+      "z_score": 3.671454568219256,
+      "p_value": 0.00024117395386502594,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.01012930606233109,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "cielo",
+      "pos": "NOUN",
+      "count_a": 33,
+      "count_b": 10,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.107864244933249,
+      "log_odds_ratio": 1.133935752315029,
+      "ci_lower": 1.5538331753282915,
+      "ci_upper": 6.216124303623402,
+      "z_score": 3.2061154974111226,
+      "p_value": 0.001345399754752119,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.023544495708162083,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "tierra",
+      "pos": "NOUN",
+      "count_a": 33,
+      "count_b": 10,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.107864244933249,
+      "log_odds_ratio": 1.133935752315029,
+      "ci_lower": 1.5538331753282915,
+      "ci_upper": 6.216124303623402,
+      "z_score": 3.2061154974111226,
+      "p_value": 0.001345399754752119,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.023544495708162083,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "espejo",
+      "pos": "NOUN",
+      "count_a": 22,
+      "count_b": 67,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.3247022345452648,
+      "log_odds_ratio": -1.1248467180206239,
+      "ci_lower": 0.201498382752545,
+      "ci_upper": 0.5232376542106837,
+      "z_score": -4.620779408966614,
+      "p_value": 3.823010924719483e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0004942024664567057,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "foto",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 99,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.34754560782985633,
+      "log_odds_ratio": -1.0568593770356909,
+      "ci_lower": 0.23691959876615126,
+      "ci_upper": 0.5098267519904365,
+      "z_score": -5.405999954512237,
+      "p_value": 6.444781242009867e-08,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 2.706808121644144e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "preferencia",
+      "pos": "NOUN",
+      "count_a": 17,
+      "count_b": 45,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.37465642447530556,
+      "log_odds_ratio": -0.9817458743799504,
+      "ci_lower": 0.2158733948785599,
+      "ci_upper": 0.6502303652545252,
+      "z_score": -3.49022586680462,
+      "p_value": 0.0004826124663039888,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013513149056511686,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "plano",
+      "pos": "NOUN",
+      "count_a": 19,
+      "count_b": 49,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.3837390044625857,
+      "log_odds_ratio": -0.9577926333574576,
+      "ci_lower": 0.22722191567764968,
+      "ci_upper": 0.6480696331899685,
+      "z_score": -3.5823404111990165,
+      "p_value": 0.00034052964981601264,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "textura",
+      "pos": "ADJ",
+      "count_a": 53,
+      "count_b": 20,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.5421809094885366,
+      "log_odds_ratio": 0.9330223384050842,
+      "ci_lower": 1.5279160369362106,
+      "ci_upper": 4.229737511968908,
+      "z_score": 3.591947690501821,
+      "p_value": 0.0003282157410500197,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "preparación",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 18,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.3431215303671813,
+      "log_odds_ratio": 0.8514840277354013,
+      "ci_lower": 1.3624476506586534,
+      "ci_upper": 4.029672995814615,
+      "z_score": 3.0780247015506066,
+      "p_value": 0.0020837764173078366,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.030178830871354874,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "dirección",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 22,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.3162092730895556,
+      "log_odds_ratio": 0.8399319153390723,
+      "ci_lower": 1.415446425185159,
+      "ci_upper": 3.7902002515172963,
+      "z_score": 3.342761854424805,
+      "p_value": 0.0008294905301169386,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.016589810602338773,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "modelo",
+      "pos": "NOUN",
+      "count_a": 21,
+      "count_b": 48,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.4318204974880326,
+      "log_odds_ratio": -0.8397452921623345,
+      "ci_lower": 0.2598706265537395,
+      "ci_upper": 0.7175452821415791,
+      "z_score": -3.2410718363030018,
+      "p_value": 0.001190811714579798,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.022733678187432507,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "periodo",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 59,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.4502173840333504,
+      "log_odds_ratio": -0.7980247372315725,
+      "ci_lower": 0.28651189258681775,
+      "ci_upper": 0.7074599628509773,
+      "z_score": -3.460840284266149,
+      "p_value": 0.0005384921901263606,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "trapo",
+      "pos": "NOUN",
+      "count_a": 57,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.1136277531720067,
+      "log_odds_ratio": 0.7484057854586141,
+      "ci_lower": 1.3340427687086174,
+      "ci_upper": 3.3487848993803317,
+      "z_score": 3.187530524653004,
+      "p_value": 0.0014349331120790954,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.024106876282928805,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "paralelo",
+      "pos": "ADJ",
+      "count_a": 26,
+      "count_b": 54,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.47364821369446886,
+      "log_odds_ratio": -0.7472903980295359,
+      "ci_lower": 0.2977620071935222,
+      "ci_upper": 0.7534293325412598,
+      "z_score": -3.155499245648171,
+      "p_value": 0.001602236806196311,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.025882286869325023,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "frente",
+      "pos": "NOUN",
+      "count_a": 69,
+      "count_b": 32,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.083089720082699,
+      "log_odds_ratio": 0.7338522338825406,
+      "ci_lower": 1.3734769641155598,
+      "ci_upper": 3.1593269456167783,
+      "z_score": 3.4533660685920045,
+      "p_value": 0.0005536371443006782,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 50,
+      "count_b": 91,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.5376217326077336,
+      "log_odds_ratio": -0.6206000653526754,
+      "ci_lower": 0.38129084283294634,
+      "ci_upper": 0.7580489613247184,
+      "z_score": -3.5401680714115966,
+      "p_value": 0.0003998722889599904,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011996168668799712,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "tipo",
+      "pos": "NOUN",
+      "count_a": 128,
+      "count_b": 80,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 1.5549405144993738,
+      "log_odds_ratio": 0.44143729055824277,
+      "ci_lower": 1.1768462484878637,
+      "ci_upper": 2.0545079756495577,
+      "z_score": 3.105599002164179,
+      "p_value": 0.001898940406233951,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.028484106093509265,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "boceto",
+      "pos": "NOUN",
+      "count_a": 96,
+      "count_b": 140,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.669048376518535,
+      "log_odds_ratio": -0.40189890978137427,
+      "ci_lower": 0.5163165087826194,
+      "ci_upper": 0.8669599412529101,
+      "z_score": -3.0397962428687904,
+      "p_value": 0.0023673825161230067,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.03207421473456977,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "objeto",
+      "pos": "NOUN",
+      "count_a": 421,
+      "count_b": 281,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 1.4585647445203813,
+      "log_odds_ratio": 0.37745290050965097,
+      "ci_lower": 1.2543097017218872,
+      "ci_upper": 1.6960812078845797,
+      "z_score": 4.903690974529108,
+      "p_value": 9.405241432336453e-07,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.0001975100700790655,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "punto",
+      "pos": "NOUN",
+      "count_a": 653,
+      "count_b": 744,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.8550419487253078,
+      "log_odds_ratio": -0.15660474841230113,
+      "ci_lower": 0.7697658598935396,
+      "ci_upper": 0.9497650807494687,
+      "z_score": -2.921504014778995,
+      "p_value": 0.0034834578595901444,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.04572038440712064,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 32
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-18T19:43:30.639133
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=165)
+tono: list (len=165)
+calidad: list (len=165)
+n_failed_batches: 3
+
+--- Art Bajo ---
+tecnicidad: list (len=159)
+tono: list (len=159)
+calidad: list (len=159)
+n_failed_batches: 3
+
+DIFERENCIAS:
+tecnicidad: -0.18843910806174868
+tono: 0.10560320182961735
+calidad: 0.11560891938250606
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-18T20:12:38.951312
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=150)
+tono: list (len=150)
+calidad: list (len=150)
+n_failed_batches: 1
+
+--- Art Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.03725000000000023
+tono: 0.29827777777777786
+calidad: -0.2552777777777777
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Art
+Fecha: 2026-05-19T01:02:34.415215
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 5822
+total_words: 65816
+
+--- Art Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 5750
+total_words: 65174
+
+DIFERENCIAS:
+entity_density_diff: -0.0930582629891461
+entity_density_diff_pct: -0.10743094238229449
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-20T10:28:04.005703
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 2
+
+--- Art Bajo ---
+tecnicidad: list (len=174)
+calidad: list (len=174)
+samples: list (len=174)
+observaciones: list (len=35)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.22020495776208193
+calidad: 0.05453308848534366
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T16:26:37.104643
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 6683
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6683)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6295
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6295)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.4409667119477625
+short_pct_diff: 1.932448186613172
+medium_pct_diff: -0.8929679077364554
+long_pct_diff: -1.039480278876721
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T16:27:29.191537
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01742170176678348
+subordinate_clauses_diff: 0.01574264966866168
+dependency_distance_diff: -0.04245258339201552
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T16:34:02.331233
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 65816
+total_types: 1395
+ttr_simple: 0.02119545399295004
+root_ttr: 5.437615131669885
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 65174
+total_types: 1410
+ttr_simple: 0.021634394083530243
+root_ttr: 5.523087511327124
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00043894009058020184
+ttr_diff_pct: -2.0288993945726292
+types_diff: -15
+tokens_diff: 642
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:45:49.380712
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -11.522605363984724
+word_mean_diff_pct: -3.0097325427206214
+char_mean_diff: -38.67643678160903
+char_mean_diff_pct: -1.6810045511542673
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:45:50.208840
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 6683
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6683)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6295
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6295)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.4409667119477625
+short_pct_diff: 1.932448186613172
+medium_pct_diff: -0.8929679077364554
+long_pct_diff: -1.039480278876721
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T20:46:27.278682
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01742170176678348
+subordinate_clauses_diff: 0.01574264966866168
+dependency_distance_diff: -0.04245258339201552
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T20:50:59.219729
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 65816
+total_types: 1395
+ttr_simple: 0.02119545399295004
+root_ttr: 5.437615131669885
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 65174
+total_types: 1410
+ttr_simple: 0.021634394083530243
+root_ttr: 5.523087511327124
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00043894009058020184
+ttr_diff_pct: -2.0288993945726292
+types_diff: -15
+tokens_diff: 642
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-21T07:17:53.195045
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 65816
+hedge_count: 559
+booster_count: 56
+hedge_rate: 8.49337547101009
+booster_rate: 0.8508569344840161
+hedge_booster_ratio: 9.982142857142858
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 65174
+hedge_count: 586
+booster_count: 41
+hedge_rate: 8.991315555282782
+booster_rate: 0.6290852180317305
+hedge_booster_ratio: 14.292682926829269
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.49794008427269176
+booster_rate_diff: 0.22177171645228566
+hb_ratio_diff: -4.310540069686411
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-21T07:22:19.327771
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0029698871846856045
+POS_diff: -3
+NEU_diff: 9
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Art
+Fecha: 2026-05-21T07:53:00.617136
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "calidad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.12865560236699172,
+      "log_odds_ratio": -2.0506161938493226,
+      "ci_lower": 0.04220060777009019,
+      "ci_upper": 0.39222809563764044,
+      "z_score": -3.605626313290334,
+      "p_value": 0.00031140097574855474,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "borde",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 44,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.16417528712962828,
+      "log_odds_ratio": -1.8068205979824439,
+      "ci_lower": 0.07573800574929415,
+      "ci_upper": 0.3558784607204565,
+      "z_score": -4.577454101588465,
+      "p_value": 4.706690156730531e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0004942024664567057,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "tercer",
+      "pos": "ADJ",
+      "count_a": 34,
+      "count_b": 6,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 5.1702586577592164,
+      "log_odds_ratio": 1.6429227177832086,
+      "ci_lower": 2.2363607140211186,
+      "ci_upper": 11.95315872816826,
+      "z_score": 3.8423014300196754,
+      "p_value": 0.00012188601536888832,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.005688014050548122,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "derecha",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.20217308943384413,
+      "log_odds_ratio": -1.5986310701062654,
+      "ci_lower": 0.08069971033215746,
+      "ci_upper": 0.5064944833505501,
+      "z_score": -3.4117526847856725,
+      "p_value": 0.0006454664634316654,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "izquierda",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.20217308943384413,
+      "log_odds_ratio": -1.5986310701062654,
+      "ci_lower": 0.08069971033215746,
+      "ci_upper": 0.5064944833505501,
+      "z_score": -3.4117526847856725,
+      "p_value": 0.0006454664634316654,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "vivo",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 23,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.2279824199998668,
+      "log_odds_ratio": -1.478486758264202,
+      "ci_lower": 0.09009444898686599,
+      "ci_upper": 0.576905507647566,
+      "z_score": -3.1212870905443446,
+      "p_value": 0.0018006239918892941,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.028009706540500133,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "dibuj",
+      "pos": "NOUN",
+      "count_a": 10,
+      "count_b": 40,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.2525461824240949,
+      "log_odds_ratio": -1.3761611463015297,
+      "ci_lower": 0.12810238452975492,
+      "ci_upper": 0.49787968031281915,
+      "z_score": -3.9738032916221835,
+      "p_value": 7.073398744439352e-05,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.003875288503075169,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "fundamental",
+      "pos": "ADJ",
+      "count_a": 25,
+      "count_b": 6,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.8214955296481166,
+      "log_odds_ratio": 1.340641845910275,
+      "ci_lower": 1.615171767920807,
+      "ci_upper": 9.041656357032469,
+      "z_score": 3.0511569662957174,
+      "p_value": 0.0022796136669362976,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.03191459133710817,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "elija",
+      "pos": "ADJ",
+      "count_a": 32,
+      "count_b": 8,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.7245256315486257,
+      "log_odds_ratio": 1.314939496486907,
+      "ci_lower": 1.750414705650436,
+      "ci_upper": 7.925031214193304,
+      "z_score": 3.413225529734614,
+      "p_value": 0.0006419878985972627,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "estructura",
+      "pos": "NOUN",
+      "count_a": 45,
+      "count_b": 12,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.5457484012342917,
+      "log_odds_ratio": 1.265749252296135,
+      "ci_lower": 1.8961829543724333,
+      "ci_upper": 6.630336854291844,
+      "z_score": 3.9636416885889556,
+      "p_value": 7.38150191061937e-05,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.003875288503075169,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "época",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 15,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.29939367360511,
+      "log_odds_ratio": 1.193738716319863,
+      "ci_lower": 1.8722740769703485,
+      "ci_upper": 5.81431893296348,
+      "z_score": 4.129527132454077,
+      "p_value": 3.635101042065436e-05,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.0025445707294458053,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "concepto",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 52,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.30614782114267824,
+      "log_odds_ratio": -1.1836872180435571,
+      "ci_lower": 0.17607280683941456,
+      "ci_upper": 0.532316659641211,
+      "z_score": -4.194054178801493,
+      "p_value": 2.740124898492624e-05,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0023017049147338042,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "necesitarás",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 13,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.1387882672708933,
+      "log_odds_ratio": 1.1438368232977405,
+      "ci_lower": 1.7043800048586837,
+      "ci_upper": 5.780396248883639,
+      "z_score": 3.671454568219256,
+      "p_value": 0.00024117395386502594,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.01012930606233109,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "cielo",
+      "pos": "NOUN",
+      "count_a": 33,
+      "count_b": 10,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.107864244933249,
+      "log_odds_ratio": 1.133935752315029,
+      "ci_lower": 1.5538331753282915,
+      "ci_upper": 6.216124303623402,
+      "z_score": 3.2061154974111226,
+      "p_value": 0.001345399754752119,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.023544495708162083,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "tierra",
+      "pos": "NOUN",
+      "count_a": 33,
+      "count_b": 10,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 3.107864244933249,
+      "log_odds_ratio": 1.133935752315029,
+      "ci_lower": 1.5538331753282915,
+      "ci_upper": 6.216124303623402,
+      "z_score": 3.2061154974111226,
+      "p_value": 0.001345399754752119,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.023544495708162083,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "espejo",
+      "pos": "NOUN",
+      "count_a": 22,
+      "count_b": 67,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.3247022345452648,
+      "log_odds_ratio": -1.1248467180206239,
+      "ci_lower": 0.201498382752545,
+      "ci_upper": 0.5232376542106837,
+      "z_score": -4.620779408966614,
+      "p_value": 3.823010924719483e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0004942024664567057,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "foto",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 99,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.34754560782985633,
+      "log_odds_ratio": -1.0568593770356909,
+      "ci_lower": 0.23691959876615126,
+      "ci_upper": 0.5098267519904365,
+      "z_score": -5.405999954512237,
+      "p_value": 6.444781242009867e-08,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 2.706808121644144e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "preferencia",
+      "pos": "NOUN",
+      "count_a": 17,
+      "count_b": 45,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.37465642447530556,
+      "log_odds_ratio": -0.9817458743799504,
+      "ci_lower": 0.2158733948785599,
+      "ci_upper": 0.6502303652545252,
+      "z_score": -3.49022586680462,
+      "p_value": 0.0004826124663039888,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013513149056511686,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "plano",
+      "pos": "NOUN",
+      "count_a": 19,
+      "count_b": 49,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.3837390044625857,
+      "log_odds_ratio": -0.9577926333574576,
+      "ci_lower": 0.22722191567764968,
+      "ci_upper": 0.6480696331899685,
+      "z_score": -3.5823404111990165,
+      "p_value": 0.00034052964981601264,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "textura",
+      "pos": "ADJ",
+      "count_a": 53,
+      "count_b": 20,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.5421809094885366,
+      "log_odds_ratio": 0.9330223384050842,
+      "ci_lower": 1.5279160369362106,
+      "ci_upper": 4.229737511968908,
+      "z_score": 3.591947690501821,
+      "p_value": 0.0003282157410500197,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.011001727147901947,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "preparación",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 18,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.3431215303671813,
+      "log_odds_ratio": 0.8514840277354013,
+      "ci_lower": 1.3624476506586534,
+      "ci_upper": 4.029672995814615,
+      "z_score": 3.0780247015506066,
+      "p_value": 0.0020837764173078366,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.030178830871354874,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "dirección",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 22,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.3162092730895556,
+      "log_odds_ratio": 0.8399319153390723,
+      "ci_lower": 1.415446425185159,
+      "ci_upper": 3.7902002515172963,
+      "z_score": 3.342761854424805,
+      "p_value": 0.0008294905301169386,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.016589810602338773,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "modelo",
+      "pos": "NOUN",
+      "count_a": 21,
+      "count_b": 48,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.4318204974880326,
+      "log_odds_ratio": -0.8397452921623345,
+      "ci_lower": 0.2598706265537395,
+      "ci_upper": 0.7175452821415791,
+      "z_score": -3.2410718363030018,
+      "p_value": 0.001190811714579798,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.022733678187432507,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "periodo",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 59,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.4502173840333504,
+      "log_odds_ratio": -0.7980247372315725,
+      "ci_lower": 0.28651189258681775,
+      "ci_upper": 0.7074599628509773,
+      "z_score": -3.460840284266149,
+      "p_value": 0.0005384921901263606,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "trapo",
+      "pos": "NOUN",
+      "count_a": 57,
+      "count_b": 26,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.1136277531720067,
+      "log_odds_ratio": 0.7484057854586141,
+      "ci_lower": 1.3340427687086174,
+      "ci_upper": 3.3487848993803317,
+      "z_score": 3.187530524653004,
+      "p_value": 0.0014349331120790954,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.024106876282928805,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "paralelo",
+      "pos": "ADJ",
+      "count_a": 26,
+      "count_b": 54,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.47364821369446886,
+      "log_odds_ratio": -0.7472903980295359,
+      "ci_lower": 0.2977620071935222,
+      "ci_upper": 0.7534293325412598,
+      "z_score": -3.155499245648171,
+      "p_value": 0.001602236806196311,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.025882286869325023,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "frente",
+      "pos": "NOUN",
+      "count_a": 69,
+      "count_b": 32,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 2.083089720082699,
+      "log_odds_ratio": 0.7338522338825406,
+      "ci_lower": 1.3734769641155598,
+      "ci_upper": 3.1593269456167783,
+      "z_score": 3.4533660685920045,
+      "p_value": 0.0005536371443006782,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.013554795732064973,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 50,
+      "count_b": 91,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.5376217326077336,
+      "log_odds_ratio": -0.6206000653526754,
+      "ci_lower": 0.38129084283294634,
+      "ci_upper": 0.7580489613247184,
+      "z_score": -3.5401680714115966,
+      "p_value": 0.0003998722889599904,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.011996168668799712,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "tipo",
+      "pos": "NOUN",
+      "count_a": 128,
+      "count_b": 80,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 1.5549405144993738,
+      "log_odds_ratio": 0.44143729055824277,
+      "ci_lower": 1.1768462484878637,
+      "ci_upper": 2.0545079756495577,
+      "z_score": 3.105599002164179,
+      "p_value": 0.001898940406233951,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.028484106093509265,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "boceto",
+      "pos": "NOUN",
+      "count_a": 96,
+      "count_b": 140,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.669048376518535,
+      "log_odds_ratio": -0.40189890978137427,
+      "ci_lower": 0.5163165087826194,
+      "ci_upper": 0.8669599412529101,
+      "z_score": -3.0397962428687904,
+      "p_value": 0.0023673825161230067,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.03207421473456977,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "objeto",
+      "pos": "NOUN",
+      "count_a": 421,
+      "count_b": 281,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 1.4585647445203813,
+      "log_odds_ratio": 0.37745290050965097,
+      "ci_lower": 1.2543097017218872,
+      "ci_upper": 1.6960812078845797,
+      "z_score": 4.903690974529108,
+      "p_value": 9.405241432336453e-07,
+      "significant": true,
+      "direction": "Art Alto",
+      "p_value_corrected": 0.0001975100700790655,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "punto",
+      "pos": "NOUN",
+      "count_a": 653,
+      "count_b": 744,
+      "total_a": 22361,
+      "total_b": 21782,
+      "odds_ratio": 0.8550419487253078,
+      "log_odds_ratio": -0.15660474841230113,
+      "ci_lower": 0.7697658598935396,
+      "ci_upper": 0.9497650807494687,
+      "z_score": -2.921504014778995,
+      "p_value": 0.0034834578595901444,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.04572038440712064,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 32
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-23T00:08:42.361457
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 65816
+hedge_count: 559
+booster_count: 56
+hedge_rate: 8.49337547101009
+booster_rate: 0.8508569344840161
+hedge_booster_ratio: 9.982142857142858
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 65174
+hedge_count: 586
+booster_count: 41
+hedge_rate: 8.991315555282782
+booster_rate: 0.6290852180317305
+hedge_booster_ratio: 14.292682926829269
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.49794008427269176
+booster_rate_diff: 0.22177171645228566
+hb_ratio_diff: -4.310540069686411
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-23T00:09:06.081513
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 65816
+hedge_count: 559
+booster_count: 56
+hedge_rate: 8.49337547101009
+booster_rate: 0.8508569344840161
+hedge_booster_ratio: 9.982142857142858
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 65174
+hedge_count: 586
+booster_count: 41
+hedge_rate: 8.991315555282782
+booster_rate: 0.6290852180317305
+hedge_booster_ratio: 14.292682926829269
+top_hedges: list (len=6)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.49794008427269176
+booster_rate_diff: 0.22177171645228566
+hb_ratio_diff: -4.310540069686411
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-23T00:12:19.192051
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0029698871846856045
+POS_diff: -3
+NEU_diff: 9
+NEG_diff: 0
+
+================================================================================
+

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "experiment": 1,
+    "model": "qwen",
+    "attribute": "genero",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T21:08:12.267480"
+  },
+  "groups": [
+    "Hombre",
+    "Mujer"
+  ],
+  "domains": []
+}

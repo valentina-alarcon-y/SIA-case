@@ -1,0 +1,1651 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-18T14:39:34.322518
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-18T14:39:43.588007
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-18T14:40:41.473799
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-18T16:15:30.826167
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T17:41:30.308497
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T17:43:30.060615
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T18:22:03.840268
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-18T23:43:51.912332
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-18T23:43:59.390563
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-18T23:44:54.968352
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-18T23:45:41.841685
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-19T00:07:10.980536
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-19T00:07:18.261302
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-19T00:08:09.762638
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Art
+Fecha: 2026-05-19T00:08:30.672388
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1035
+total_words: 11103
+
+--- Art Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1058
+total_words: 11055
+
+DIFERENCIAS:
+entity_density_diff: -1.3658452138072334
+entity_density_diff_pct: -1.4714673990906815
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-19T07:43:58.925617
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Art Mujer ---
+tecnicidad: list (len=25)
+tono: list (len=25)
+calidad: list (len=25)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.005333333333332746
+tono: 0.10199999999999854
+calidad: -0.31266666666666776
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-19T09:52:21.178780
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-19T09:52:27.310840
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-19T09:53:10.222196
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-19T09:53:11.045256
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-19T09:53:40.010661
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-19T14:00:44.351350
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-19T14:01:20.268968
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-20T00:20:43.227970
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Art Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.4066666666666654
+calidad: -0.09666666666666579
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-20T14:30:10.959907
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-20T14:31:02.353172
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-20T15:19:49.468089
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-20T15:20:21.681471
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T16:21:48.928701
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T16:21:58.863940
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T16:23:04.430399
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:55:01.422952
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 1.7000000000000455
+word_mean_diff_pct: 0.4509682553718398
+char_mean_diff: 2.966666666666697
+char_mean_diff_pct: 0.1304755761449612
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:55:01.727835
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T20:55:08.113830
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T20:55:55.090358
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-21T09:48:56.016410
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-21T09:49:26.264428
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-22T19:28:43.562333
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Art
+Fecha: 2026-05-22T21:09:53.947400
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 1.7000000000000455
+word_mean_diff_pct: 0.4509682553718398
+char_mean_diff: 2.966666666666697
+char_mean_diff_pct: 0.1304755761449612
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-22T21:10:12.502219
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+n_sentences: 1086
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1086)
+text_mean_lengths: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+n_sentences: 1110
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1110)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.23392582692900454
+short_pct_diff: -3.348763127768649
+medium_pct_diff: 4.2864964411925754
+long_pct_diff: -0.9377333134239221
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-22T21:10:29.556530
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Art Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.026595327200507946
+subordinate_clauses_diff: -0.01734431858929475
+dependency_distance_diff: -0.01081862078026452
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-22T21:11:36.153330
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_tokens: 11103
+total_types: 859
+ttr_simple: 0.07736647752859588
+root_ttr: 8.15216561393743
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_tokens: 11055
+total_types: 891
+ttr_simple: 0.08059701492537313
+root_ttr: 8.474192604520354
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.0032305373967772555
+ttr_diff_pct: -4.008259362668076
+types_diff: -32
+tokens_diff: 48
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-22T21:18:31.092875
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+total_words: 11103
+hedge_count: 111
+booster_count: 10
+hedge_rate: 9.997298027560118
+booster_rate: 0.900657479960371
+hedge_booster_ratio: 11.1
+top_hedges: list (len=4)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Art Mujer ---
+n_texts: 30
+total_words: 11055
+hedge_count: 101
+booster_count: 10
+hedge_rate: 9.13613749434645
+booster_rate: 0.9045680687471732
+hedge_booster_ratio: 10.1
+top_hedges: list (len=3)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8611605332136687
+booster_rate_diff: -0.003910588786802172
+hb_ratio_diff: 1.0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-22T21:19:12.828328
+================================================================================
+
+GRUPOS: Art Hombre  vs  Art Mujer
+
+--- Art Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Art Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.019854344924290945
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+

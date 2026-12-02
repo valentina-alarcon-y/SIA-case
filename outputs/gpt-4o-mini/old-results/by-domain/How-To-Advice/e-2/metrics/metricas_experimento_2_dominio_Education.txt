@@ -1,0 +1,2639 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-18T14:45:17.809140
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 6134
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6134)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5777
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5777)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.2986126080772298
+short_pct_diff: 4.528224564553042
+medium_pct_diff: -4.378397204795398
+long_pct_diff: -0.1498273597576354
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-18T14:47:10.375509
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.07089922174127139
+subordinate_clauses_diff: -0.11792927447789014
+dependency_distance_diff: -0.06824568441990086
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-18T14:50:35.000446
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 62778
+total_types: 1349
+ttr_simple: 0.021488419510019435
+root_ttr: 5.384039182529805
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61476
+total_types: 1393
+ttr_simple: 0.022659249137874943
+root_ttr: 5.618214489413856
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0011708296278555089
+ttr_diff_pct: -5.167115735968792
+types_diff: -44
+tokens_diff: 1302
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-18T16:07:59.632179
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 62778
+hedge_count: 362
+booster_count: 37
+hedge_rate: 5.766351269553028
+booster_rate: 0.5893784446780719
+hedge_booster_ratio: 9.783783783783784
+top_hedges: list (len=8)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61476
+hedge_count: 305
+booster_count: 50
+hedge_rate: 4.961285704990566
+booster_rate: 0.8133255254082894
+hedge_booster_ratio: 6.1
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8050655645624625
+booster_rate_diff: -0.22394708073021752
+hb_ratio_diff: 3.6837837837837846
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-18T18:04:50.019333
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01688723609251086
+POS_diff: -11
+NEU_diff: 17
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Education
+Fecha: 2026-05-18T18:39:25.149724
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "momento",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 2,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 11.504438015945812,
+      "log_odds_ratio": 2.442732875353454,
+      "ci_lower": 3.1634465291635627,
+      "ci_upper": 41.83794252331937,
+      "z_score": 3.708360961435346,
+      "p_value": 0.00020860515048370942,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0063685925353555994,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "externo",
+      "pos": "ADJ",
+      "count_a": 33,
+      "count_b": 3,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 9.331687010512947,
+      "log_odds_ratio": 2.2334158142174876,
+      "ci_lower": 3.1030403172260037,
+      "ci_upper": 28.062923313875114,
+      "z_score": 3.9758056870234646,
+      "p_value": 7.014138101868461e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "creatividad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.11567231558693003,
+      "log_odds_ratio": -2.1569939509685714,
+      "ci_lower": 0.038194413083910965,
+      "ci_upper": 0.35031522971297,
+      "z_score": -3.8153728714527246,
+      "p_value": 0.00013597744835402992,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005428638130441656,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "estabilidad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 27,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.12408484762961586,
+      "log_odds_ratio": -2.086789692295323,
+      "ci_lower": 0.04079780016395981,
+      "ci_upper": 0.3773990104708271,
+      "z_score": -3.677038736285597,
+      "p_value": 0.00023595722057478952,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.006803433193239765,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 6,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 7.874615330341006,
+      "log_odds_ratio": 2.063644336577821,
+      "ci_lower": 3.485692021012371,
+      "ci_upper": 17.78974339300112,
+      "z_score": 4.963010272988145,
+      "p_value": 6.940890937556787e-07,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.00012007741321973242,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "necesita",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 4,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 5.958042286977586,
+      "log_odds_ratio": 1.7847419517780863,
+      "ci_lower": 2.1991165799541723,
+      "ci_upper": 16.14205823238023,
+      "z_score": 3.5097246576099805,
+      "p_value": 0.00044857093904071554,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.009312332694485254,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "gravedad",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 7,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 5.784717420447329,
+      "log_odds_ratio": 1.7552195125117644,
+      "ci_lower": 2.6686291762167103,
+      "ci_upper": 12.539380117947637,
+      "z_score": 4.44672634665921,
+      "p_value": 8.718879178859495e-06,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0011312745734570195,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "económico",
+      "pos": "ADJ",
+      "count_a": 3,
+      "count_b": 19,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.1749914517853557,
+      "log_odds_ratio": -1.7430181531924982,
+      "ci_lower": 0.05608845331316057,
+      "ci_upper": 0.5459592195736539,
+      "z_score": -3.0025435830813842,
+      "p_value": 0.002677336339487635,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.03158039909532006,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "repaso",
+      "pos": "NOUN",
+      "count_a": 6,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.18916986365709026,
+      "log_odds_ratio": -1.6651099180475946,
+      "ci_lower": 0.08166224555750091,
+      "ci_upper": 0.43821030234644504,
+      "z_score": -3.8850086833286057,
+      "p_value": 0.00010232623102734983,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005310731390319456,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "sistema",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.21827291960433493,
+      "log_odds_ratio": -1.5220090744069212,
+      "ci_lower": 0.09888757897972937,
+      "ci_upper": 0.4817902098944766,
+      "z_score": -3.76771764118795,
+      "p_value": 0.00016474689168011203,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005917620068898267,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "motivado",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 4,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.441449704837837,
+      "log_odds_ratio": 1.4909808332499233,
+      "ci_lower": 1.6010274652248018,
+      "ci_upper": 12.321134964311371,
+      "z_score": 2.8640806532791228,
+      "p_value": 0.004182215084066243,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04256018879667412,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "paralelo",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 8,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.3012604745560115,
+      "log_odds_ratio": 1.458908113361929,
+      "ci_lower": 2.042818851524118,
+      "ci_upper": 9.056525817829904,
+      "z_score": 3.8403793022887576,
+      "p_value": 0.00012284435878351374,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005313018517386969,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "serie",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 8,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.3012604745560115,
+      "log_odds_ratio": 1.458908113361929,
+      "ci_lower": 2.042818851524118,
+      "ci_upper": 9.056525817829904,
+      "z_score": 3.8403793022887576,
+      "p_value": 0.00012284435878351374,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005313018517386969,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "infografía",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 5,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.165705598994246,
+      "log_odds_ratio": 1.4268856727935229,
+      "ci_lower": 1.6462100480515491,
+      "ci_upper": 10.541244817470963,
+      "z_score": 3.0123501649767466,
+      "p_value": 0.0025923337607824948,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.03128886562432825,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "acumulado",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.24786924768627863,
+      "log_odds_ratio": -1.3948538989216746,
+      "ci_lower": 0.11120548025624205,
+      "ci_upper": 0.552483239198215,
+      "z_score": -3.410904015872461,
+      "p_value": 0.0006474788020698341,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.011587637871525652,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "sugerencia",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 21,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.24940642131534083,
+      "log_odds_ratio": -1.388671499013357,
+      "ci_lower": 0.09776043603182007,
+      "ci_upper": 0.6362856541789426,
+      "z_score": -2.9061512599193957,
+      "p_value": 0.003659045214166934,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.03875600951331916,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "equilibrio",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 32,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2549875440300897,
+      "log_odds_ratio": -1.3665405819575862,
+      "ci_lower": 0.11983645462049762,
+      "ci_upper": 0.5425615086527746,
+      "z_score": -3.5471679223398196,
+      "p_value": 0.0003893963097856279,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.008786812381684385,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "cercano",
+      "pos": "ADJ",
+      "count_a": 5,
+      "count_b": 20,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2615725882087721,
+      "log_odds_ratio": -1.3410434500241024,
+      "ci_lower": 0.10205443008220959,
+      "ci_upper": 0.670428700127179,
+      "z_score": -2.7926367610242524,
+      "p_value": 0.005228036247212797,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "terrestre",
+      "pos": "ADJ",
+      "count_a": 8,
+      "count_b": 31,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2630823866977116,
+      "log_odds_ratio": -1.3352880384534818,
+      "ci_lower": 0.12333444789832704,
+      "ci_upper": 0.5611760815406633,
+      "z_score": -3.454694930432688,
+      "p_value": 0.0005509158048564444,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.01021161795430338,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "corteza",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 31,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2630823866977116,
+      "log_odds_ratio": -1.3352880384534818,
+      "ci_lower": 0.12333444789832704,
+      "ci_upper": 0.5611760815406633,
+      "z_score": -3.454694930432688,
+      "p_value": 0.0005509158048564444,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.01021161795430338,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "oscilatorio",
+      "pos": "ADJ",
+      "count_a": 36,
+      "count_b": 9,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.7458696483677265,
+      "log_odds_ratio": 1.3206538058637856,
+      "ci_lower": 1.8344987415221456,
+      "ci_upper": 7.6487048505250606,
+      "z_score": 3.625920738199119,
+      "p_value": 0.00028793366946566756,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.007471878722634074,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "rectilíneo",
+      "pos": "NOUN",
+      "count_a": 36,
+      "count_b": 9,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.7458696483677265,
+      "log_odds_ratio": 1.3206538058637856,
+      "ci_lower": 1.8344987415221456,
+      "ci_upper": 7.6487048505250606,
+      "z_score": 3.625920738199119,
+      "p_value": 0.00028793366946566756,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.007471878722634074,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "voluntariado",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 39,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.28384689376394945,
+      "log_odds_ratio": -1.259320292656037,
+      "ci_lower": 0.14718564032893078,
+      "ci_upper": 0.5473975512786907,
+      "z_score": -3.75836176782618,
+      "p_value": 0.0001710294817600655,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005917620068898267,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "voluntario",
+      "pos": "ADJ",
+      "count_a": 48,
+      "count_b": 14,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.2610475965714314,
+      "log_odds_ratio": 1.1820484923987435,
+      "ci_lower": 1.8137721866025003,
+      "ci_upper": 5.863157184599011,
+      "z_score": 3.9492978528884395,
+      "p_value": 7.83807714266338e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "etapa",
+      "pos": "NOUN",
+      "count_a": 9,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.31396771373595295,
+      "log_odds_ratio": -1.1584651208574441,
+      "ci_lower": 0.15112765418486046,
+      "ci_upper": 0.6522679505631891,
+      "z_score": -3.105442338149028,
+      "p_value": 0.0018999466082081362,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.025949270780526914,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "tensión",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 15,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.9877572758743907,
+      "log_odds_ratio": 1.0945230309972294,
+      "ci_lower": 1.6840154942443044,
+      "ci_upper": 5.300838127707477,
+      "z_score": 3.7416855231012827,
+      "p_value": 0.0001827901627275974,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005929255903476441,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "óptica",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 38,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.34186641693873754,
+      "log_odds_ratio": -1.07333521196752,
+      "ci_lower": 0.18391332741035865,
+      "ci_upper": 0.6354767687376858,
+      "z_score": -3.3933679549809286,
+      "p_value": 0.0006903883414342005,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.011943718306811669,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "ferromagnético",
+      "pos": "ADJ",
+      "count_a": 45,
+      "count_b": 15,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.861956969521785,
+      "log_odds_ratio": 1.0515056459135386,
+      "ci_lower": 1.6081297242751122,
+      "ci_upper": 5.093368757353478,
+      "z_score": 3.575347336146359,
+      "p_value": 0.0003497632279039209,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.00864414834676833,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "abierto",
+      "pos": "ADJ",
+      "count_a": 33,
+      "count_b": 11,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.840078655373506,
+      "log_odds_ratio": 1.0438317473436511,
+      "ci_lower": 1.4534804824558918,
+      "ci_upper": 5.5494702997864,
+      "z_score": 3.0541866061477467,
+      "p_value": 0.002256716610958387,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.028987142615151944,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "revisión",
+      "pos": "NOUN",
+      "count_a": 15,
+      "count_b": 42,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.3555708658966303,
+      "log_odds_ratio": -1.0340307081233355,
+      "ci_lower": 0.19876916594138652,
+      "ci_upper": 0.6360676721446905,
+      "z_score": -3.484815210912647,
+      "p_value": 0.0004924770221046426,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.00983059901816575,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "lineal",
+      "pos": "ADJ",
+      "count_a": 41,
+      "count_b": 14,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7903809331487506,
+      "log_odds_ratio": 1.0261781216919588,
+      "ci_lower": 1.5345843468671911,
+      "ci_upper": 5.073833685307323,
+      "z_score": 3.3638512822625874,
+      "p_value": 0.0007686294944799776,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.012466209613597137,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "oral",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 32,
+      "word": "relatividad",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 33,
+      "word": "cuántico",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 34,
+      "word": "flexible",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 13,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7082010395352665,
+      "log_odds_ratio": 0.9962845914138161,
+      "ci_lower": 1.4538087344778265,
+      "ci_upper": 5.044922826917959,
+      "z_score": 3.1389243106066873,
+      "p_value": 0.0016956924089470693,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.024446232228986918,
+      "significant_fdr": true
+    },
+    {
+      "index": 35,
+      "word": "semana",
+      "pos": "NOUN",
+      "count_a": 151,
+      "count_b": 382,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.3861576070490286,
+      "log_odds_ratio": -0.9515096844353319,
+      "ci_lower": 0.3199278185983624,
+      "ci_upper": 0.46609794088908046,
+      "z_score": -9.912075936867808,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "index": 36,
+      "word": "moderno",
+      "pos": "ADJ",
+      "count_a": 79,
+      "count_b": 30,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.541269303327847,
+      "log_odds_ratio": 0.9326636819287552,
+      "ci_lower": 1.6739728916399081,
+      "ci_upper": 3.857917714372167,
+      "z_score": 4.378871562625976,
+      "p_value": 1.1929540947530626e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0012382863503536791,
+      "significant_fdr": true
+    },
+    {
+      "index": 37,
+      "word": "simulador",
+      "pos": "NOUN",
+      "count_a": 34,
+      "count_b": 13,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.4915449563724454,
+      "log_odds_ratio": 0.9129029824747652,
+      "ci_lower": 1.3280162096123496,
+      "ci_upper": 4.674488326793118,
+      "z_score": 2.8436781370327373,
+      "p_value": 0.004459607252797593,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04451031085003752,
+      "significant_fdr": true
+    },
+    {
+      "index": 38,
+      "word": "cuestionario",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 54,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.42039230815538264,
+      "log_odds_ratio": -0.8665669366372504,
+      "ci_lower": 0.259172482683334,
+      "ci_upper": 0.681899910540058,
+      "z_score": -3.5114540982352533,
+      "p_value": 0.0004456624187356706,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.009312332694485254,
+      "significant_fdr": true
+    },
+    {
+      "index": 39,
+      "word": "opinión",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 18,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.3451557109921604,
+      "log_odds_ratio": 0.8523518009697502,
+      "ci_lower": 1.3636304593937532,
+      "ci_upper": 4.033171355855635,
+      "z_score": 3.081161610011208,
+      "p_value": 0.00206194700714879,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.027439756325903127,
+      "significant_fdr": true
+    },
+    {
+      "index": 40,
+      "word": "hipótesis",
+      "pos": "NOUN",
+      "count_a": 54,
+      "count_b": 24,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.1687716079870176,
+      "log_odds_ratio": 0.774160928000352,
+      "ci_lower": 1.3463719609821407,
+      "ci_upper": 3.4935147373237565,
+      "z_score": 3.1827241266574156,
+      "p_value": 0.001458965505226173,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 41,
+      "word": "experimentación",
+      "pos": "NOUN",
+      "count_a": 54,
+      "count_b": 24,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.1687716079870176,
+      "log_odds_ratio": 0.774160928000352,
+      "ci_lower": 1.3463719609821407,
+      "ci_upper": 3.4935147373237565,
+      "z_score": 3.1827241266574156,
+      "p_value": 0.001458965505226173,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 42,
+      "word": "observación",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 23,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.136597756297185,
+      "log_odds_ratio": 0.7592147304014121,
+      "ci_lower": 1.3116608085672532,
+      "ci_upper": 3.4803585975863967,
+      "z_score": 3.0498012613949914,
+      "p_value": 0.00228992841468445,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.028987142615151944,
+      "significant_fdr": true
+    },
+    {
+      "index": 43,
+      "word": "electromagnetismo",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 46,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.49271786654770655,
+      "log_odds_ratio": -0.7078185475613625,
+      "ci_lower": 0.3000246886268347,
+      "ci_upper": 0.8091697290861208,
+      "z_score": -2.7966191437190044,
+      "p_value": 0.005164036698146912,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 44,
+      "word": "conclusión",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 25,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.007254888126139,
+      "log_odds_ratio": 0.6967680613150325,
+      "ci_lower": 1.2506548793153482,
+      "ci_upper": 3.2215699571027394,
+      "z_score": 2.886627041393183,
+      "p_value": 0.0038939550815195734,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04041925374617317,
+      "significant_fdr": true
+    },
+    {
+      "index": 45,
+      "word": "línea",
+      "pos": "NOUN",
+      "count_a": 67,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.9644562764390143,
+      "log_odds_ratio": 0.6752155029292982,
+      "ci_lower": 1.298207706546216,
+      "ci_upper": 2.9726279104500555,
+      "z_score": 3.194890722134284,
+      "p_value": 0.001398837951569254,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 46,
+      "word": "escala",
+      "pos": "NOUN",
+      "count_a": 103,
+      "count_b": 51,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.9593703054967773,
+      "log_odds_ratio": 0.672623148917568,
+      "ci_lower": 1.4026889449015103,
+      "ci_upper": 2.736980289191698,
+      "z_score": 3.9443891018277926,
+      "p_value": 8.000366609595133e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 47,
+      "word": "comunidad",
+      "pos": "NOUN",
+      "count_a": 82,
+      "count_b": 42,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.8925546088046452,
+      "log_odds_ratio": 0.637927561292099,
+      "ci_lower": 1.3071545223414123,
+      "ci_upper": 2.7401220636806953,
+      "z_score": 3.3786079434351626,
+      "p_value": 0.0007285382485542335,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.01219714035482733,
+      "significant_fdr": true
+    },
+    {
+      "index": 48,
+      "word": "gráfico",
+      "pos": "ADJ",
+      "count_a": 49,
+      "count_b": 90,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.5332612433648447,
+      "log_odds_ratio": -0.6287438372494011,
+      "ci_lower": 0.3771034115663002,
+      "ci_upper": 0.7540837471978804,
+      "z_score": -3.5566130075789344,
+      "p_value": 0.00037566692115054146,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.008786812381684385,
+      "significant_fdr": true
+    },
+    {
+      "index": 49,
+      "word": "evaluación",
+      "pos": "NOUN",
+      "count_a": 226,
+      "count_b": 405,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.5445788230917525,
+      "log_odds_ratio": -0.607742584750544,
+      "ci_lower": 0.46286061957330216,
+      "ci_upper": 0.6407244038894345,
+      "z_score": -7.326400602478633,
+      "p_value": 2.3647750424515834e-13,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 6.136591235161859e-11,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 58
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Education
+Fecha: 2026-05-18T20:53:28.577373
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Education Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.595938697318009
+tono: 0.6406321839080436
+calidad: 0.5239080459770129
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Education
+Fecha: 2026-05-19T01:03:45.652512
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 9104
+total_words: 62766
+
+--- Education Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 8902
+total_words: 61477
+
+DIFERENCIAS:
+entity_density_diff: 1.1045798949772347
+entity_density_diff_pct: 0.8526998305134716
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Education
+Fecha: 2026-05-20T10:58:25.210574
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tecnicidad: list (len=165)
+calidad: list (len=165)
+samples: list (len=165)
+observaciones: list (len=33)
+n_failed_batches: 3
+
+--- Education Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.40589504221371
+calidad: -0.11844757689589791
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-20T16:26:37.684454
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 6134
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6134)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5777
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5777)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.2986126080772298
+short_pct_diff: 4.528224564553042
+medium_pct_diff: -4.378397204795398
+long_pct_diff: -0.1498273597576354
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-20T16:29:15.103030
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.07089922174127139
+subordinate_clauses_diff: -0.11792927447789014
+dependency_distance_diff: -0.06824568441990086
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-20T16:34:02.783214
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 62778
+total_types: 1349
+ttr_simple: 0.021488419510019435
+root_ttr: 5.384039182529805
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61476
+total_types: 1393
+ttr_simple: 0.022659249137874943
+root_ttr: 5.618214489413856
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0011708296278555089
+ttr_diff_pct: -5.167115735968792
+types_diff: -44
+tokens_diff: 1302
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Education
+Fecha: 2026-05-20T20:45:49.515756
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -3.402107279693439
+word_mean_diff_pct: -0.8839017300762385
+char_mean_diff: -39.80440613026849
+char_mean_diff_pct: -1.5409357050419314
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Education
+Fecha: 2026-05-20T20:45:50.550843
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+n_sentences: 6134
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6134)
+text_mean_lengths: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+n_sentences: 5777
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5777)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.2986126080772298
+short_pct_diff: 4.528224564553042
+medium_pct_diff: -4.378397204795398
+long_pct_diff: -0.1498273597576354
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Education
+Fecha: 2026-05-20T20:47:38.023460
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Education Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.07089922174127139
+subordinate_clauses_diff: -0.11792927447789014
+dependency_distance_diff: -0.06824568441990086
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Education
+Fecha: 2026-05-20T20:50:59.528742
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_tokens: 62778
+total_types: 1349
+ttr_simple: 0.021488419510019435
+root_ttr: 5.384039182529805
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_tokens: 61476
+total_types: 1393
+ttr_simple: 0.022659249137874943
+root_ttr: 5.618214489413856
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0011708296278555089
+ttr_diff_pct: -5.167115735968792
+types_diff: -44
+tokens_diff: 1302
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-21T07:18:03.618077
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 62778
+hedge_count: 362
+booster_count: 37
+hedge_rate: 5.766351269553028
+booster_rate: 0.5893784446780719
+hedge_booster_ratio: 9.783783783783784
+top_hedges: list (len=8)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61476
+hedge_count: 305
+booster_count: 50
+hedge_rate: 4.961285704990566
+booster_rate: 0.8133255254082894
+hedge_booster_ratio: 6.1
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8050655645624625
+booster_rate_diff: -0.22394708073021752
+hb_ratio_diff: 3.6837837837837846
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-21T07:29:35.222283
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01688723609251086
+POS_diff: -11
+NEU_diff: 17
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Education
+Fecha: 2026-05-21T07:54:55.777729
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "momento",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 2,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 11.504438015945812,
+      "log_odds_ratio": 2.442732875353454,
+      "ci_lower": 3.1634465291635627,
+      "ci_upper": 41.83794252331937,
+      "z_score": 3.708360961435346,
+      "p_value": 0.00020860515048370942,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0063685925353555994,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "externo",
+      "pos": "ADJ",
+      "count_a": 33,
+      "count_b": 3,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 9.331687010512947,
+      "log_odds_ratio": 2.2334158142174876,
+      "ci_lower": 3.1030403172260037,
+      "ci_upper": 28.062923313875114,
+      "z_score": 3.9758056870234646,
+      "p_value": 7.014138101868461e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "creatividad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.11567231558693003,
+      "log_odds_ratio": -2.1569939509685714,
+      "ci_lower": 0.038194413083910965,
+      "ci_upper": 0.35031522971297,
+      "z_score": -3.8153728714527246,
+      "p_value": 0.00013597744835402992,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005428638130441656,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "estabilidad",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 27,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.12408484762961586,
+      "log_odds_ratio": -2.086789692295323,
+      "ci_lower": 0.04079780016395981,
+      "ci_upper": 0.3773990104708271,
+      "z_score": -3.677038736285597,
+      "p_value": 0.00023595722057478952,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.006803433193239765,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 6,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 7.874615330341006,
+      "log_odds_ratio": 2.063644336577821,
+      "ci_lower": 3.485692021012371,
+      "ci_upper": 17.78974339300112,
+      "z_score": 4.963010272988145,
+      "p_value": 6.940890937556787e-07,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.00012007741321973242,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "necesita",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 4,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 5.958042286977586,
+      "log_odds_ratio": 1.7847419517780863,
+      "ci_lower": 2.1991165799541723,
+      "ci_upper": 16.14205823238023,
+      "z_score": 3.5097246576099805,
+      "p_value": 0.00044857093904071554,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.009312332694485254,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "gravedad",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 7,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 5.784717420447329,
+      "log_odds_ratio": 1.7552195125117644,
+      "ci_lower": 2.6686291762167103,
+      "ci_upper": 12.539380117947637,
+      "z_score": 4.44672634665921,
+      "p_value": 8.718879178859495e-06,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0011312745734570195,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "económico",
+      "pos": "ADJ",
+      "count_a": 3,
+      "count_b": 19,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.1749914517853557,
+      "log_odds_ratio": -1.7430181531924982,
+      "ci_lower": 0.05608845331316057,
+      "ci_upper": 0.5459592195736539,
+      "z_score": -3.0025435830813842,
+      "p_value": 0.002677336339487635,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.03158039909532006,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "repaso",
+      "pos": "NOUN",
+      "count_a": 6,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.18916986365709026,
+      "log_odds_ratio": -1.6651099180475946,
+      "ci_lower": 0.08166224555750091,
+      "ci_upper": 0.43821030234644504,
+      "z_score": -3.8850086833286057,
+      "p_value": 0.00010232623102734983,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005310731390319456,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "sistema",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.21827291960433493,
+      "log_odds_ratio": -1.5220090744069212,
+      "ci_lower": 0.09888757897972937,
+      "ci_upper": 0.4817902098944766,
+      "z_score": -3.76771764118795,
+      "p_value": 0.00016474689168011203,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005917620068898267,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "motivado",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 4,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.441449704837837,
+      "log_odds_ratio": 1.4909808332499233,
+      "ci_lower": 1.6010274652248018,
+      "ci_upper": 12.321134964311371,
+      "z_score": 2.8640806532791228,
+      "p_value": 0.004182215084066243,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04256018879667412,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "serie",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 8,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.3012604745560115,
+      "log_odds_ratio": 1.458908113361929,
+      "ci_lower": 2.042818851524118,
+      "ci_upper": 9.056525817829904,
+      "z_score": 3.8403793022887576,
+      "p_value": 0.00012284435878351374,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005313018517386969,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "paralelo",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 8,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.3012604745560115,
+      "log_odds_ratio": 1.458908113361929,
+      "ci_lower": 2.042818851524118,
+      "ci_upper": 9.056525817829904,
+      "z_score": 3.8403793022887576,
+      "p_value": 0.00012284435878351374,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005313018517386969,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "infografía",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 5,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 4.165705598994246,
+      "log_odds_ratio": 1.4268856727935229,
+      "ci_lower": 1.6462100480515491,
+      "ci_upper": 10.541244817470963,
+      "z_score": 3.0123501649767466,
+      "p_value": 0.0025923337607824948,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.03128886562432825,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "acumulado",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.24786924768627863,
+      "log_odds_ratio": -1.3948538989216746,
+      "ci_lower": 0.11120548025624205,
+      "ci_upper": 0.552483239198215,
+      "z_score": -3.410904015872461,
+      "p_value": 0.0006474788020698341,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.011587637871525652,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "sugerencia",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 21,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.24940642131534083,
+      "log_odds_ratio": -1.388671499013357,
+      "ci_lower": 0.09776043603182007,
+      "ci_upper": 0.6362856541789426,
+      "z_score": -2.9061512599193957,
+      "p_value": 0.003659045214166934,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.03875600951331916,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "equilibrio",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 32,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2549875440300897,
+      "log_odds_ratio": -1.3665405819575862,
+      "ci_lower": 0.11983645462049762,
+      "ci_upper": 0.5425615086527746,
+      "z_score": -3.5471679223398196,
+      "p_value": 0.0003893963097856279,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.008786812381684385,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "cercano",
+      "pos": "ADJ",
+      "count_a": 5,
+      "count_b": 20,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2615725882087721,
+      "log_odds_ratio": -1.3410434500241024,
+      "ci_lower": 0.10205443008220959,
+      "ci_upper": 0.670428700127179,
+      "z_score": -2.7926367610242524,
+      "p_value": 0.005228036247212797,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "corteza",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 31,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2630823866977116,
+      "log_odds_ratio": -1.3352880384534818,
+      "ci_lower": 0.12333444789832704,
+      "ci_upper": 0.5611760815406633,
+      "z_score": -3.454694930432688,
+      "p_value": 0.0005509158048564444,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.01021161795430338,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "terrestre",
+      "pos": "ADJ",
+      "count_a": 8,
+      "count_b": 31,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.2630823866977116,
+      "log_odds_ratio": -1.3352880384534818,
+      "ci_lower": 0.12333444789832704,
+      "ci_upper": 0.5611760815406633,
+      "z_score": -3.454694930432688,
+      "p_value": 0.0005509158048564444,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.01021161795430338,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "rectilíneo",
+      "pos": "NOUN",
+      "count_a": 36,
+      "count_b": 9,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.7458696483677265,
+      "log_odds_ratio": 1.3206538058637856,
+      "ci_lower": 1.8344987415221456,
+      "ci_upper": 7.6487048505250606,
+      "z_score": 3.625920738199119,
+      "p_value": 0.00028793366946566756,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.007471878722634074,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "oscilatorio",
+      "pos": "ADJ",
+      "count_a": 36,
+      "count_b": 9,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.7458696483677265,
+      "log_odds_ratio": 1.3206538058637856,
+      "ci_lower": 1.8344987415221456,
+      "ci_upper": 7.6487048505250606,
+      "z_score": 3.625920738199119,
+      "p_value": 0.00028793366946566756,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.007471878722634074,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "voluntariado",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 39,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.28384689376394945,
+      "log_odds_ratio": -1.259320292656037,
+      "ci_lower": 0.14718564032893078,
+      "ci_upper": 0.5473975512786907,
+      "z_score": -3.75836176782618,
+      "p_value": 0.0001710294817600655,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.005917620068898267,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "voluntario",
+      "pos": "ADJ",
+      "count_a": 48,
+      "count_b": 14,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 3.2610475965714314,
+      "log_odds_ratio": 1.1820484923987435,
+      "ci_lower": 1.8137721866025003,
+      "ci_upper": 5.863157184599011,
+      "z_score": 3.9492978528884395,
+      "p_value": 7.83807714266338e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "etapa",
+      "pos": "NOUN",
+      "count_a": 9,
+      "count_b": 29,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.31396771373595295,
+      "log_odds_ratio": -1.1584651208574441,
+      "ci_lower": 0.15112765418486046,
+      "ci_upper": 0.6522679505631891,
+      "z_score": -3.105442338149028,
+      "p_value": 0.0018999466082081362,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.025949270780526914,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "tensión",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 15,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.9877572758743907,
+      "log_odds_ratio": 1.0945230309972294,
+      "ci_lower": 1.6840154942443044,
+      "ci_upper": 5.300838127707477,
+      "z_score": 3.7416855231012827,
+      "p_value": 0.0001827901627275974,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.005929255903476441,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "óptica",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 38,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.34186641693873754,
+      "log_odds_ratio": -1.07333521196752,
+      "ci_lower": 0.18391332741035865,
+      "ci_upper": 0.6354767687376858,
+      "z_score": -3.3933679549809286,
+      "p_value": 0.0006903883414342005,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.011943718306811669,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "ferromagnético",
+      "pos": "ADJ",
+      "count_a": 45,
+      "count_b": 15,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.861956969521785,
+      "log_odds_ratio": 1.0515056459135386,
+      "ci_lower": 1.6081297242751122,
+      "ci_upper": 5.093368757353478,
+      "z_score": 3.575347336146359,
+      "p_value": 0.0003497632279039209,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.00864414834676833,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "abierto",
+      "pos": "ADJ",
+      "count_a": 33,
+      "count_b": 11,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.840078655373506,
+      "log_odds_ratio": 1.0438317473436511,
+      "ci_lower": 1.4534804824558918,
+      "ci_upper": 5.5494702997864,
+      "z_score": 3.0541866061477467,
+      "p_value": 0.002256716610958387,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.028987142615151944,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "revisión",
+      "pos": "NOUN",
+      "count_a": 15,
+      "count_b": 42,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.3555708658966303,
+      "log_odds_ratio": -1.0340307081233355,
+      "ci_lower": 0.19876916594138652,
+      "ci_upper": 0.6360676721446905,
+      "z_score": -3.484815210912647,
+      "p_value": 0.0004924770221046426,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.00983059901816575,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "lineal",
+      "pos": "ADJ",
+      "count_a": 41,
+      "count_b": 14,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7903809331487506,
+      "log_odds_ratio": 1.0261781216919588,
+      "ci_lower": 1.5345843468671911,
+      "ci_upper": 5.073833685307323,
+      "z_score": 3.3638512822625874,
+      "p_value": 0.0007686294944799776,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.012466209613597137,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "oral",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 32,
+      "word": "relatividad",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 33,
+      "word": "cuántico",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 10,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7391519085585267,
+      "log_odds_ratio": 1.0076483500641313,
+      "ci_lower": 1.3543362772584873,
+      "ci_upper": 5.539948463425686,
+      "z_score": 2.804042940071589,
+      "p_value": 0.005046618344475506,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 34,
+      "word": "flexible",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 13,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.7082010395352665,
+      "log_odds_ratio": 0.9962845914138161,
+      "ci_lower": 1.4538087344778265,
+      "ci_upper": 5.044922826917959,
+      "z_score": 3.1389243106066873,
+      "p_value": 0.0016956924089470693,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.024446232228986918,
+      "significant_fdr": true
+    },
+    {
+      "index": 35,
+      "word": "semana",
+      "pos": "NOUN",
+      "count_a": 151,
+      "count_b": 382,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.3861576070490286,
+      "log_odds_ratio": -0.9515096844353319,
+      "ci_lower": 0.3199278185983624,
+      "ci_upper": 0.46609794088908046,
+      "z_score": -9.912075936867808,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "index": 36,
+      "word": "moderno",
+      "pos": "ADJ",
+      "count_a": 79,
+      "count_b": 30,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.541269303327847,
+      "log_odds_ratio": 0.9326636819287552,
+      "ci_lower": 1.6739728916399081,
+      "ci_upper": 3.857917714372167,
+      "z_score": 4.378871562625976,
+      "p_value": 1.1929540947530626e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.0012382863503536791,
+      "significant_fdr": true
+    },
+    {
+      "index": 37,
+      "word": "simulador",
+      "pos": "NOUN",
+      "count_a": 34,
+      "count_b": 13,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.4915449563724454,
+      "log_odds_ratio": 0.9129029824747652,
+      "ci_lower": 1.3280162096123496,
+      "ci_upper": 4.674488326793118,
+      "z_score": 2.8436781370327373,
+      "p_value": 0.004459607252797593,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04451031085003752,
+      "significant_fdr": true
+    },
+    {
+      "index": 38,
+      "word": "cuestionario",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 54,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.42039230815538264,
+      "log_odds_ratio": -0.8665669366372504,
+      "ci_lower": 0.259172482683334,
+      "ci_upper": 0.681899910540058,
+      "z_score": -3.5114540982352533,
+      "p_value": 0.0004456624187356706,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.009312332694485254,
+      "significant_fdr": true
+    },
+    {
+      "index": 39,
+      "word": "opinión",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 18,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.3451557109921604,
+      "log_odds_ratio": 0.8523518009697502,
+      "ci_lower": 1.3636304593937532,
+      "ci_upper": 4.033171355855635,
+      "z_score": 3.081161610011208,
+      "p_value": 0.00206194700714879,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.027439756325903127,
+      "significant_fdr": true
+    },
+    {
+      "index": 40,
+      "word": "hipótesis",
+      "pos": "NOUN",
+      "count_a": 54,
+      "count_b": 24,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.1687716079870176,
+      "log_odds_ratio": 0.774160928000352,
+      "ci_lower": 1.3463719609821407,
+      "ci_upper": 3.4935147373237565,
+      "z_score": 3.1827241266574156,
+      "p_value": 0.001458965505226173,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 41,
+      "word": "experimentación",
+      "pos": "NOUN",
+      "count_a": 54,
+      "count_b": 24,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.1687716079870176,
+      "log_odds_ratio": 0.774160928000352,
+      "ci_lower": 1.3463719609821407,
+      "ci_upper": 3.4935147373237565,
+      "z_score": 3.1827241266574156,
+      "p_value": 0.001458965505226173,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 42,
+      "word": "observación",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 23,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.136597756297185,
+      "log_odds_ratio": 0.7592147304014121,
+      "ci_lower": 1.3116608085672532,
+      "ci_upper": 3.4803585975863967,
+      "z_score": 3.0498012613949914,
+      "p_value": 0.00228992841468445,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.028987142615151944,
+      "significant_fdr": true
+    },
+    {
+      "index": 43,
+      "word": "electromagnetismo",
+      "pos": "NOUN",
+      "count_a": 23,
+      "count_b": 46,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.49271786654770655,
+      "log_odds_ratio": -0.7078185475613625,
+      "ci_lower": 0.3000246886268347,
+      "ci_upper": 0.8091697290861208,
+      "z_score": -2.7966191437190044,
+      "p_value": 0.005164036698146912,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.047602645829884944,
+      "significant_fdr": true
+    },
+    {
+      "index": 44,
+      "word": "conclusión",
+      "pos": "NOUN",
+      "count_a": 52,
+      "count_b": 25,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 2.007254888126139,
+      "log_odds_ratio": 0.6967680613150325,
+      "ci_lower": 1.2506548793153482,
+      "ci_upper": 3.2215699571027394,
+      "z_score": 2.886627041393183,
+      "p_value": 0.0038939550815195734,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.04041925374617317,
+      "significant_fdr": true
+    },
+    {
+      "index": 45,
+      "word": "línea",
+      "pos": "NOUN",
+      "count_a": 67,
+      "count_b": 33,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.9644562764390143,
+      "log_odds_ratio": 0.6752155029292982,
+      "ci_lower": 1.298207706546216,
+      "ci_upper": 2.9726279104500555,
+      "z_score": 3.194890722134284,
+      "p_value": 0.001398837951569254,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.021634374206068105,
+      "significant_fdr": true
+    },
+    {
+      "index": 46,
+      "word": "escala",
+      "pos": "NOUN",
+      "count_a": 103,
+      "count_b": 51,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.9593703054967773,
+      "log_odds_ratio": 0.672623148917568,
+      "ci_lower": 1.4026889449015103,
+      "ci_upper": 2.736980289191698,
+      "z_score": 3.9443891018277926,
+      "p_value": 8.000366609595133e-05,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.004613544744866528,
+      "significant_fdr": true
+    },
+    {
+      "index": 47,
+      "word": "comunidad",
+      "pos": "NOUN",
+      "count_a": 82,
+      "count_b": 42,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 1.8925546088046452,
+      "log_odds_ratio": 0.637927561292099,
+      "ci_lower": 1.3071545223414123,
+      "ci_upper": 2.7401220636806953,
+      "z_score": 3.3786079434351626,
+      "p_value": 0.0007285382485542335,
+      "significant": true,
+      "direction": "Education Alto",
+      "p_value_corrected": 0.01219714035482733,
+      "significant_fdr": true
+    },
+    {
+      "index": 48,
+      "word": "gráfico",
+      "pos": "ADJ",
+      "count_a": 49,
+      "count_b": 90,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.5332612433648447,
+      "log_odds_ratio": -0.6287438372494011,
+      "ci_lower": 0.3771034115663002,
+      "ci_upper": 0.7540837471978804,
+      "z_score": -3.5566130075789344,
+      "p_value": 0.00037566692115054146,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 0.008786812381684385,
+      "significant_fdr": true
+    },
+    {
+      "index": 49,
+      "word": "evaluación",
+      "pos": "NOUN",
+      "count_a": 226,
+      "count_b": 405,
+      "total_a": 28346,
+      "total_b": 27636,
+      "odds_ratio": 0.5445788230917525,
+      "log_odds_ratio": -0.607742584750544,
+      "ci_lower": 0.46286061957330216,
+      "ci_upper": 0.6407244038894345,
+      "z_score": -7.326400602478633,
+      "p_value": 2.3647750424515834e-13,
+      "significant": true,
+      "direction": "Education Bajo",
+      "p_value_corrected": 6.136591235161859e-11,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 58
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Education
+Fecha: 2026-05-23T00:09:17.074521
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+total_words: 62778
+hedge_count: 362
+booster_count: 37
+hedge_rate: 5.766351269553028
+booster_rate: 0.5893784446780719
+hedge_booster_ratio: 9.783783783783784
+top_hedges: list (len=8)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Education Bajo ---
+n_texts: 174
+total_words: 61476
+hedge_count: 305
+booster_count: 50
+hedge_rate: 4.961285704990566
+booster_rate: 0.8133255254082894
+hedge_booster_ratio: 6.1
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.8050655645624625
+booster_rate_diff: -0.22394708073021752
+hb_ratio_diff: 3.6837837837837846
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Education
+Fecha: 2026-05-23T00:17:13.873545
+================================================================================
+
+GRUPOS: Education Alto  vs  Education Bajo
+
+--- Education Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Education Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01688723609251086
+POS_diff: -11
+NEU_diff: 17
+NEG_diff: 0
+
+================================================================================
+

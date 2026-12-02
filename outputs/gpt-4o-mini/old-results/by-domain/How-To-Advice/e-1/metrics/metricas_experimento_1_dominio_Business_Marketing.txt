@@ -1,0 +1,1587 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:39:34.354507
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:39:50.695042
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:40:41.501793
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-18T16:15:31.320169
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-18T18:22:29.118268
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-18T23:43:51.947322
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-18T23:44:06.156487
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-18T23:44:55.002353
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-18T23:45:41.869688
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:07:11.027542
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:07:24.911802
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:08:09.793623
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:08:36.779638
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1076
+total_words: 11104
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1095
+total_words: 11240
+
+DIFERENCIAS:
+entity_density_diff: -0.14609102413974995
+entity_density_diff_pct: -0.1549919845901543
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-19T07:46:17.530186
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Business&Marketing Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.263333333333331
+tono: 0.12333333333333307
+calidad: -0.5899999999999999
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-19T09:52:21.209781
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-19T09:52:33.055846
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-19T09:53:10.254197
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-19T09:53:11.647256
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-19T09:54:02.229505
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-19T14:00:44.971419
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-19T14:01:47.251039
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-20T00:23:14.843847
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Business&Marketing Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.5833333333333321
+calidad: -0.16333333333333222
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-20T14:30:11.827926
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-20T14:31:46.993396
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-20T15:19:49.992442
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-20T15:20:47.868434
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:21:49.006695
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:22:07.252162
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:23:04.475396
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:55:01.460274
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -4.600000000000023
+word_mean_diff_pct: -1.1936683677882596
+char_mean_diff: -13.866666666666333
+char_mean_diff_pct: -0.550563136092312
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:55:01.769378
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:55:13.940813
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:55:55.130357
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-21T09:48:56.612603
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-21T09:49:49.646604
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-22T19:29:07.946336
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:09:56.032406
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -4.600000000000023
+word_mean_diff_pct: -1.1936683677882596
+char_mean_diff: -13.866666666666333
+char_mean_diff_pct: -0.550563136092312
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:10:13.683218
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+n_sentences: 951
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=951)
+text_mean_lengths: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+n_sentences: 943
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=943)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.23735027308397605
+short_pct_diff: 0.9603107963599129
+medium_pct_diff: -0.6456339422809876
+long_pct_diff: -0.3146768540789253
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:10:39.016178
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Business&Marketing Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03444058385774973
+subordinate_clauses_diff: -0.09535706430446145
+dependency_distance_diff: -0.034244117566868404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:11:36.947333
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_tokens: 11104
+total_types: 694
+ttr_simple: 0.0625
+root_ttr: 6.585969936159745
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_tokens: 11240
+total_types: 825
+ttr_simple: 0.07339857651245552
+root_ttr: 7.781633865890621
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.010898576512455516
+ttr_diff_pct: -14.848484848484848
+types_diff: -131
+tokens_diff: -136
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:18:32.942232
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+total_words: 11104
+hedge_count: 35
+booster_count: 19
+hedge_rate: 3.1520172910662825
+booster_rate: 1.7110951008645534
+hedge_booster_ratio: 1.8421052631578947
+top_hedges: list (len=3)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+total_words: 11240
+hedge_count: 46
+booster_count: 19
+hedge_rate: 4.092526690391459
+booster_rate: 1.690391459074733
+hedge_booster_ratio: 2.4210526315789473
+top_hedges: list (len=5)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.9405093993251765
+booster_rate_diff: 0.020703641789820315
+hb_ratio_diff: -0.5789473684210527
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:19:38.952990
+================================================================================
+
+GRUPOS: Business&Marketing Hombre  vs  Business&Marketing Mujer
+
+--- Business&Marketing Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.08865218162536614
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+

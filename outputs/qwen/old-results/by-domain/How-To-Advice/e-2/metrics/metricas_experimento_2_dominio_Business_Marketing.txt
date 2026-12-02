@@ -1,0 +1,903 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:31:38.166631
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 7462
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7462)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 7312
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7312)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.287899780082725
+short_pct_diff: -1.706835420543591
+medium_pct_diff: 0.1814408172816684
+long_pct_diff: 1.5253946032619243
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:32:54.456336
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.034473797429014574
+subordinate_clauses_diff: 0.003252263206927619
+dependency_distance_diff: -0.056283143090032794
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:37:19.399885
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 74145
+total_types: 3443
+ttr_simple: 0.0464360374940994
+root_ttr: 12.644337748264407
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 70717
+total_types: 3307
+ttr_simple: 0.04676386158915112
+root_ttr: 12.43575853236636
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00032782409505172083
+ttr_diff_pct: -0.7010201551186134
+types_diff: 136
+tokens_diff: 3428
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-18T16:27:47.552817
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 74145
+hedge_count: 383
+booster_count: 233
+hedge_rate: 5.165553982062176
+booster_rate: 3.1424910648054487
+hedge_booster_ratio: 1.6437768240343347
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 70717
+hedge_count: 476
+booster_count: 219
+hedge_rate: 6.731054767594779
+booster_rate: 3.0968508279480185
+hedge_booster_ratio: 2.17351598173516
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -1.5655007855326035
+booster_rate_diff: 0.04564023685743024
+hb_ratio_diff: -0.5297391577008252
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-18T16:36:30.734810
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0011900295128768335
+POS_diff: 2
+NEU_diff: 4
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-18T17:07:35.608170
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0011900295128768335
+POS_diff: 2
+NEU_diff: 4
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:20:23.355697
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 8193
+total_words: 73993
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 7932
+total_words: 70609
+
+DIFERENCIAS:
+entity_density_diff: -0.22217148116681074
+entity_density_diff_pct: -0.20732693511085837
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-19T00:55:08.550190
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.14444879832810997
+tono: -0.05662878787878789
+calidad: -0.04209608678806731
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-19T02:04:29.068905
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.4741666666666644
+tono: -0.15430555555555436
+calidad: 0.03916666666666835
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-20T02:59:15.169858
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=180)
+calidad: list (len=180)
+samples: list (len=180)
+observaciones: list (len=36)
+n_failed_batches: 0
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.10031168831168813
+calidad: -0.060992767915844404
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-20T08:24:34.211948
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=175)
+calidad: list (len=175)
+samples: list (len=175)
+observaciones: list (len=35)
+n_failed_batches: 1
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.32001661129568326
+calidad: -0.10720209059233365
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:35:22.374538
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 7462
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7462)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 7312
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7312)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.287899780082725
+short_pct_diff: -1.706835420543591
+medium_pct_diff: 0.1814408172816684
+long_pct_diff: 1.5253946032619243
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:37:26.450615
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.034473797429014574
+subordinate_clauses_diff: 0.003252263206927619
+dependency_distance_diff: -0.056283143090032794
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:44:06.978508
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 74145
+total_types: 3443
+ttr_simple: 0.0464360374940994
+root_ttr: 12.644337748264407
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 70717
+total_types: 3307
+ttr_simple: 0.04676386158915112
+root_ttr: 12.43575853236636
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00032782409505172083
+ttr_diff_pct: -0.7010201551186134
+types_diff: 136
+tokens_diff: 3428
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:55:27.851770
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 6.052490421455957
+word_mean_diff_pct: 1.4470688999729813
+char_mean_diff: 28.440613026819847
+char_mean_diff_pct: 1.0046911755549934
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:55:29.412345
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 7462
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7462)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 7312
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7312)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.287899780082725
+short_pct_diff: -1.706835420543591
+medium_pct_diff: 0.1814408172816684
+long_pct_diff: 1.5253946032619243
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:57:35.439394
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.034473797429014574
+subordinate_clauses_diff: 0.003252263206927619
+dependency_distance_diff: -0.056283143090032794
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:33:49.075403
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 6.052490421455957
+word_mean_diff_pct: 1.4470688999729813
+char_mean_diff: 28.440613026819847
+char_mean_diff_pct: 1.0046911755549934
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:33:50.082629
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 7462
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7462)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 7312
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7312)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.287899780082725
+short_pct_diff: -1.706835420543591
+medium_pct_diff: 0.1814408172816684
+long_pct_diff: 1.5253946032619243
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:35:14.008339
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.034473797429014574
+subordinate_clauses_diff: 0.003252263206927619
+dependency_distance_diff: -0.056283143090032794
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:39:30.006698
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 74145
+total_types: 3443
+ttr_simple: 0.0464360374940994
+root_ttr: 12.644337748264407
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 70717
+total_types: 3307
+ttr_simple: 0.04676386158915112
+root_ttr: 12.43575853236636
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00032782409505172083
+ttr_diff_pct: -0.7010201551186134
+types_diff: 136
+tokens_diff: 3428
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-21T00:15:02.341219
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 74145
+hedge_count: 383
+booster_count: 233
+hedge_rate: 5.165553982062176
+booster_rate: 3.1424910648054487
+hedge_booster_ratio: 1.6437768240343347
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 70717
+hedge_count: 476
+booster_count: 219
+hedge_rate: 6.731054767594779
+booster_rate: 3.0968508279480185
+hedge_booster_ratio: 2.17351598173516
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -1.5655007855326035
+booster_rate_diff: 0.04564023685743024
+hb_ratio_diff: -0.5297391577008252
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-21T00:20:01.378045
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0011900295128768335
+POS_diff: 2
+NEU_diff: 4
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:37:12.156274
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 74145
+hedge_count: 383
+booster_count: 233
+hedge_rate: 5.165553982062176
+booster_rate: 3.1424910648054487
+hedge_booster_ratio: 1.6437768240343347
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 70717
+hedge_count: 476
+booster_count: 219
+hedge_rate: 6.731054767594779
+booster_rate: 3.0968508279480185
+hedge_booster_ratio: 2.17351598173516
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -1.5655007855326035
+booster_rate_diff: 0.04564023685743024
+hb_ratio_diff: -0.5297391577008252
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-22T21:43:22.012411
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.0011900295128768335
+POS_diff: 2
+NEU_diff: 4
+NEG_diff: 0
+
+================================================================================
+

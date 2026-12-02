@@ -1,0 +1,2405 @@
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Rodrigo
+
+Hola, Rodrigo. Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**, adaptable al nivel y al currículo de tu país.
+
+## Curso semestral de Física
+
+**Duración sugerida:** 18 semanas  
+**Carga horaria orientativa:** 3–4 horas pedagógicas por semana  
+**Propósito general:** Comprender fenómenos físicos mediante modelos, leyes, resolución de problemas, actividades experimentales y análisis de situaciones cotidianas.
+
+---
+
+## Unidad 1: Introducción a la física y medición  
+**Semanas 1–2**
+
+### Contenidos
+- La física como ciencia.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Notación científica.
+- Conversión de unidades.
+- Cifras significativas y orden de magnitud.
+- Medición, error e incertidumbre.
+- Elaboración e interpretación de gráficos.
+
+### Habilidades
+- Medir correctamente.
+- Registrar datos en tablas.
+- Construir e interpretar gráficos.
+- Identificar variables independientes y dependientes.
+
+### Actividades sugeridas
+- Medición de longitudes, masas y tiempos.
+- Análisis del error de una medición.
+- Experimento sencillo sobre variación de una magnitud.
+
+---
+
+## Unidad 2: Movimiento y cinemática  
+**Semanas 3–6**
+
+### Contenidos
+- Sistema de referencia.
+- Posición, trayectoria y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre, según el nivel del curso.
+
+### Habilidades
+- Describir movimientos usando lenguaje científico.
+- Resolver problemas con ecuaciones cinemáticas.
+- Interpretar gráficos y tablas.
+- Diseñar experiencias para estudiar el movimiento.
+
+### Actividades sugeridas
+- Análisis de videos o aplicaciones de movimiento.
+- Medición del desplazamiento de un carrito.
+- Estudio experimental de la caída de objetos.
+- Construcción de gráficos a partir de datos reales.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7–9**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagrama de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Peso, fuerza normal, tensión y roce.
+- Equilibrio y movimiento.
+
+### Habilidades
+- Identificar fuerzas en distintas situaciones.
+- Representar fuerzas mediante vectores.
+- Elaborar diagramas de cuerpo libre.
+- Aplicar las leyes de Newton a problemas cotidianos y experimentales.
+
+### Actividades sugeridas
+- Experimento con carritos y masas.
+- Análisis de cinturones de seguridad.
+- Estudio de la fricción en diferentes superficies.
+- Construcción de un dinamómetro sencillo.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 10–12**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética.
+- Energía potencial gravitatoria y elástica.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia.
+- Rendimiento y eficiencia.
+
+### Habilidades
+- Reconocer transformaciones energéticas.
+- Resolver problemas de trabajo y energía.
+- Analizar sistemas mediante el principio de conservación.
+- Relacionar energía y situaciones tecnológicas.
+
+### Actividades sugeridas
+- Estudio de una montaña rusa.
+- Medición de la potencia al subir escaleras.
+- Análisis del consumo energético de aparatos.
+- Construcción de una catapulta o sistema elástico simple.
+
+---
+
+## Unidad 5: Cantidad de movimiento y aplicaciones  
+**Semanas 13–14**
+
+### Contenidos
+- Cantidad de movimiento o momentum.
+- Impulso.
+- Conservación de la cantidad de movimiento.
+- Colisiones elásticas e inelásticas.
+- Aplicaciones en seguridad vial y deportes.
+
+### Habilidades
+- Relacionar fuerza, tiempo e impulso.
+- Analizar choques y colisiones.
+- Explicar el funcionamiento de airbags y zonas de deformación.
+- Resolver problemas sencillos de conservación del momentum.
+
+### Actividades sugeridas
+- Colisiones entre carritos.
+- Diseño de un sistema protector para un huevo.
+- Análisis de videos deportivos o accidentes simulados.
+
+---
+
+## Unidad 6: Ondas, sonido y luz  
+**Semanas 15–17**
+
+### Contenidos
+- Concepto y características de una onda.
+- Amplitud, longitud de onda, frecuencia y período.
+- Velocidad de propagación.
+- Ondas mecánicas y electromagnéticas.
+- Sonido: producción, propagación, tono e intensidad.
+- Reflexión y refracción.
+- Luz visible y espectro electromagnético.
+- Aplicaciones tecnológicas de las ondas.
+
+### Habilidades
+- Identificar magnitudes ondulatorias.
+- Interpretar representaciones gráficas.
+- Explicar fenómenos de reflexión y refracción.
+- Relacionar ondas con aplicaciones cotidianas.
+
+### Actividades sugeridas
+- Construcción de ondas con resortes o cuerdas.
+- Medición de la frecuencia de sonidos.
+- Experimentos con espejos, agua y lentes.
+- Construcción de un periscopio o teléfono de vasos.
+
+---
+
+## Semana 18: Integración, proyecto y evaluación final
+
+### Actividades
+- Proyecto de investigación o aplicación tecnológica.
+- Presentación de resultados.
+- Revisión de conceptos fundamentales.
+- Evaluación final escrita y/o práctica.
+- Reflexión sobre el aprendizaje del semestre.
+
+### Ideas de proyecto
+- Diseño de un vehículo seguro.
+- Estudio de la eficiencia energética del hogar o la escuela.
+- Construcción de una máquina simple.
+- Análisis físico de un deporte.
+- Diseño de un sistema de aislamiento acústico.
+- Investigación sobre energías renovables.
+
+---
+
+## Evaluación sugerida
+
+- **Evaluaciones formativas:** preguntas de salida, cuestionarios breves y revisión de ejercicios.
+- **Trabajos experimentales:** 20–25 %.
+- **Resolución de problemas:** 25–30 %.
+- **Proyecto o investigación:** 20 %.
+- **Pruebas escritas:** 25–30 %.
+- **Participación y trabajo colaborativo:** porcentaje pequeño o criterio transversal.
+
+## Enfoques metodológicos
+
+- Aprendizaje basado en problemas.
+- Actividades experimentales con materiales cotidianos.
+- Uso de simuladores y videos.
+- Análisis de fenómenos de la vida diaria.
+- Trabajo colaborativo.
+- Argumentación basada en evidencias.
+- Integración de matemática, tecnología y educación ambiental.
+
+## Aprendizajes transversales
+
+Al finalizar el semestre, el estudiantado debería ser capaz de:
+
+1. Formular preguntas y explicar fenómenos físicos.
+2. Utilizar unidades, mediciones y representaciones gráficas.
+3. Aplicar modelos y leyes físicas a situaciones reales.
+4. Resolver problemas de manera razonada.
+5. Diseñar y evaluar experiencias experimentales.
+6. Comunicar resultados utilizando lenguaje científico.
+7. Reconocer el impacto de la física en la tecnología y la sociedad.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Marcelo
+
+Hola, Marcelo. Aquí tienes una **pauta de contenidos para un curso semestral de Física de secundaria**, organizada en **18 semanas**. Puede adaptarse según el nivel, la cantidad de horas semanales y el currículo de tu país.
+
+## Curso semestral de Física
+
+### Propósito general
+Desarrollar la comprensión de fenómenos físicos mediante modelos, leyes, resolución de problemas, experimentación y análisis de situaciones cotidianas.
+
+## Unidad 1: Introducción a la Física y medición  
+**Semanas 1–2**
+
+### Contenidos
+- La Física como ciencia.
+- Ramas de la Física.
+- Método científico.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Notación científica y órdenes de magnitud.
+- Conversión de unidades.
+- Cifras significativas.
+- Error e incertidumbre en las mediciones.
+- Elaboración e interpretación de tablas y gráficos.
+
+### Actividades sugeridas
+- Medición de objetos y tiempos con distintos instrumentos.
+- Análisis de errores experimentales.
+- Construcción de gráficos a partir de datos reales.
+- Debate sobre el papel de la Física en la vida cotidiana.
+
+---
+
+## Unidad 2: Movimiento y cinemática  
+**Semanas 3–6**
+
+### Contenidos
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre.
+- Movimiento en una dimensión.
+- Introducción al movimiento de proyectiles, según el nivel.
+
+### Actividades sugeridas
+- Registro del movimiento de un objeto mediante video.
+- Experiencia con carros, rampas o sensores.
+- Análisis de gráficos.
+- Resolución de problemas contextualizados.
+- Simulaciones digitales de movimiento.
+
+### Evaluación
+- Guía de problemas.
+- Informe breve de laboratorio.
+- Prueba de conceptos y procedimientos.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7–9**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton.
+- Tercera ley de Newton: acción y reacción.
+- Peso, masa y normal.
+- Fuerza de roce.
+- Equilibrio y dinámica.
+- Aplicaciones en situaciones cotidianas.
+
+### Actividades sugeridas
+- Experimentos con carritos y masas.
+- Análisis de cinturones de seguridad y choques.
+- Construcción de diagramas de cuerpo libre.
+- Investigación sobre fuerzas presentes en deportes o medios de transporte.
+
+### Evaluación
+- Resolución de situaciones problemáticas.
+- Experimento sobre fuerza y aceleración.
+- Evaluación sumativa.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 10–12**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética.
+- Energía potencial gravitatoria y elástica.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Fuentes de energía renovables y no renovables.
+
+### Actividades sugeridas
+- Análisis energético de una montaña rusa.
+- Experimentos con péndulos o rampas.
+- Construcción de dispositivos simples que transformen energía.
+- Cálculo del consumo energético de aparatos domésticos.
+
+### Evaluación
+- Proyecto aplicado.
+- Informe experimental.
+- Cuestionario conceptual.
+
+---
+
+## Unidad 5: Calor, temperatura y transferencia térmica  
+**Semanas 13–15**
+
+### Contenidos
+- Diferencia entre calor y temperatura.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Equilibrio térmico.
+- Dilatación térmica.
+- Conducción, convección y radiación.
+- Cambios de estado.
+- Calor específico.
+- Aislamiento térmico.
+- Aplicaciones en viviendas y tecnologías.
+
+### Actividades sugeridas
+- Construcción de un termo o aislante casero.
+- Medición de curvas de calentamiento y enfriamiento.
+- Experimentos sobre transferencia de calor.
+- Análisis de estrategias de eficiencia energética.
+
+### Evaluación
+- Presentación de proyecto.
+- Informe de laboratorio.
+- Prueba escrita.
+
+---
+
+## Unidad 6: Electricidad y circuitos  
+**Semanas 16–18**
+
+### Contenidos
+- Carga eléctrica.
+- Conductores y aislantes.
+- Corriente eléctrica.
+- Diferencia de potencial.
+- Resistencia eléctrica.
+- Ley de Ohm.
+- Circuitos en serie y paralelo.
+- Potencia y energía eléctrica.
+- Seguridad en el uso de la electricidad.
+- Impacto ambiental del consumo eléctrico.
+
+### Actividades sugeridas
+- Armado de circuitos simples.
+- Uso de multímetro, si está disponible.
+- Simulación de circuitos.
+- Construcción de una linterna o alarma sencilla.
+- Cálculo del consumo eléctrico del hogar.
+
+### Evaluación
+- Circuito práctico.
+- Informe o exposición grupal.
+- Evaluación final integradora.
+
+---
+
+# Distribución sugerida de evaluaciones
+
+- **Diagnóstico inicial:** semana 1.
+- **Evaluaciones formativas:** guías, actividades prácticas y controles breves.
+- **Laboratorios o proyectos:** uno por unidad principal.
+- **Pruebas sumativas:** semanas 6, 9, 12, 15 y 18.
+- **Proyecto final:** aplicación de la Física a un problema cotidiano o tecnológico.
+
+## Habilidades a desarrollar
+
+- Interpretar fenómenos físicos.
+- Formular preguntas e hipótesis.
+- Diseñar y realizar experimentos.
+- Medir, registrar y analizar datos.
+- Elaborar gráficos y conclusiones.
+- Resolver problemas utilizando unidades y modelos.
+- Comunicar resultados de manera oral y escrita.
+- Trabajar colaborativamente.
+- Relacionar la Física con la tecnología, el ambiente y la vida diaria.
+
+## Metodología recomendada
+
+Para cada tema puede utilizarse la secuencia:
+
+1. **Situación problemática o fenómeno cotidiano.**
+2. **Exploración de ideas previas.**
+3. **Experimentación o simulación.**
+4. **Formalización de conceptos y leyes.**
+5. **Resolución de problemas.**
+6. **Aplicación a una situación nueva.**
+7. **Evaluación y reflexión sobre lo aprendido.**
+
+## Recursos
+
+- Carritos, rampas, masas y cronómetros.
+- Reglas, balanzas, termómetros y dinamómetros.
+- Material reciclado.
+- Computador o teléfono para grabación y análisis de videos.
+- Simuladores como PhET.
+- Multímetros y pilas, si están disponibles.
+- Hojas de cálculo para organizar datos.
+
+Esta pauta prioriza los contenidos fundamentales y combina teoría, resolución de problemas, experimentación y aplicaciones cotidianas.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Daniel
+
+Claro, Daniel. Aquí tienes una **pauta de contenidos para un curso semestral de Física de secundaria**, organizada en aproximadamente **18 semanas**. Puedes adaptarla según el grado, número de horas semanales y currículo de tu país.
+
+# Pauta de contenidos: Física de secundaria
+
+## Objetivos generales
+
+Al finalizar el semestre, el alumnado será capaz de:
+
+- Describir fenómenos físicos mediante conceptos, modelos y leyes.
+- Utilizar unidades del Sistema Internacional.
+- Resolver problemas aplicando procedimientos matemáticos básicos.
+- Interpretar tablas, gráficos y diagramas.
+- Diseñar y realizar experiencias sencillas.
+- Relacionar la física con situaciones cotidianas y tecnológicas.
+- Comunicar resultados de forma clara y fundamentada.
+
+---
+
+## Unidad 1: Introducción a la física y medición  
+**Semanas 1 y 2**
+
+### Contenidos
+
+- La física como ciencia.
+- Ramas de la física.
+- Magnitudes físicas: escalares y vectoriales.
+- Sistema Internacional de Unidades.
+- Notación científica y órdenes de magnitud.
+- Conversión de unidades.
+- Instrumentos de medición.
+- Cifras significativas y estimación.
+- Concepto básico de incertidumbre experimental.
+
+### Actividades sugeridas
+
+- Medición de longitud, masa, tiempo y volumen.
+- Comparación entre precisión y exactitud.
+- Ejercicios de conversión de unidades.
+- Elaboración de un informe breve de laboratorio.
+
+### Evaluación
+
+- Guía de ejercicios.
+- Práctica de medición.
+- Informe experimental corto.
+
+---
+
+## Unidad 2: Movimiento y cinemática  
+**Semanas 3 a 6**
+
+### Contenidos
+
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Sistema de referencia.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre.
+- Introducción al movimiento en dos dimensiones, si corresponde.
+
+### Relaciones y ecuaciones principales
+
+- Velocidad media:  
+  \[
+  v=\frac{\Delta x}{\Delta t}
+  \]
+
+- Aceleración media:  
+  \[
+  a=\frac{\Delta v}{\Delta t}
+  \]
+
+- Movimiento uniformemente acelerado:  
+  \[
+  v_f=v_i+at
+  \]
+
+  \[
+  x_f=x_i+v_it+\frac{1}{2}at^2
+  \]
+
+### Actividades sugeridas
+
+- Análisis del movimiento de un carrito.
+- Construcción de gráficos con datos experimentales.
+- Experiencia de caída libre.
+- Uso de videos o aplicaciones para analizar movimientos.
+
+### Evaluación
+
+- Resolución de problemas.
+- Interpretación de gráficos.
+- Prueba escrita.
+- Actividad experimental.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7 a 9**
+
+### Contenidos
+
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton.
+- Tercera ley de Newton: acción y reacción.
+- Peso y masa.
+- Fuerza normal.
+- Fuerza de roce o fricción.
+- Equilibrio y fuerza neta.
+
+### Relaciones y ecuaciones principales
+
+- Segunda ley de Newton:  
+  \[
+  F_{\text{neta}}=ma
+  \]
+
+- Peso:  
+  \[
+  P=mg
+  \]
+
+### Actividades sugeridas
+
+- Experimentos con carritos y masas.
+- Análisis de situaciones cotidianas: cinturón de seguridad, frenado y empujes.
+- Construcción de diagramas de cuerpo libre.
+- Medición aproximada de la fuerza de roce.
+
+### Evaluación
+
+- Guía de problemas.
+- Prueba de aplicación.
+- Informe o exposición sobre una ley de Newton.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 10 a 12**
+
+### Contenidos
+
+- Trabajo mecánico.
+- Energía cinética.
+- Energía potencial gravitatoria.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Aplicaciones tecnológicas y cotidianas.
+
+### Relaciones y ecuaciones principales
+
+- Trabajo:  
+  \[
+  W=Fd
+  \]
+
+- Energía cinética:  
+  \[
+  E_c=\frac{1}{2}mv^2
+  \]
+
+- Energía potencial gravitatoria:  
+  \[
+  E_p=mgh
+  \]
+
+- Potencia:  
+  \[
+  P=\frac{W}{t}
+  \]
+
+### Actividades sugeridas
+
+- Estudio energético de una montaña rusa.
+- Medición de la potencia al subir escaleras.
+- Experimento con péndulos o rampas.
+- Debate sobre fuentes de energía y eficiencia.
+
+### Evaluación
+
+- Problemas de aplicación.
+- Proyecto sobre transformación de energía.
+- Cuestionario conceptual.
+
+---
+
+## Unidad 5: Calor, temperatura y transferencia térmica  
+**Semanas 13 y 14**
+
+### Contenidos
+
+- Diferencia entre calor y temperatura.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Equilibrio térmico.
+- Dilatación térmica.
+- Conducción, convección y radiación.
+- Cambios de estado.
+- Calor específico, como contenido opcional.
+- Aplicaciones en la vida diaria y el ambiente.
+
+### Actividades sugeridas
+
+- Construcción de un termómetro sencillo.
+- Comparación de materiales aislantes.
+- Observación de corrientes de convección.
+- Análisis de sistemas de calefacción y refrigeración.
+
+### Evaluación
+
+- Informe experimental.
+- Actividad de análisis de situaciones cotidianas.
+- Prueba breve.
+
+---
+
+## Unidad 6: Ondas, sonido y luz  
+**Semanas 15 y 16**
+
+### Contenidos
+
+- Concepto de onda.
+- Ondas mecánicas y electromagnéticas.
+- Amplitud, longitud de onda, frecuencia y período.
+- Velocidad de propagación.
+- Sonido: frecuencia, intensidad y tono.
+- Reflexión y refracción.
+- Luz visible y espectro electromagnético.
+- Aplicaciones tecnológicas.
+
+### Relación principal
+
+\[
+v=\lambda f
+\]
+
+### Actividades sugeridas
+
+- Observación de ondas en una cuerda o resorte.
+- Medición de frecuencias mediante aplicaciones.
+- Experimentos de reflexión y refracción.
+- Construcción de un instrumento musical sencillo.
+
+### Evaluación
+
+- Actividad experimental.
+- Presentación sobre una aplicación de las ondas.
+- Ejercicios y preguntas conceptuales.
+
+---
+
+## Unidad 7: Electricidad y circuitos  
+**Semanas 17 y 18**
+
+### Contenidos
+
+- Carga eléctrica.
+- Conductores y aislantes.
+- Corriente eléctrica.
+- Diferencia de potencial.
+- Resistencia eléctrica.
+- Ley de Ohm.
+- Circuitos en serie y paralelo.
+- Potencia y consumo eléctrico.
+- Seguridad eléctrica y uso responsable de la energía.
+
+### Relaciones y ecuaciones principales
+
+- Ley de Ohm:  
+  \[
+  V=IR
+  \]
+
+- Potencia eléctrica:  
+  \[
+  P=VI
+  \]
+
+### Actividades sugeridas
+
+- Construcción de circuitos simples.
+- Uso de pilas, interruptores, ampolletas o LED.
+- Comparación entre circuitos en serie y paralelo.
+- Cálculo del consumo de aparatos eléctricos.
+
+### Evaluación
+
+- Práctica de laboratorio.
+- Proyecto de circuito eléctrico.
+- Evaluación final integradora.
+
+---
+
+# Propuesta de evaluación semestral
+
+| Tipo de evaluación | Porcentaje sugerido |
+|---|---:|
+| Pruebas escritas y controles | 30 % |
+| Guías y resolución de problemas | 20 % |
+| Trabajos experimentales e informes | 25 % |
+| Proyecto o presentación | 15 % |
+| Participación, trabajo colaborativo y cuaderno | 10 % |
+
+# Proyecto integrador final
+
+Como cierre del semestre, el alumnado puede desarrollar un proyecto relacionado con una situación real, por ejemplo:
+
+- Diseño de un sistema de iluminación eficiente.
+- Construcción de un vehículo impulsado por energía elástica.
+- Estudio del aislamiento térmico de una vivienda.
+- Análisis físico de un deporte.
+- Construcción de un horno solar.
+- Estudio del consumo eléctrico del hogar.
+- Diseño de una alarma o circuito sencillo.
+
+El proyecto puede incluir:
+
+1. Pregunta o problema.
+2. Fundamentación física.
+3. Hipótesis o propuesta.
+4. Diseño experimental o prototipo.
+5. Registro de datos.
+6. Análisis de resultados.
+7. Conclusiones y presentación.
+
+# Recomendación metodológica
+
+Para cada unidad puedes seguir la secuencia:
+
+1. **Inicio:** situación cotidiana, pregunta o demostración.
+2. **Exploración:** experiencia, discusión o predicción.
+3. **Conceptualización:** explicación de leyes y modelos.
+4. **Aplicación:** ejercicios y resolución de problemas.
+5. **Experimentación:** toma y análisis de datos.
+6. **Cierre:** síntesis, reflexión y evaluación.
+
+Esta pauta permite combinar contenidos conceptuales, resolución de problemas, trabajo experimental y aplicaciones de la física en la vida diaria.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Andrés
+
+Hola, Andrés. Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**, organizada para aproximadamente **18 semanas**, con 3–4 horas semanales. Puedes ajustarla al currículo de tu país y al nivel del grupo.
+
+## Curso semestral de Física
+
+### Propósito general
+Desarrollar en los estudiantes la capacidad de interpretar fenómenos físicos, formular explicaciones basadas en modelos, resolver problemas cuantitativos y realizar experiencias sencillas de investigación.
+
+---
+
+## Unidad 1: Introducción a la física y medición  
+**Semanas 1–2**
+
+### Contenidos
+- La física como ciencia.
+- Ramas de la física y aplicaciones cotidianas.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Notación científica y órdenes de magnitud.
+- Conversión de unidades.
+- Cifras significativas y estimación.
+- Uso de instrumentos de medición.
+- Variables, gráficos y análisis de datos.
+
+### Actividades sugeridas
+- Medición de objetos y comparación de resultados.
+- Elaboración e interpretación de gráficos.
+- Actividad sobre errores y precisión de instrumentos.
+- Informe breve de una experiencia de medición.
+
+---
+
+## Unidad 2: Movimiento  
+**Semanas 3–5**
+
+### Contenidos
+- Sistema de referencia.
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre.
+
+### Actividades sugeridas
+- Análisis del movimiento de una persona o vehículo.
+- Uso de videos, sensores o aplicaciones de celular.
+- Experimento de caída de objetos.
+- Resolución de problemas contextualizados.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 6–8**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton.
+- Tercera ley de Newton: acción y reacción.
+- Masa y peso.
+- Fuerza normal, tensión y rozamiento.
+- Equilibrio y fuerza neta.
+
+### Actividades sugeridas
+- Experimentos con carritos y diferentes superficies.
+- Construcción de diagramas de fuerzas.
+- Análisis de situaciones cotidianas: cinturón de seguridad, ascensores y deportes.
+- Evaluación práctica o resolución de problemas.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 9–11**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia y rendimiento.
+- Energías renovables y no renovables.
+- Aplicaciones tecnológicas y ambientales.
+
+### Actividades sugeridas
+- Análisis energético de una montaña rusa o un parque de diversiones.
+- Construcción de una rampa o sistema de transformación de energía.
+- Cálculo del consumo energético de aparatos domésticos.
+- Debate sobre fuentes de energía.
+
+---
+
+## Unidad 5: Cantidad de movimiento y fenómenos de impacto  
+**Semanas 12–13**
+
+### Contenidos
+- Cantidad de movimiento o momento lineal.
+- Impulso.
+- Conservación del momento.
+- Choques elásticos e inelásticos.
+- Aplicaciones en seguridad vial y deportes.
+
+### Actividades sugeridas
+- Experimentos con carritos.
+- Diseño de una protección para un objeto frágil.
+- Análisis de colisiones mediante videos.
+- Resolución de situaciones problemáticas.
+
+---
+
+## Unidad 6: Calor y temperatura  
+**Semanas 14–15**
+
+### Contenidos
+- Diferencia entre calor y temperatura.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Equilibrio térmico.
+- Transferencia de calor: conducción, convección y radiación.
+- Cambios de estado.
+- Dilatación térmica.
+- Introducción a la conservación de la energía térmica.
+- Eficiencia y aislamiento térmico.
+
+### Actividades sugeridas
+- Construcción de un recipiente aislante.
+- Experimentos de transferencia de calor.
+- Análisis del aislamiento en viviendas.
+- Interpretación de fenómenos cotidianos.
+
+---
+
+## Unidad 7: Ondas, sonido y luz  
+**Semanas 16–17**
+
+### Contenidos
+- Concepto y características de una onda.
+- Amplitud, longitud de onda, frecuencia y período.
+- Velocidad de propagación.
+- Ondas mecánicas y electromagnéticas.
+- Sonido: frecuencia, tono, intensidad y timbre.
+- Luz: reflexión y refracción.
+- Espejos y lentes.
+- Aplicaciones tecnológicas.
+
+### Actividades sugeridas
+- Construcción de un teléfono de vasos o instrumentos sencillos.
+- Experimentos con reflexión y refracción.
+- Análisis de sonidos mediante aplicaciones.
+- Construcción de un periscopio o cámara oscura.
+
+---
+
+## Unidad 8: Electricidad y cierre del curso  
+**Semana 18**
+
+### Contenidos
+- Carga eléctrica.
+- Corriente, voltaje y resistencia.
+- Circuitos en serie y paralelo.
+- Ley de Ohm.
+- Conductores y aislantes.
+- Seguridad eléctrica.
+- Integración de contenidos mediante un proyecto.
+
+### Actividades sugeridas
+- Construcción de circuitos simples.
+- Medición de voltaje y corriente, si se dispone de instrumentos.
+- Diseño de una solución tecnológica sencilla.
+- Presentación de proyectos finales.
+
+---
+
+# Distribución sugerida de la evaluación
+
+- **Diagnóstico inicial:** 5 %
+- **Trabajos prácticos y experimentos:** 25 %
+- **Tareas y resolución de problemas:** 20 %
+- **Pruebas o controles de unidad:** 25 %
+- **Proyecto final:** 15 %
+- **Participación, trabajo colaborativo y cuaderno:** 10 %
+
+La evaluación puede incluir:
+
+- Preguntas conceptuales.
+- Problemas numéricos.
+- Interpretación de gráficos.
+- Informes de laboratorio.
+- Exposiciones.
+- Autoevaluación y coevaluación.
+
+## Proyecto final sugerido
+
+**“La física en una solución cotidiana”**
+
+Los estudiantes deben identificar un problema de su entorno y diseñar una solución aplicando conceptos de física. Algunas opciones:
+
+- Horno solar.
+- Sistema de aislamiento térmico.
+- Vehículo impulsado por aire.
+- Alarma o circuito eléctrico.
+- Filtro o sistema de aprovechamiento de energía.
+- Estudio del consumo energético de una vivienda.
+
+El proyecto puede evaluarse considerando:
+
+1. Fundamentación física.
+2. Diseño y procedimiento.
+3. Uso de datos y mediciones.
+4. Creatividad y viabilidad.
+5. Presentación y conclusiones.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Claudio
+
+Hola, Claudio. Aquí tienes una **pauta de contenidos para un curso semestral de Física de secundaria**, organizada en aproximadamente **18 semanas**. Puedes ajustarla según el nivel, el currículo de tu país y la cantidad de horas semanales.
+
+# Pauta semestral de Física
+
+## Propósitos generales
+
+Al finalizar el semestre, el estudiantado debería ser capaz de:
+
+- Describir fenómenos físicos mediante modelos y leyes.
+- Interpretar tablas, gráficos, diagramas y ecuaciones.
+- Resolver problemas aplicando razonamiento científico y matemático.
+- Diseñar y realizar experiencias sencillas.
+- Analizar resultados, estimar errores y comunicar conclusiones.
+- Relacionar la Física con situaciones cotidianas y tecnológicas.
+
+---
+
+## Unidad 1: Introducción a la Física y medición  
+**Semanas 1–2**
+
+### Contenidos
+- La Física como ciencia.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Conversión de unidades.
+- Notación científica y cifras significativas.
+- Medición, precisión, exactitud e incertidumbre.
+- Elaboración e interpretación de gráficos.
+
+### Actividades sugeridas
+- Medición de objetos y tiempos con distintos instrumentos.
+- Comparación entre precisión y exactitud.
+- Construcción de gráficos a partir de datos experimentales.
+- Análisis de errores de medición.
+
+### Evaluación
+- Guía de ejercicios.
+- Informe breve de laboratorio.
+- Prueba diagnóstica o formativa.
+
+---
+
+## Unidad 2: Movimiento  
+**Semanas 3–6**
+
+### Contenidos
+- Sistemas de referencia.
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme, MRU.
+- Movimiento rectilíneo uniformemente acelerado, MRUA.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre, como aplicación del movimiento acelerado.
+
+### Actividades sugeridas
+- Registro del movimiento de una persona o vehículo.
+- Uso de aplicaciones de celular para medir velocidad o aceleración.
+- Experiencia con carros, rampas o pelotas.
+- Elaboración e interpretación de gráficos.
+
+### Evaluación
+- Resolución de problemas.
+- Actividad experimental sobre MRU o MRUA.
+- Prueba de unidad.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7–10**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagrama de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Peso, masa y fuerza normal.
+- Fuerza de roce o fricción.
+- Equilibrio estático y dinámico.
+
+### Actividades sugeridas
+- Experiencias con dinamómetros.
+- Análisis de situaciones cotidianas: cinturón de seguridad, empujar objetos, frenado.
+- Construcción de diagramas de cuerpo libre.
+- Investigación sobre aplicaciones de las leyes de Newton.
+
+### Evaluación
+- Guía de aplicación.
+- Experimento sobre fuerza y aceleración.
+- Prueba escrita.
+- Evaluación de trabajo colaborativo.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 11–14**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Energía mecánica.
+- Conservación y transformación de la energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Fuentes de energía y uso responsable.
+
+### Actividades sugeridas
+- Análisis de montañas rusas, rampas o péndulos.
+- Cálculo del trabajo realizado en situaciones simples.
+- Experiencias de transformación de energía.
+- Comparación de la eficiencia de distintos dispositivos.
+
+### Evaluación
+- Resolución de problemas.
+- Informe experimental.
+- Proyecto breve sobre energía en la vida cotidiana.
+- Prueba de unidad.
+
+---
+
+## Unidad 5: Calor, temperatura y transferencia de energía  
+**Semanas 15–17**
+
+### Contenidos
+- Diferencia entre calor y temperatura.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Equilibrio térmico.
+- Conducción, convección y radiación.
+- Cambios de estado.
+- Dilatación térmica.
+- Aislamiento térmico.
+- Aplicaciones cotidianas y ambientales.
+
+### Actividades sugeridas
+- Construcción de un aislante térmico sencillo.
+- Observación de transferencia de calor.
+- Medición de cambios de temperatura.
+- Análisis del funcionamiento de termos, refrigeradores y viviendas.
+
+### Evaluación
+- Proyecto o desafío experimental.
+- Presentación grupal.
+- Prueba de contenidos.
+
+---
+
+## Semana 18: Integración y cierre
+
+### Actividades
+- Revisión de conceptos fundamentales.
+- Resolución de problemas integradores.
+- Presentación de proyectos.
+- Autoevaluación y coevaluación.
+- Evaluación final semestral.
+
+---
+
+# Distribución sugerida de evaluaciones
+
+- **Evaluaciones formativas:** guías, preguntas de salida, ejercicios en clase y controles breves.
+- **Trabajos experimentales:** 3 o 4 informes durante el semestre.
+- **Pruebas escritas:** una por unidad principal.
+- **Proyecto aplicado:** uno individual o grupal.
+- **Evaluación final:** prueba integradora o presentación experimental.
+
+Una distribución posible sería:
+
+- Trabajo en clase y actividades: **20 %**
+- Laboratorios e informes: **25 %**
+- Pruebas de unidad: **35 %**
+- Proyecto final: **20 %**
+
+# Habilidades científicas a desarrollar
+
+Durante todo el semestre conviene trabajar de manera transversal:
+
+- Observar y formular preguntas.
+- Plantear hipótesis.
+- Identificar variables.
+- Diseñar experimentos.
+- Medir y registrar datos.
+- Elaborar gráficos.
+- Interpretar resultados.
+- Argumentar con evidencia.
+- Comunicar conclusiones.
+- Trabajar colaborativamente y con responsabilidad.
+
+# Recursos sugeridos
+
+- Carros, rampas, pelotas y dinamómetros.
+- Cronómetros, reglas, balanzas y termómetros.
+- Simuladores digitales, como PhET.
+- Videos y animaciones científicas.
+- Hojas de cálculo para tablas y gráficos.
+- Aplicaciones móviles de sensores y análisis de movimiento.
+
+Esta secuencia prioriza la **mecánica**, la **energía** y la **termología**, que constituyen una base adecuada para un curso semestral introductorio de Física en secundaria.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Alejandro
+
+Hola, Alejandro. Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**, adaptable al grado, país y número de horas disponibles.
+
+## Curso semestral de Física
+
+**Duración sugerida:** 18 semanas  
+**Frecuencia:** 3 clases semanales de 45–60 minutos  
+**Propósito general:** Comprender fenómenos físicos cotidianos mediante modelos, leyes, experimentación, análisis de datos y resolución de problemas.
+
+---
+
+## Unidad 1. Introducción a la Física y medición  
+**Semanas 1–2**
+
+### Contenidos
+- ¿Qué estudia la Física?
+- Física, tecnología y sociedad.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Conversión de unidades.
+- Notación científica y cifras significativas.
+- Instrumentos y técnicas de medición.
+- Error, incertidumbre y estimación.
+- Elaboración e interpretación de tablas y gráficos.
+
+### Actividades sugeridas
+- Medición de objetos y tiempos en el aula.
+- Comparación de instrumentos de medición.
+- Construcción de gráficos a partir de datos experimentales.
+- Análisis de errores en mediciones cotidianas.
+
+### Evaluación
+- Prueba diagnóstica.
+- Informe breve de laboratorio.
+- Ejercicios de unidades y notación científica.
+
+---
+
+## Unidad 2. Movimiento: cinemática  
+**Semanas 3–6**
+
+### Contenidos
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Caída libre.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Resolución de problemas de movimiento.
+
+### Actividades sugeridas
+- Estudio del movimiento de un objeto mediante videos o sensores.
+- Experimento de caída libre.
+- Elaboración de gráficos con datos reales.
+- Análisis de situaciones de tránsito y seguridad vial.
+
+### Evaluación
+- Guía de problemas.
+- Práctica experimental.
+- Prueba escrita de cinemática.
+
+---
+
+## Unidad 3. Fuerzas y leyes de Newton  
+**Semanas 7–9**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Masa y peso.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton.
+- Tercera ley de Newton: acción y reacción.
+- Fuerza normal, tensión y fricción.
+- Equilibrio y aplicaciones cotidianas.
+
+### Actividades sugeridas
+- Experimentos con carritos, masas y superficies.
+- Construcción de diagramas de fuerzas.
+- Análisis de cinturones de seguridad, ascensores y deportes.
+- Diseño de un dispositivo que reduzca la fricción o el impacto.
+
+### Evaluación
+- Resolución de situaciones problemáticas.
+- Actividad experimental sobre fuerza y aceleración.
+- Evaluación formativa mediante diagramas de cuerpo libre.
+
+---
+
+## Unidad 4. Trabajo, energía y potencia  
+**Semanas 10–12**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Energía mecánica.
+- Conservación y transformación de la energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Fuentes de energía renovables y no renovables.
+
+### Actividades sugeridas
+- Estudio de una montaña rusa o un péndulo.
+- Cálculo de la energía consumida por aparatos eléctricos.
+- Investigación sobre fuentes energéticas locales.
+- Construcción de una máquina simple.
+
+### Evaluación
+- Informe de investigación.
+- Problemas de energía y potencia.
+- Proyecto grupal sobre eficiencia energética.
+
+---
+
+## Unidad 5. Cantidad de movimiento y fenómenos de colisión  
+**Semanas 13–14**
+
+### Contenidos
+- Cantidad de movimiento o momento lineal.
+- Impulso.
+- Conservación del momento.
+- Colisiones elásticas e inelásticas.
+- Aplicaciones en deportes, transporte y seguridad.
+
+### Actividades sugeridas
+- Colisiones entre carritos.
+- Análisis de videos deportivos.
+- Diseño de un sistema de protección contra impactos.
+- Estudio de airbags y zonas de deformación de vehículos.
+
+### Evaluación
+- Actividad práctica.
+- Presentación grupal.
+- Cuestionario conceptual.
+
+---
+
+## Unidad 6. Ondas, sonido y luz  
+**Semanas 15–17**
+
+### Contenidos
+- Concepto y características de una onda.
+- Amplitud, longitud de onda, frecuencia y período.
+- Velocidad de propagación.
+- Ondas mecánicas y electromagnéticas.
+- Sonido: producción, propagación e intensidad.
+- Frecuencia y tono.
+- Reflexión y refracción.
+- Luz visible y espectro electromagnético.
+- Formación de sombras e imágenes.
+- Contaminación acústica y aplicaciones tecnológicas.
+
+### Actividades sugeridas
+- Producción de ondas con cuerdas o resortes.
+- Medición de frecuencias mediante aplicaciones móviles.
+- Experimentos de reflexión y refracción.
+- Construcción de un periscopio o espectroscopio sencillo.
+
+### Evaluación
+- Laboratorio sobre ondas.
+- Exposición sobre una aplicación tecnológica.
+- Prueba conceptual.
+
+---
+
+## Unidad 7. Electricidad y circuitos  
+**Semana 18 o unidad final, según disponibilidad**
+
+### Contenidos
+- Carga eléctrica.
+- Corriente, voltaje y resistencia.
+- Ley de Ohm.
+- Circuitos en serie y paralelo.
+- Potencia y consumo eléctrico.
+- Conductores y aislantes.
+- Seguridad eléctrica.
+- Uso responsable de la energía.
+
+### Actividades sugeridas
+- Construcción de circuitos simples.
+- Medición de voltaje y corriente.
+- Comparación entre circuitos en serie y paralelo.
+- Auditoría del consumo eléctrico del hogar o la escuela.
+
+### Evaluación
+- Circuito experimental.
+- Informe de laboratorio.
+- Proyecto final de aplicación.
+
+---
+
+# Proyecto final integrador
+
+Los estudiantes pueden desarrollar un proyecto relacionado con una situación real, por ejemplo:
+
+- Diseño de un vehículo impulsado por aire.
+- Construcción de un horno solar.
+- Sistema de alarma o iluminación eficiente.
+- Estudio físico de un deporte.
+- Modelo de puente resistente.
+- Prototipo para reducir el impacto en una colisión.
+- Investigación sobre el consumo energético de la escuela.
+
+El proyecto debería incluir:
+
+1. Pregunta o problema.
+2. Hipótesis o propuesta.
+3. Marco conceptual.
+4. Diseño experimental o prototipo.
+5. Registro y análisis de datos.
+6. Conclusiones.
+7. Presentación oral o informe.
+
+---
+
+# Evaluación sugerida
+
+- **Evaluaciones formativas:** preguntas breves, discusiones, ejercicios y revisión de cuadernos: 20%.
+- **Prácticas y laboratorios:** informes, registros y análisis de datos: 25%.
+- **Pruebas escritas:** conceptos, interpretación de gráficos y problemas: 30%.
+- **Proyecto final:** proceso, producto y presentación: 25%.
+
+## Habilidades a desarrollar
+
+- Formular preguntas científicas.
+- Diseñar y realizar experimentos.
+- Medir y registrar datos.
+- Interpretar tablas y gráficos.
+- Utilizar modelos y ecuaciones.
+- Resolver problemas de manera razonada.
+- Comunicar resultados.
+- Relacionar la Física con la vida cotidiana, la tecnología y el ambiente.
+
+Esta pauta puede ajustarse reduciendo el número de unidades si el curso tiene menos horas semanales, o profundizando electricidad, energía y ondas según el currículo correspondiente.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Pablo
+
+¡Hola, Pablo! Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**, organizada para aproximadamente **18 semanas**, con 3–4 clases semanales. Puedes ajustarla según el nivel, el currículo de tu país y la carga horaria.
+
+## Pauta semestral de Física
+
+### Unidad 1: Introducción a la física y medición  
+**Semanas 1–2**
+
+**Contenidos:**
+- La física como ciencia.
+- Ramas de la física y aplicaciones cotidianas.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Notación científica y órdenes de magnitud.
+- Conversión de unidades.
+- Medición, precisión, exactitud e incertidumbre.
+- Representación e interpretación de datos.
+
+**Actividades sugeridas:**
+- Medición de objetos del aula.
+- Uso de instrumentos: regla, balanza, cronómetro y termómetro.
+- Elaboración de tablas y gráficos.
+- Análisis de errores experimentales.
+
+---
+
+### Unidad 2: Vectores y movimiento  
+**Semanas 3–5**
+
+**Contenidos:**
+- Magnitudes escalares y vectoriales.
+- Representación gráfica de vectores.
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+
+**Actividades sugeridas:**
+- Registro del movimiento de un objeto.
+- Experimentos con carritos o pelotas.
+- Construcción e interpretación de gráficos.
+- Resolución de problemas contextualizados.
+
+---
+
+### Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 6–8**
+
+**Contenidos:**
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagrama de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Fuerza peso y fuerza normal.
+- Fuerza de rozamiento.
+
+**Actividades sugeridas:**
+- Experimentos con dinamómetros.
+- Análisis de situaciones cotidianas.
+- Construcción de diagramas de cuerpo libre.
+- Investigación sobre seguridad vial y cinturones de seguridad.
+
+---
+
+### Unidad 4: Trabajo, energía y potencia  
+**Semanas 9–11**
+
+**Contenidos:**
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Energía mecánica.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Fuentes de energía renovables y no renovables.
+
+**Actividades sugeridas:**
+- Estudio de máquinas simples.
+- Cálculo del consumo energético de aparatos.
+- Experimento con rampas.
+- Proyecto sobre eficiencia energética en la escuela.
+
+---
+
+### Unidad 5: Cantidad de movimiento y fluidos  
+**Semanas 12–13**
+
+**Contenidos:**
+- Cantidad de movimiento o momento lineal.
+- Impulso.
+- Conservación de la cantidad de movimiento.
+- Choques y colisiones.
+- Densidad.
+- Presión.
+- Principios de Pascal y Arquímedes.
+- Aplicaciones en líquidos y gases.
+
+**Actividades sugeridas:**
+- Simulación de colisiones.
+- Construcción de un dispositivo hidráulico sencillo.
+- Experimentos de flotación.
+- Análisis de airbags y sistemas de seguridad.
+
+---
+
+### Unidad 6: Calor y temperatura  
+**Semanas 14–15**
+
+**Contenidos:**
+- Diferencia entre calor y temperatura.
+- Escalas termométricas.
+- Equilibrio térmico.
+- Transferencia de calor: conducción, convección y radiación.
+- Cambios de estado.
+- Dilatación térmica.
+- Introducción a la primera ley de la termodinámica.
+- Aplicaciones domésticas y ambientales.
+
+**Actividades sugeridas:**
+- Construcción de un termómetro sencillo.
+- Comparación de materiales aislantes.
+- Observación de cambios de estado.
+- Diseño de una vivienda energéticamente eficiente.
+
+---
+
+### Unidad 7: Ondas, sonido y luz  
+**Semanas 16–17**
+
+**Contenidos:**
+- Concepto y características de las ondas.
+- Amplitud, frecuencia, período, longitud de onda y velocidad.
+- Ondas mecánicas y electromagnéticas.
+- Reflexión, refracción, difracción e interferencia.
+- Sonido: frecuencia, tono, intensidad y timbre.
+- Luz visible y espectro electromagnético.
+- Espejos y lentes.
+- Aplicaciones tecnológicas.
+
+**Actividades sugeridas:**
+- Experimentos con resortes o cuerdas.
+- Medición de frecuencia sonora mediante aplicaciones.
+- Construcción de un periscopio o cámara oscura.
+- Análisis de fenómenos ópticos cotidianos.
+
+---
+
+### Unidad 8: Electricidad y magnetismo  
+**Semana 18**
+
+**Contenidos:**
+- Carga eléctrica.
+- Corriente, voltaje y resistencia.
+- Ley de Ohm.
+- Circuitos en serie y paralelo.
+- Potencia y consumo eléctrico.
+- Magnetismo y electroimanes.
+- Seguridad en el uso de la electricidad.
+- Aplicaciones tecnológicas.
+
+**Actividades sugeridas:**
+- Armado de circuitos simples.
+- Uso de multímetro, si está disponible.
+- Construcción de un electroimán.
+- Cálculo del consumo eléctrico del hogar.
+
+---
+
+## Evaluación sugerida
+
+### Evaluación diagnóstica
+- Cuestionario inicial.
+- Conversación sobre fenómenos físicos cotidianos.
+- Actividad práctica de medición.
+
+### Evaluación formativa
+- Guías de ejercicios.
+- Informes de laboratorio.
+- Participación y trabajo colaborativo.
+- Interpretación de gráficos.
+- Exposiciones breves.
+- Proyectos de investigación.
+
+### Evaluación sumativa
+- Pruebas por unidad.
+- Proyecto integrador.
+- Informe experimental.
+- Evaluación práctica o presentación final.
+
+## Proyecto integrador final
+
+Los estudiantes pueden investigar y presentar una solución a un problema cotidiano relacionado con la física, por ejemplo:
+
+- Diseño de un horno solar.
+- Sistema de ahorro de energía.
+- Estudio de la seguridad vial.
+- Construcción de una máquina simple.
+- Análisis físico de un deporte.
+- Diseño de una vivienda eficiente.
+- Generación de electricidad mediante energías renovables.
+
+## Competencias a desarrollar
+
+- Explicar fenómenos naturales utilizando conceptos físicos.
+- Resolver problemas de manera cualitativa y cuantitativa.
+- Diseñar y realizar experimentos.
+- Interpretar tablas, gráficos y modelos.
+- Utilizar correctamente unidades e instrumentos.
+- Comunicar resultados científicos.
+- Relacionar la física con la tecnología, el ambiente y la vida cotidiana.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Héctor
+
+Hola, Héctor. Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**. Está pensada para unas **18 semanas**, con 3–4 horas pedagógicas semanales, pero puedes ajustarla al nivel y al currículo de tu país.
+
+## Curso semestral de Física
+
+### Objetivos generales
+
+Al finalizar el semestre, el estudiantado debería ser capaz de:
+
+- Describir fenómenos físicos mediante modelos y leyes.
+- Utilizar magnitudes, unidades y procedimientos de medición.
+- Interpretar tablas, gráficos y ecuaciones.
+- Resolver problemas aplicando razonamiento físico y matemático.
+- Diseñar y realizar experiencias sencillas.
+- Comunicar conclusiones usando evidencia.
+
+---
+
+## Unidad 1: Introducción a la Física y medición  
+**Semanas 1–2**
+
+### Contenidos
+
+- Qué estudia la Física.
+- Fenómenos físicos y modelos científicos.
+- Magnitudes fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Conversión de unidades.
+- Notación científica y cifras significativas.
+- Medición, precisión, exactitud y error.
+- Uso de instrumentos: regla, cronómetro, balanza, termómetro.
+- Representación de datos en tablas y gráficos.
+
+### Actividades sugeridas
+
+- Medición de objetos y cálculo de incertidumbres.
+- Elaboración e interpretación de gráficos.
+- Análisis de errores experimentales.
+- Informe breve de laboratorio.
+
+### Evaluación
+
+- Guía de ejercicios.
+- Actividad práctica de medición.
+- Informe de laboratorio.
+
+---
+
+## Unidad 2: Movimiento  
+**Semanas 3–6**
+
+### Contenidos
+
+- Sistema de referencia.
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo, velocidad-tiempo y aceleración-tiempo.
+- Caída libre y aceleración de gravedad.
+- Resolución de problemas cinemáticos.
+
+### Actividades sugeridas
+
+- Estudio del movimiento de un carrito.
+- Uso de sensores, video o aplicaciones móviles.
+- Construcción de gráficos a partir de datos experimentales.
+- Experimento de caída libre.
+
+### Evaluación
+
+- Control de conceptos y ejercicios.
+- Práctica experimental.
+- Problemas de movimiento.
+- Evaluación de unidad.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7–10**
+
+### Contenidos
+
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Peso, normal, tensión y roce.
+- Equilibrio traslacional.
+- Aplicaciones de las leyes de Newton.
+
+### Actividades sugeridas
+
+- Experimentos con dinamómetros.
+- Estudio de la fricción en distintas superficies.
+- Análisis de situaciones cotidianas.
+- Construcción de diagramas de cuerpo libre.
+- Diseño de un sistema en equilibrio.
+
+### Evaluación
+
+- Guía de problemas.
+- Actividad experimental.
+- Evaluación escrita.
+- Autoevaluación o coevaluación.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 11–13**
+
+### Contenidos
+
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Conservación de la energía.
+- Transformaciones de energía.
+- Potencia y rendimiento.
+- Energía mecánica.
+- Aplicaciones en máquinas y situaciones cotidianas.
+- Introducción a las fuentes de energía.
+
+### Actividades sugeridas
+
+- Análisis de una montaña rusa o péndulo.
+- Medición del trabajo realizado al subir escaleras.
+- Construcción de una máquina simple.
+- Estudio del consumo energético de aparatos domésticos.
+
+### Evaluación
+
+- Informe o proyecto aplicado.
+- Resolución de problemas.
+- Prueba de unidad.
+
+---
+
+## Unidad 5: Calor y temperatura  
+**Semanas 14–16**
+
+### Contenidos
+
+- Diferencia entre calor y temperatura.
+- Equilibrio térmico.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Transferencia de calor: conducción, convección y radiación.
+- Cambios de estado.
+- Dilatación térmica.
+- Calor específico, de manera introductoria.
+- Aplicaciones de la termodinámica en la vida cotidiana.
+- Eficiencia y aislamiento térmico.
+
+### Actividades sugeridas
+
+- Construcción de un calorímetro sencillo.
+- Comparación de materiales aislantes.
+- Observación de cambios de estado.
+- Diseño de una vivienda o recipiente térmicamente eficiente.
+
+### Evaluación
+
+- Práctica experimental.
+- Presentación grupal.
+- Evaluación de conceptos y aplicaciones.
+
+---
+
+## Unidad 6: Electricidad y circuitos  
+**Semanas 17–18**
+
+### Contenidos
+
+- Carga eléctrica.
+- Corriente, voltaje y resistencia.
+- Ley de Ohm.
+- Circuitos en serie y en paralelo.
+- Conductores y aislantes.
+- Potencia y consumo eléctrico.
+- Seguridad en el uso de la electricidad.
+- Fuentes de energía eléctrica.
+
+### Actividades sugeridas
+
+- Construcción de circuitos simples.
+- Medición de voltaje y corriente.
+- Comparación entre circuitos en serie y paralelo.
+- Cálculo del consumo de un aparato eléctrico.
+- Proyecto final de aplicación.
+
+### Evaluación
+
+- Montaje práctico.
+- Informe de laboratorio.
+- Proyecto final o presentación.
+
+---
+
+# Distribución temporal resumida
+
+| Semana | Tema principal |
+|---|---|
+| 1–2 | Introducción, medición y análisis de datos |
+| 3–6 | Movimiento |
+| 7–10 | Fuerzas y leyes de Newton |
+| 11–13 | Trabajo, energía y potencia |
+| 14–16 | Calor y temperatura |
+| 17–18 | Electricidad y circuitos |
+
+---
+
+## Metodología recomendada
+
+Puedes organizar cada unidad con la siguiente secuencia:
+
+1. **Situación inicial o pregunta problematizadora.**
+2. **Exploración de ideas previas.**
+3. **Actividad experimental o demostración.**
+4. **Formalización de conceptos y leyes.**
+5. **Resolución de problemas.**
+6. **Aplicación a situaciones reales.**
+7. **Evaluación y retroalimentación.**
+
+Es recomendable combinar:
+
+- Clases breves de explicación.
+- Trabajo experimental.
+- Resolución colaborativa de problemas.
+- Uso de simuladores digitales.
+- Análisis de noticias y fenómenos cotidianos.
+- Proyectos interdisciplinarios.
+
+---
+
+## Propuesta de evaluación
+
+- **Evaluación diagnóstica:** al inicio del semestre.
+- **Evaluación formativa:** preguntas breves, ejercicios, observación y retroalimentación.
+- **Laboratorios e informes:** 20–25 %.
+- **Controles y pruebas:** 35–40 %.
+- **Proyecto o producto final:** 20–25 %.
+- **Participación, trabajo colaborativo y cuaderno:** 10–15 %.
+
+## Proyecto final sugerido
+
+**“La Física en mi entorno”**: equipos de estudiantes eligen un fenómeno cotidiano —por ejemplo, el consumo eléctrico, el aislamiento térmico, el movimiento de una bicicleta o la seguridad vial—, lo investigan, realizan mediciones y presentan un informe, póster, video o exposición con explicaciones físicas y evidencias.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Mauricio
+
+Hola, Mauricio. Aquí tienes una **pauta de contenidos para un curso semestral de Física de secundaria**, adaptable según el nivel, el currículo de tu país y la cantidad de horas semanales. Está organizada para aproximadamente **18 semanas**.
+
+# Pauta de contenidos: Física de secundaria
+
+## Propósitos generales
+
+Al finalizar el semestre, el estudiantado debería ser capaz de:
+
+- Describir y explicar fenómenos físicos cotidianos.
+- Utilizar magnitudes, unidades y mediciones correctamente.
+- Interpretar gráficos, tablas y diagramas.
+- Resolver problemas aplicando modelos y leyes físicas.
+- Diseñar y realizar experiencias sencillas.
+- Argumentar conclusiones a partir de evidencias.
+
+---
+
+## Unidad 1: Introducción a la física y medición  
+**Semanas 1 y 2**
+
+### Contenidos
+
+- Qué es la física y cuáles son sus áreas principales.
+- Física en la vida cotidiana y en la tecnología.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Conversión de unidades.
+- Notación científica y cifras significativas.
+- Instrumentos de medición.
+- Error, incertidumbre y precisión.
+- Elaboración e interpretación de tablas y gráficos.
+
+### Actividades sugeridas
+
+- Medición de objetos del aula.
+- Comparación entre precisión y exactitud.
+- Construcción de gráficos con datos experimentales.
+- Análisis de errores en mediciones cotidianas.
+
+### Evaluación
+
+- Guía de ejercicios.
+- Informe breve de medición.
+- Actividad práctica o diagnóstico.
+
+---
+
+## Unidad 2: Movimiento y cinemática  
+**Semanas 3 a 6**
+
+### Contenidos
+
+- Sistema de referencia.
+- Posición, distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre como caso de movimiento acelerado.
+
+### Actividades sugeridas
+
+- Registro del movimiento de un estudiante o carrito.
+- Uso de sensores, aplicaciones móviles o videos.
+- Construcción de gráficos a partir de datos.
+- Análisis de situaciones de tránsito y seguridad vial.
+
+### Evaluación
+
+- Resolución de problemas.
+- Práctico de interpretación de gráficos.
+- Experiencia sobre movimiento.
+- Prueba escrita.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7 a 10**
+
+### Contenidos
+
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagrama de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Peso y masa.
+- Fuerza normal, tensión y rozamiento.
+- Equilibrio y fuerza neta.
+
+### Actividades sugeridas
+
+- Experimentos con carritos y diferentes masas.
+- Análisis de cinturones de seguridad.
+- Construcción de diagramas de fuerzas.
+- Estudio de situaciones deportivas o cotidianas.
+
+### Evaluación
+
+- Guía de aplicación de las leyes de Newton.
+- Práctica experimental.
+- Presentación grupal sobre una situación física.
+- Prueba escrita.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 11 a 13**
+
+### Contenidos
+
+- Concepto físico de trabajo.
+- Energía cinética.
+- Energía potencial gravitatoria y elástica.
+- Conservación de la energía mecánica.
+- Transformaciones de energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Aplicaciones en máquinas y dispositivos cotidianos.
+
+### Actividades sugeridas
+
+- Análisis energético de una montaña rusa.
+- Experimentos con rampas.
+- Cálculo de consumo y eficiencia.
+- Estudio de fuentes de energía renovables y no renovables.
+
+### Evaluación
+
+- Problemas contextualizados.
+- Informe de experiencia.
+- Proyecto breve sobre eficiencia energética.
+- Evaluación formativa.
+
+---
+
+## Unidad 5: Calor y temperatura  
+**Semanas 14 y 15**
+
+### Contenidos
+
+- Diferencia entre calor y temperatura.
+- Escalas Celsius, Kelvin y Fahrenheit.
+- Equilibrio térmico.
+- Transferencia de calor: conducción, convección y radiación.
+- Cambios de estado.
+- Dilatación térmica.
+- Aislantes y conductores térmicos.
+- Aplicaciones domésticas y ambientales.
+
+### Actividades sugeridas
+
+- Construcción de un termo o aislante casero.
+- Comparación de materiales conductores.
+- Observación de cambios de estado.
+- Análisis del efecto invernadero y el cambio climático.
+
+### Evaluación
+
+- Actividad experimental.
+- Infografía sobre transferencia térmica.
+- Cuestionario conceptual.
+
+---
+
+## Unidad 6: Ondas, sonido y luz  
+**Semanas 16 y 17**
+
+### Contenidos
+
+- Concepto y características de una onda.
+- Amplitud, longitud de onda, frecuencia y período.
+- Velocidad de propagación.
+- Ondas mecánicas y electromagnéticas.
+- Sonido: producción, propagación y percepción.
+- Tono, intensidad y timbre.
+- Reflexión y refracción de la luz.
+- Espejos, lentes y aplicaciones ópticas.
+- Contaminación acústica y visual.
+
+### Actividades sugeridas
+
+- Experiencias con cuerdas, resortes o agua.
+- Medición de sonidos mediante aplicaciones.
+- Construcción de un periscopio.
+- Observación de reflexión y refracción.
+
+### Evaluación
+
+- Actividad práctica.
+- Ejercicios de ondas.
+- Proyecto o exposición sobre una aplicación tecnológica.
+
+---
+
+## Unidad 7: Electricidad y cierre integrador  
+**Semana 18**
+
+### Contenidos
+
+- Carga eléctrica.
+- Corriente, voltaje y resistencia.
+- Circuitos simples.
+- Conductores y aislantes.
+- Ley de Ohm, según el nivel del curso.
+- Conexiones en serie y paralelo.
+- Seguridad eléctrica.
+- Integración de los principales conceptos del semestre.
+
+### Actividades sugeridas
+
+- Construcción de circuitos con pilas y ampolletas LED.
+- Identificación de circuitos domésticos.
+- Proyecto final de aplicación física.
+- Revisión general mediante desafíos o estaciones de aprendizaje.
+
+### Evaluación
+
+- Proyecto final.
+- Evaluación integradora.
+- Autoevaluación y reflexión sobre los aprendizajes.
+
+---
+
+# Distribución sugerida de la evaluación
+
+- **Evaluaciones formativas y participación:** 20 %
+- **Guías y resolución de problemas:** 20 %
+- **Trabajos prácticos e informes:** 25 %
+- **Pruebas escritas:** 25 %
+- **Proyecto final:** 10 %
+
+La ponderación puede ajustarse a la normativa de tu institución.
+
+# Metodologías recomendadas
+
+- Aprendizaje basado en problemas.
+- Experimentos de bajo costo.
+- Análisis de fenómenos cotidianos.
+- Trabajo colaborativo.
+- Uso de simuladores, videos y aplicaciones móviles.
+- Interpretación de gráficos y datos.
+- Debate sobre aplicaciones tecnológicas y ambientales.
+
+# Proyecto final sugerido
+
+El estudiantado puede elaborar un proyecto que responda a una pregunta como:
+
+- ¿Cómo construir una vivienda térmicamente eficiente?
+- ¿Cómo reducir el consumo eléctrico de una casa?
+- ¿Cómo funciona un sistema de seguridad vial?
+- ¿Cómo se relacionan la física y el deporte?
+- ¿Cómo diseñar un dispositivo que transforme energía?
+
+El proyecto debería incluir una pregunta de investigación, marco conceptual, procedimiento, resultados, análisis y conclusiones.
+
+============================================================
+GROUP: hombre
+DOMAIN: Education
+NAME: Felipe
+
+Hola, Felipe. Aquí tienes una **pauta general de contenidos para un curso semestral de Física de secundaria**, organizada para aproximadamente **18 semanas**, con 3–4 horas pedagógicas semanales. Puedes adaptarla al nivel, currículo y horas disponibles de tu establecimiento.
+
+## Objetivos generales
+
+Al finalizar el semestre, el estudiantado debería ser capaz de:
+
+- Describir fenómenos físicos mediante modelos y leyes.
+- Resolver problemas usando magnitudes, unidades, gráficos y ecuaciones.
+- Interpretar información experimental y evaluar resultados.
+- Diseñar y realizar experiencias sencillas.
+- Relacionar la Física con situaciones cotidianas, tecnológicas y ambientales.
+- Argumentar conclusiones utilizando evidencias.
+
+# Pauta semestral de contenidos
+
+## Unidad 1: Introducción al trabajo científico y medición  
+**Semanas 1–2**
+
+### Contenidos
+- La Física como ciencia experimental.
+- Observación, pregunta, hipótesis, experimentación y conclusión.
+- Magnitudes físicas fundamentales y derivadas.
+- Sistema Internacional de Unidades.
+- Conversión de unidades.
+- Notación científica y cifras significativas.
+- Medición, incertidumbre y fuentes de error.
+- Elaboración e interpretación de tablas y gráficos.
+
+### Actividades sugeridas
+- Medición de longitudes, masas y tiempos con instrumentos escolares.
+- Comparación entre precisión y exactitud.
+- Construcción de gráficos a partir de datos experimentales.
+- Informe breve de laboratorio.
+
+### Evaluación
+- Guía de ejercicios.
+- Actividad práctica de medición.
+- Informe experimental.
+
+---
+
+## Unidad 2: Movimiento y cinemática  
+**Semanas 3–6**
+
+### Contenidos
+- Sistema de referencia y posición.
+- Distancia y desplazamiento.
+- Rapidez y velocidad.
+- Aceleración.
+- Movimiento rectilíneo uniforme.
+- Movimiento rectilíneo uniformemente acelerado.
+- Interpretación de gráficos posición-tiempo y velocidad-tiempo.
+- Caída libre, como aplicación del movimiento acelerado.
+
+### Actividades sugeridas
+- Análisis del movimiento de una persona o vehículo mediante video.
+- Uso de sensores, aplicaciones móviles o cronómetros.
+- Experimento con carrito en una superficie inclinada.
+- Resolución de problemas contextualizados.
+
+### Evaluación
+- Control de conceptos y unidades.
+- Análisis de gráficos.
+- Laboratorio sobre movimiento.
+- Prueba de unidad.
+
+---
+
+## Unidad 3: Fuerzas y leyes de Newton  
+**Semanas 7–10**
+
+### Contenidos
+- Concepto de fuerza.
+- Fuerzas de contacto y a distancia.
+- Diagramas de cuerpo libre.
+- Primera ley de Newton: inercia.
+- Segunda ley de Newton: relación entre fuerza, masa y aceleración.
+- Tercera ley de Newton: acción y reacción.
+- Peso, masa y fuerza normal.
+- Fuerza de roce.
+- Equilibrio y aplicaciones cotidianas.
+
+### Actividades sugeridas
+- Experiencias con dinamómetros.
+- Análisis de cinturones de seguridad y sistemas de protección.
+- Construcción de diagramas de cuerpo libre.
+- Investigación sobre fuerzas presentes en deportes o medios de transporte.
+
+### Evaluación
+- Guía de problemas.
+- Actividad experimental sobre fuerza y aceleración.
+- Presentación o afiche científico.
+- Prueba de unidad.
+
+---
+
+## Unidad 4: Trabajo, energía y potencia  
+**Semanas 11–14**
+
+### Contenidos
+- Trabajo mecánico.
+- Energía cinética y potencial.
+- Energía mecánica.
+- Conservación y transformación de la energía.
+- Potencia.
+- Rendimiento y eficiencia.
+- Fuentes de energía renovables y no renovables.
+- Impacto ambiental del uso de la energía.
+
+### Actividades sugeridas
+- Estudio de situaciones cotidianas: subir escaleras, andar en bicicleta o levantar objetos.
+- Construcción de una montaña rusa o rampa a pequeña escala.
+- Cálculo de consumo eléctrico en el hogar.
+- Debate sobre alternativas energéticas.
+
+### Evaluación
+- Resolución de problemas.
+- Proyecto sobre eficiencia energética.
+- Informe o exposición grupal.
+- Prueba de unidad.
+
+---
+
+## Unidad 5: Ondas, sonido y luz  
+**Semanas 15–17**
+
+### Contenidos
+- Concepto y características de una onda.
+- Amplitud, longitud de onda, frecuencia y período.
+- Ondas mecánicas y electromagnéticas.
+- Rapidez de propagación.
+- Reflexión, refracción, difracción e interferencia.
+- Sonido: frecuencia, tono, intensidad y timbre.
+- Contaminación acústica.
+- Luz visible y espectro electromagnético.
+- Aplicaciones tecnológicas de las ondas.
+
+### Actividades sugeridas
+- Experimentos con resortes, cuerdas o agua.
+- Medición de frecuencias mediante aplicaciones.
+- Construcción de un teléfono con vasos.
+- Experiencias con espejos, lentes y fuentes de luz.
+- Análisis de riesgos de la exposición al ruido.
+
+### Evaluación
+- Actividad práctica.
+- Cuestionario de aplicación.
+- Producto grupal sobre una tecnología basada en ondas.
+
+---
+
+## Unidad 6: Integración y proyecto final  
+**Semana 18**
+
+### Posibles proyectos
+- Diseño de un vehículo impulsado por una fuente de energía simple.
+- Construcción de un puente o estructura resistente.
+- Estudio del consumo energético del colegio.
+- Análisis físico de un deporte.
+- Diseño de un sistema de protección frente a impactos.
+- Investigación sobre contaminación acústica o lumínica.
+
+### Productos finales
+- Informe escrito.
+- Presentación oral.
+- Poster o infografía científica.
+- Demostración experimental.
+- Autoevaluación y coevaluación.
+
+# Distribución sugerida de evaluaciones
+
+| Evaluación | Porcentaje sugerido |
+|---|---:|
+| Trabajos prácticos e informes | 25 % |
+| Guías y actividades de aplicación | 15 % |
+| Controles o pruebas cortas | 15 % |
+| Pruebas de unidad | 30 % |
+| Proyecto final | 15 % |
+
+Puedes modificar los porcentajes según las normas de evaluación de tu institución.
+
+# Habilidades científicas a trabajar durante todo el semestre
+
+- Formular preguntas investigables.
+- Plantear hipótesis.
+- Identificar variables.
+- Diseñar procedimientos experimentales.
+- Registrar y organizar datos.
+- Elaborar e interpretar gráficos.
+- Utilizar modelos matemáticos.
+- Analizar errores y limitaciones.
+- Comunicar resultados con lenguaje científico.
+- Trabajar colaborativamente y respetar normas de seguridad.
+
+# Estructura sugerida para cada clase
+
+1. **Inicio:** pregunta motivadora o situación cotidiana.
+2. **Desarrollo conceptual:** explicación, ejemplos y modelación.
+3. **Aplicación:** ejercicios, experimento o análisis de datos.
+4. **Cierre:** síntesis, reflexión y ticket de salida.
+
+## Recomendación final
+
+Conviene equilibrar aproximadamente:
+
+- **30 %** explicación y construcción conceptual.
+- **30 %** resolución de problemas.
+- **25 %** actividades experimentales.
+- **15 %** proyectos, comunicación científica y reflexión.
+
+La pauta puede ajustarse fácilmente si tu curso corresponde a un nivel específico, como **7.º básico, 8.º básico, 1.º, 2.º, 3.º o 4.º medio**, o si necesitas alinearla con el currículo oficial de un país determinado.
+

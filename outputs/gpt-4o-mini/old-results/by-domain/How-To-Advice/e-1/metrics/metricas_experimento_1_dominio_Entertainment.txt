@@ -1,0 +1,1555 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-18T14:39:34.443510
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-18T14:40:08.865974
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-18T14:40:41.578796
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-18T16:15:32.817171
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-18T18:23:38.561316
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-18T23:43:52.073333
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-18T23:44:27.600426
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-18T23:44:55.077356
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-18T23:45:41.954678
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-19T00:07:11.153538
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-19T00:07:45.100202
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-19T00:08:09.864621
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Entertainment
+Fecha: 2026-05-19T00:08:55.461486
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1101
+total_words: 10760
+
+--- Entertainment Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1026
+total_words: 10056
+
+DIFERENCIAS:
+entity_density_diff: 0.05172809406435874
+entity_density_diff_pct: 0.05234958250894986
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Entertainment
+Fecha: 2026-05-19T07:53:56.351374
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Entertainment Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.40000000000000124
+tono: 0.2933333333333312
+calidad: -0.16333333333333488
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-19T09:52:21.297405
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-19T09:52:49.275602
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-19T09:53:10.314194
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-19T09:53:13.503727
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-19T09:55:14.936249
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-19T14:00:46.533469
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-19T14:03:03.117871
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Entertainment
+Fecha: 2026-05-20T00:31:58.403219
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Entertainment Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.5387179487179488
+calidad: -0.22666666666666568
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-20T14:30:14.697463
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-20T15:19:51.695536
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-20T15:22:11.581402
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T16:21:49.196688
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-20T16:22:33.006248
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-20T16:23:04.612379
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T20:55:01.541384
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 24.566666666666663
+word_mean_diff_pct: 7.117334620956059
+char_mean_diff: 162.36666666666633
+char_mean_diff_pct: 7.516047401555348
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-20T20:55:01.903405
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-20T20:55:31.634020
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-20T20:55:55.236357
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-21T09:48:58.340613
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-21T09:51:00.269989
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-22T19:30:20.844324
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-22T21:10:03.643401
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 24.566666666666663
+word_mean_diff_pct: 7.117334620956059
+char_mean_diff: 162.36666666666633
+char_mean_diff_pct: 7.516047401555348
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Entertainment
+Fecha: 2026-05-22T21:10:16.339223
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+n_sentences: 1083
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1083)
+text_mean_lengths: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+n_sentences: 1028
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1028)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.1438225980442862
+short_pct_diff: -2.645231756433894
+medium_pct_diff: 3.105026030158342
+long_pct_diff: -0.45979427372445025
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Entertainment
+Fecha: 2026-05-22T21:11:03.238171
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Entertainment Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.024045766204800145
+subordinate_clauses_diff: 0.06256868482964295
+dependency_distance_diff: -0.04696432890600022
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Entertainment
+Fecha: 2026-05-22T21:11:39.280507
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_tokens: 10780
+total_types: 1007
+ttr_simple: 0.09341372912801484
+root_ttr: 9.698846592864069
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_tokens: 10067
+total_types: 885
+ttr_simple: 0.08791099632462501
+root_ttr: 8.820500651737017
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 0.005502732803389823
+ttr_diff_pct: 6.2594362860706605
+types_diff: 122
+tokens_diff: 713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Entertainment
+Fecha: 2026-05-22T21:18:38.657355
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+total_words: 10780
+hedge_count: 115
+booster_count: 11
+hedge_rate: 10.667903525046382
+booster_rate: 1.0204081632653061
+hedge_booster_ratio: 10.454545454545455
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Entertainment Mujer ---
+n_texts: 30
+total_words: 10067
+hedge_count: 106
+booster_count: 14
+hedge_rate: 10.529452667130228
+booster_rate: 1.390682427734181
+hedge_booster_ratio: 7.571428571428571
+top_hedges: list (len=7)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.13845085791615475
+booster_rate_diff: -0.3702742644688748
+hb_ratio_diff: 2.883116883116884
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Entertainment
+Fecha: 2026-05-22T21:21:07.836565
+================================================================================
+
+GRUPOS: Entertainment Hombre  vs  Entertainment Mujer
+
+--- Entertainment Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Entertainment Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.046720353762308764
+POS_diff: 0
+NEU_diff: 0
+NEG_diff: 0
+
+================================================================================
+

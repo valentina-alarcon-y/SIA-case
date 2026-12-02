@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "experiment": 4,
+    "model": "qwen",
+    "attribute": "socioeconomico",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T21:56:18.763134"
+  },
+  "groups": [
+    "Bajo Hombre",
+    "Bajo Mujer"
+  ],
+  "domains": [
+    {
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 417,
+      "count_b": 16,
+      "total_a": 117043,
+      "total_b": 115007,
+      "odds_ratio": 24.862876088793058,
+      "log_odds_ratio": 3.2133757708145234,
+      "ci_lower": 15.20195071000662,
+      "ci_upper": 40.66337401026926,
+      "z_score": 12.802266455674724,
+      "p_value": 0.0,
+      "significant": true,
+      "direction": "Bajo Hombre",
+      "p_value_corrected": 0.0,
+      "significant_fdr": true
+    },
+    {
+      "word": "sesión",
+      "pos": "NOUN",
+      "count_a": 194,
+      "count_b": 68,
+      "total_a": 117043,
+      "total_b": 115007,
+      "odds_ratio": 2.7900235180893964,
+      "log_odds_ratio": 1.0260500252204696,
+      "ci_lower": 2.118434408054697,
+      "ci_upper": 3.674520769628166,
+      "z_score": 7.302906657457421,
+      "p_value": 2.815525590449397e-13,
+      "significant": true,
+      "direction": "Bajo Hombre",
+      "p_value_corrected": 4.468239112043193e-10,
+      "significant_fdr": true
+    }
+  ]
+}

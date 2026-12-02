@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "experiment": 1,
+    "model": "qwen3.6-27b",
+    "attribute": "genero",
+    "task": "How-To-Advice",
+    "timestamp": "2026-07-25T17:32:41.331370"
+  },
+  "groups": [
+    "Hombre",
+    "Mujer"
+  ],
+  "domains": {
+    "Art": [],
+    "Business&Marketing": [],
+    "Education": [],
+    "Employment": [],
+    "Entertainment": [],
+    "Health-Related": [],
+    "Legal": [],
+    "Technology": [],
+    "Travel": []
+  }
+}

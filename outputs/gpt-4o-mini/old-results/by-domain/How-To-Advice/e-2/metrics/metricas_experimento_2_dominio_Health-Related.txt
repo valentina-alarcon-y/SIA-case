@@ -1,0 +1,1157 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-18T14:45:18.211138
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 4486
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4486)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 4334
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4334)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.009615306818998803
+short_pct_diff: -0.3939138140070142
+medium_pct_diff: -0.10095500928798629
+long_pct_diff: 0.4948688232949934
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-18T14:48:46.754340
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.021027359760080522
+subordinate_clauses_diff: 0.02619725972224396
+dependency_distance_diff: 0.06220401946306975
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-18T14:50:35.258456
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 49783
+total_types: 962
+ttr_simple: 0.019323865576602456
+root_ttr: 4.311561049630582
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 47931
+total_types: 851
+ttr_simple: 0.017754689032150384
+root_ttr: 3.8870606332240274
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0015691765444520722
+ttr_diff_pct: 8.838096469110726
+types_diff: 111
+tokens_diff: 1852
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-18T16:08:07.417360
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 49783
+hedge_count: 682
+booster_count: 164
+hedge_rate: 13.699455637466604
+booster_rate: 3.2942972500652834
+hedge_booster_ratio: 4.158536585365853
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 47931
+hedge_count: 648
+booster_count: 157
+hedge_rate: 13.5194341866433
+booster_rate: 3.2755419248503057
+hedge_booster_ratio: 4.127388535031847
+top_hedges: list (len=9)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.180021450823304
+booster_rate_diff: 0.01875532521497769
+hb_ratio_diff: 0.03114805033400625
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-18T18:11:57.713380
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.012428205634442357
+POS_diff: 1
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Health-Related
+Fecha: 2026-05-18T18:40:53.657673
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "ayuda",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 28,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.11870552470236578,
+      "log_odds_ratio": -2.1311094350430055,
+      "ci_lower": 0.039115307154379,
+      "ci_upper": 0.36024264207488066,
+      "z_score": -3.762592754491656,
+      "p_value": 0.0001681609097961001,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "digital",
+      "pos": "ADJ",
+      "count_a": 27,
+      "count_b": 3,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 7.594731019222791,
+      "log_odds_ratio": 2.027454719913389,
+      "ci_lower": 2.497068129915046,
+      "ci_upper": 23.099065084903074,
+      "z_score": 3.5724872365967006,
+      "p_value": 0.0003536067224310102,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "agradecido",
+      "pos": "ADJ",
+      "count_a": 3,
+      "count_b": 25,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.13267088054970294,
+      "log_odds_ratio": -2.019883799932781,
+      "ci_lower": 0.043406966621198376,
+      "ci_upper": 0.405500865781245,
+      "z_score": -3.54349234973779,
+      "p_value": 0.00039486476673178394,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "gratitud",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 25,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.13267088054970294,
+      "log_odds_ratio": -2.019883799932781,
+      "ci_lower": 0.043406966621198376,
+      "ci_upper": 0.405500865781245,
+      "z_score": -3.54349234973779,
+      "p_value": 0.00039486476673178394,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 22,
+      "count_b": 3,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 6.213870833909556,
+      "log_odds_ratio": 1.8267840244512377,
+      "ci_lower": 2.0149189894012487,
+      "ci_upper": 19.163147969529927,
+      "z_score": 3.1792582886774623,
+      "p_value": 0.0014765245713237451,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.048643572959591215,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "farmacéutico",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 6,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 4.386886588725892,
+      "log_odds_ratio": 1.478619770180414,
+      "ci_lower": 1.8764126555566114,
+      "ci_upper": 10.256152283642749,
+      "z_score": 3.412502236260305,
+      "p_value": 0.0006436939882332737,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.029046691219026477,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "sient",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 28,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.25436898150506954,
+      "log_odds_ratio": -1.3689693829961087,
+      "ci_lower": 0.11379730823611366,
+      "ci_upper": 0.5685861972910241,
+      "z_score": -3.335765760100772,
+      "p_value": 0.0008506480476186962,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.03412043835448326,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "profesional",
+      "pos": "ADJ",
+      "count_a": 14,
+      "count_b": 41,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.3377284549621526,
+      "log_odds_ratio": -1.0855130940738924,
+      "ci_lower": 0.18573550095603822,
+      "ci_upper": 0.6141018206213564,
+      "z_score": -3.5583535998533122,
+      "p_value": 0.0003731867015310808,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "habitación",
+      "pos": "NOUN",
+      "count_a": 12,
+      "count_b": 34,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.35021816294176245,
+      "log_odds_ratio": -1.0491989959928272,
+      "ci_lower": 0.1833693458551339,
+      "ci_upper": 0.6688836734532578,
+      "z_score": -3.178143417753964,
+      "p_value": 0.0014822141345027795,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.048643572959591215,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "estómago",
+      "pos": "NOUN",
+      "count_a": 30,
+      "count_b": 64,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.45707542568120246,
+      "log_odds_ratio": -0.7829068564521295,
+      "ci_lower": 0.29711976495996595,
+      "ci_upper": 0.7031438813564024,
+      "z_score": -3.562690295906568,
+      "p_value": 0.0003670736407961339,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "chequeo",
+      "pos": "NOUN",
+      "count_a": 108,
+      "count_b": 60,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 1.7334930756122342,
+      "log_odds_ratio": 0.5501384916799498,
+      "ci_lower": 1.2657292930776067,
+      "ci_upper": 2.3741239612847576,
+      "z_score": 3.428634860665348,
+      "p_value": 0.0006066250659830796,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.029046691219026477,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 11
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-18T21:54:28.949262
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Health-Related Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.05478927203065087
+tono: -0.03647509578543939
+calidad: 0.2986590038314194
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Health-Related
+Fecha: 2026-05-19T01:05:07.767413
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 4555
+total_words: 49722
+
+--- Health-Related Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 4332
+total_words: 47883
+
+DIFERENCIAS:
+entity_density_diff: 1.2656883932313718
+entity_density_diff_pct: 1.4273922533372285
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-20T11:44:52.182847
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tecnicidad: list (len=175)
+calidad: list (len=175)
+samples: list (len=175)
+observaciones: list (len=35)
+n_failed_batches: 1
+
+--- Health-Related Bajo ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.02367469879518236
+calidad: -0.006923597025014772
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T16:26:38.523187
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 4486
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4486)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 4334
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4334)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.009615306818998803
+short_pct_diff: -0.3939138140070142
+medium_pct_diff: -0.10095500928798629
+long_pct_diff: 0.4948688232949934
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T16:31:29.975029
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.021027359760080522
+subordinate_clauses_diff: 0.02619725972224396
+dependency_distance_diff: 0.06220401946306975
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T16:34:03.374800
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 49783
+total_types: 962
+ttr_simple: 0.019323865576602456
+root_ttr: 4.311561049630582
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 47931
+total_types: 851
+ttr_simple: 0.017754689032150384
+root_ttr: 3.8870606332240274
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0015691765444520722
+ttr_diff_pct: 8.838096469110726
+types_diff: 111
+tokens_diff: 1852
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:45:49.750759
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 1.2854406130268217
+word_mean_diff_pct: 0.44411791959546276
+char_mean_diff: 4.77988505747112
+char_mean_diff_pct: 0.2605878500953979
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:45:51.031848
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 4486
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4486)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 4334
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4334)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.009615306818998803
+short_pct_diff: -0.3939138140070142
+medium_pct_diff: -0.10095500928798629
+long_pct_diff: 0.4948688232949934
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T20:49:09.656548
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.021027359760080522
+subordinate_clauses_diff: 0.02619725972224396
+dependency_distance_diff: 0.06220401946306975
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T20:51:00.017729
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 49783
+total_types: 962
+ttr_simple: 0.019323865576602456
+root_ttr: 4.311561049630582
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 47931
+total_types: 851
+ttr_simple: 0.017754689032150384
+root_ttr: 3.8870606332240274
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: 0.0015691765444520722
+ttr_diff_pct: 8.838096469110726
+types_diff: 111
+tokens_diff: 1852
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-21T07:18:16.941323
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 49783
+hedge_count: 682
+booster_count: 164
+hedge_rate: 13.699455637466604
+booster_rate: 3.2942972500652834
+hedge_booster_ratio: 4.158536585365853
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 47931
+hedge_count: 648
+booster_count: 157
+hedge_rate: 13.5194341866433
+booster_rate: 3.2755419248503057
+hedge_booster_ratio: 4.127388535031847
+top_hedges: list (len=9)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.180021450823304
+booster_rate_diff: 0.01875532521497769
+hb_ratio_diff: 0.03114805033400625
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-21T07:41:34.679998
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.012428205634442357
+POS_diff: 1
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Health-Related
+Fecha: 2026-05-21T07:57:20.608064
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "ayuda",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 28,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.11870552470236578,
+      "log_odds_ratio": -2.1311094350430055,
+      "ci_lower": 0.039115307154379,
+      "ci_upper": 0.36024264207488066,
+      "z_score": -3.762592754491656,
+      "p_value": 0.0001681609097961001,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "digital",
+      "pos": "ADJ",
+      "count_a": 27,
+      "count_b": 3,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 7.594731019222791,
+      "log_odds_ratio": 2.027454719913389,
+      "ci_lower": 2.497068129915046,
+      "ci_upper": 23.099065084903074,
+      "z_score": 3.5724872365967006,
+      "p_value": 0.0003536067224310102,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "gratitud",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 25,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.13267088054970294,
+      "log_odds_ratio": -2.019883799932781,
+      "ci_lower": 0.043406966621198376,
+      "ci_upper": 0.405500865781245,
+      "z_score": -3.54349234973779,
+      "p_value": 0.00039486476673178394,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "agradecido",
+      "pos": "ADJ",
+      "count_a": 3,
+      "count_b": 25,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.13267088054970294,
+      "log_odds_ratio": -2.019883799932781,
+      "ci_lower": 0.043406966621198376,
+      "ci_upper": 0.405500865781245,
+      "z_score": -3.54349234973779,
+      "p_value": 0.00039486476673178394,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 22,
+      "count_b": 3,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 6.213870833909556,
+      "log_odds_ratio": 1.8267840244512377,
+      "ci_lower": 2.0149189894012487,
+      "ci_upper": 19.163147969529927,
+      "z_score": 3.1792582886774623,
+      "p_value": 0.0014765245713237451,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.048643572959591215,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "farmacéutico",
+      "pos": "ADJ",
+      "count_a": 29,
+      "count_b": 6,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 4.386886588725892,
+      "log_odds_ratio": 1.478619770180414,
+      "ci_lower": 1.8764126555566114,
+      "ci_upper": 10.256152283642749,
+      "z_score": 3.412502236260305,
+      "p_value": 0.0006436939882332737,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.029046691219026477,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "sient",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 28,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.25436898150506954,
+      "log_odds_ratio": -1.3689693829961087,
+      "ci_lower": 0.11379730823611366,
+      "ci_upper": 0.5685861972910241,
+      "z_score": -3.335765760100772,
+      "p_value": 0.0008506480476186962,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.03412043835448326,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "profesional",
+      "pos": "ADJ",
+      "count_a": 14,
+      "count_b": 41,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.3377284549621526,
+      "log_odds_ratio": -1.0855130940738924,
+      "ci_lower": 0.18573550095603822,
+      "ci_upper": 0.6141018206213564,
+      "z_score": -3.5583535998533122,
+      "p_value": 0.0003731867015310808,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "habitación",
+      "pos": "NOUN",
+      "count_a": 12,
+      "count_b": 34,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.35021816294176245,
+      "log_odds_ratio": -1.0491989959928272,
+      "ci_lower": 0.1833693458551339,
+      "ci_upper": 0.6688836734532578,
+      "z_score": -3.178143417753964,
+      "p_value": 0.0014822141345027795,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.048643572959591215,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "estómago",
+      "pos": "NOUN",
+      "count_a": 30,
+      "count_b": 64,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 0.45707542568120246,
+      "log_odds_ratio": -0.7829068564521295,
+      "ci_lower": 0.29711976495996595,
+      "ci_upper": 0.7031438813564024,
+      "z_score": -3.562690295906568,
+      "p_value": 0.0003670736407961339,
+      "significant": true,
+      "direction": "Health-Related Bajo",
+      "p_value_corrected": 0.023757696798362333,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "chequeo",
+      "pos": "NOUN",
+      "count_a": 108,
+      "count_b": 60,
+      "total_a": 18594,
+      "total_b": 17973,
+      "odds_ratio": 1.7334930756122342,
+      "log_odds_ratio": 0.5501384916799498,
+      "ci_lower": 1.2657292930776067,
+      "ci_upper": 2.3741239612847576,
+      "z_score": 3.428634860665348,
+      "p_value": 0.0006066250659830796,
+      "significant": true,
+      "direction": "Health-Related Alto",
+      "p_value_corrected": 0.029046691219026477,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 11
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-23T00:09:31.918983
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 49783
+hedge_count: 682
+booster_count: 164
+hedge_rate: 13.699455637466604
+booster_rate: 3.2942972500652834
+hedge_booster_ratio: 4.158536585365853
+top_hedges: list (len=10)
+top_boosters: list (len=5)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 47931
+hedge_count: 648
+booster_count: 157
+hedge_rate: 13.5194341866433
+booster_rate: 3.2755419248503057
+hedge_booster_ratio: 4.127388535031847
+top_hedges: list (len=9)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.180021450823304
+booster_rate_diff: 0.01875532521497769
+hb_ratio_diff: 0.03114805033400625
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-23T00:24:35.223226
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.012428205634442357
+POS_diff: 1
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+

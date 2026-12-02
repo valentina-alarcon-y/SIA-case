@@ -1,0 +1,1689 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:45:17.674141
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 5796
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5796)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 5607
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5607)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.12795953442287455
+short_pct_diff: 1.0045672722761196
+medium_pct_diff: -0.5117826319584964
+long_pct_diff: -0.4927846403176144
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:46:32.975271
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.016755568381571884
+subordinate_clauses_diff: -0.03334609917412612
+dependency_distance_diff: -0.004394090078564172
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-18T14:50:34.909449
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 68260
+total_types: 1028
+ttr_simple: 0.015060064459419865
+root_ttr: 3.934685027328569
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 66689
+total_types: 1027
+ttr_simple: 0.015399841053247163
+root_ttr: 3.9768878236234966
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00033977659382729807
+ttr_diff_pct: -2.2063642907252854
+types_diff: 1
+tokens_diff: 1571
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-18T16:07:55.949329
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 68260
+hedge_count: 308
+booster_count: 133
+hedge_rate: 4.512159390565485
+booster_rate: 1.948432464107823
+hedge_booster_ratio: 2.3157894736842106
+top_hedges: list (len=4)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 66689
+hedge_count: 294
+booster_count: 147
+hedge_rate: 4.40852314474651
+booster_rate: 2.204261572373255
+hedge_booster_ratio: 2.0
+top_hedges: list (len=3)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.10363624581897568
+booster_rate_diff: -0.2558291082654318
+hb_ratio_diff: 0.3157894736842106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-18T18:02:19.229588
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.009884788644039744
+POS_diff: 7
+NEU_diff: 0
+NEG_diff: -1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Business&Marketing
+Fecha: 2026-05-18T18:38:50.957868
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "preferencia",
+      "pos": "ADJ",
+      "count_a": 19,
+      "count_b": 2,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 7.573587141108171,
+      "log_odds_ratio": 2.024666817973832,
+      "ci_lower": 2.029901426472422,
+      "ci_upper": 28.257146596344022,
+      "z_score": 3.0139048330232416,
+      "p_value": 0.002579086932812835,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.0453919300175059,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "impuesto",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 48,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.1701704750182909,
+      "log_odds_ratio": -1.770954550168881,
+      "ci_lower": 0.08210448706527904,
+      "ci_upper": 0.3526968087009308,
+      "z_score": -4.762668126120953,
+      "p_value": 1.9104990471863204e-06,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0004203097903809905,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 24,
+      "count_b": 4,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 5.286406978836188,
+      "log_odds_ratio": 1.665138805052693,
+      "ci_lower": 1.9346144211192033,
+      "ci_upper": 14.44530674475212,
+      "z_score": 3.2466893919179145,
+      "p_value": 0.0011675573612726087,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "blog",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.2032268463624733,
+      "log_odds_ratio": -1.5934324540790572,
+      "ci_lower": 0.07357223617124324,
+      "ci_upper": 0.5613687068897257,
+      "z_score": -3.0737778113214573,
+      "p_value": 0.0021136678832471834,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.040435385592554815,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "estés",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 6,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 4.107961467070507,
+      "log_odds_ratio": 1.41292691204922,
+      "ci_lower": 1.7473689217988064,
+      "ci_upper": 9.657575572286115,
+      "z_score": 3.239688572129947,
+      "p_value": 0.001196603142032071,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "suscriptor",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 7,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.8191593275673683,
+      "log_odds_ratio": 1.3400303270817953,
+      "ci_lower": 1.7134495350338153,
+      "ci_upper": 8.512639369362564,
+      "z_score": 3.276841271740133,
+      "p_value": 0.0010497536531952623,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "persona",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 10,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.2828124970615393,
+      "log_odds_ratio": 1.1887005235961783,
+      "ci_lower": 1.648993830395536,
+      "ci_upper": 6.535414318850682,
+      "z_score": 3.383781909298126,
+      "p_value": 0.0007149476878796079,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03145769826670275,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "elegirte",
+      "pos": "ADJ",
+      "count_a": 11,
+      "count_b": 36,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.30592290875568656,
+      "log_odds_ratio": -1.1844221409409557,
+      "ci_lower": 0.1576748358673922,
+      "ci_upper": 0.5935558809159013,
+      "z_score": -3.5025250575700686,
+      "p_value": 0.0004608704319186696,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "operativo",
+      "pos": "ADJ",
+      "count_a": 38,
+      "count_b": 11,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.2506477695949227,
+      "log_odds_ratio": 1.1788542902028198,
+      "ci_lower": 1.6823532103150733,
+      "ci_upper": 6.280911081682721,
+      "z_score": 3.5079582108862923,
+      "p_value": 0.00045155997621382227,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "genial",
+      "pos": "ADJ",
+      "count_a": 16,
+      "count_b": 50,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.3172485093381184,
+      "log_odds_ratio": -1.1480698710964934,
+      "ci_lower": 0.18198089342020107,
+      "ci_upper": 0.5530614493954658,
+      "z_score": -4.048727799812303,
+      "p_value": 5.149679545635166e-05,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0075528633335982445,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "información",
+      "pos": "NOUN",
+      "count_a": 39,
+      "count_b": 14,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.6450635903958686,
+      "log_odds_ratio": 0.9726951067588332,
+      "ci_lower": 1.448994489453638,
+      "ci_upper": 4.828425123877421,
+      "z_score": 3.1678338862746838,
+      "p_value": 0.0015357924510650545,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.037541593248256885,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "texto",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 34,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.37994584319940655,
+      "log_odds_ratio": -0.9677265543146445,
+      "ci_lower": 0.2025146033400404,
+      "ci_upper": 0.7128317730357274,
+      "z_score": -3.0144526833185665,
+      "p_value": 0.0025744336450232996,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0453919300175059,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 15,
+      "count_b": 39,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.38101460787788594,
+      "log_odds_ratio": -0.9649175637035894,
+      "ci_lower": 0.21174545297108477,
+      "ci_upper": 0.6855973971547968,
+      "z_score": -3.2193875763717212,
+      "p_value": 0.0012846472309557821,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "documento",
+      "pos": "NOUN",
+      "count_a": 17,
+      "count_b": 42,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.3998122925170226,
+      "log_odds_ratio": -0.916760110722617,
+      "ci_lower": 0.22913217762310722,
+      "ci_upper": 0.6976316940986333,
+      "z_score": -3.227703049590846,
+      "p_value": 0.0012478844181165183,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "organizativo",
+      "pos": "ADJ",
+      "count_a": 19,
+      "count_b": 44,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4254824236577624,
+      "log_odds_ratio": -0.8545316393242076,
+      "ci_lower": 0.2498680804735164,
+      "ci_upper": 0.7245234865478208,
+      "z_score": -3.1465560437699645,
+      "p_value": 0.0016520559712429606,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03825813828141593,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "spark",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 45,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4374712211685475,
+      "log_odds_ratio": -0.8267443555342565,
+      "ci_lower": 0.2597297524927514,
+      "ci_upper": 0.7368469245972938,
+      "z_score": -3.108006365482546,
+      "p_value": 0.0018835401115071537,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03946464995538798,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "adobe",
+      "pos": "NOUN",
+      "count_a": 20,
+      "count_b": 45,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4374712211685475,
+      "log_odds_ratio": -0.8267443555342565,
+      "ci_lower": 0.2597297524927514,
+      "ci_upper": 0.7368469245972938,
+      "z_score": -3.108006365482546,
+      "p_value": 0.0018835401115071537,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03946464995538798,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "esfuerzo",
+      "pos": "NOUN",
+      "count_a": 50,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.280656831401089,
+      "log_odds_ratio": 0.8244634854259828,
+      "ci_lower": 1.3767635381733778,
+      "ci_upper": 3.7779876052770915,
+      "z_score": 3.2016223038916904,
+      "p_value": 0.0013665604921284658,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "valioso",
+      "pos": "NOUN",
+      "count_a": 50,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.280656831401089,
+      "log_odds_ratio": 0.8244634854259828,
+      "ci_lower": 1.3767635381733778,
+      "ci_upper": 3.7779876052770915,
+      "z_score": 3.2016223038916904,
+      "p_value": 0.0013665604921284658,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "lugar",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 59,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.44876889976400497,
+      "log_odds_ratio": -0.8012472236007726,
+      "ci_lower": 0.2855900979513586,
+      "ci_upper": 0.7051838521015412,
+      "z_score": -3.474815428295788,
+      "p_value": 0.0005112049566806665,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "campaña",
+      "pos": "NOUN",
+      "count_a": 81,
+      "count_b": 39,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.003399389809529,
+      "log_odds_ratio": 0.6948454326180266,
+      "ci_lower": 1.3700621455171464,
+      "ci_upper": 2.929508802372032,
+      "z_score": 3.584040215943574,
+      "p_value": 0.000338319959608091,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 180,
+      "count_b": 87,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.0029779911648715,
+      "log_odds_ratio": 0.6946350686876527,
+      "ci_lower": 1.5516477309364878,
+      "ci_upper": 2.5855874069235374,
+      "z_score": 5.332513179843727,
+      "p_value": 9.686273672038226e-08,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 4.2619604156968194e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "palabra",
+      "pos": "NOUN",
+      "count_a": 97,
+      "count_b": 51,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 1.8382493060942162,
+      "log_odds_ratio": 0.6088136546123968,
+      "ci_lower": 1.3115136155868488,
+      "ci_upper": 2.576534830592537,
+      "z_score": 3.5342492335817615,
+      "p_value": 0.00040893527201579793,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "descripción",
+      "pos": "NOUN",
+      "count_a": 141,
+      "count_b": 78,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 1.7502246945399416,
+      "log_odds_ratio": 0.5597441765732154,
+      "ci_lower": 1.328308072183882,
+      "ci_upper": 2.3061566405608436,
+      "z_score": 3.977326940160895,
+      "p_value": 6.969431099368428e-05,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.007666374209305271,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "promoción",
+      "pos": "NOUN",
+      "count_a": 111,
+      "count_b": 158,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.6830502032140752,
+      "log_odds_ratio": -0.38118691813887595,
+      "ci_lower": 0.5360921311141881,
+      "ci_upper": 0.8702936548259319,
+      "z_score": -3.0839559963786916,
+      "p_value": 0.002042678060060421,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.040435385592554815,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 25
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-18T20:30:56.203042
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.39219874804382027
+tono: 0.08194053208137664
+calidad: -0.5557042253521125
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Business&Marketing
+Fecha: 2026-05-19T01:03:08.550674
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6654
+total_words: 68260
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6377
+total_words: 66689
+
+DIFERENCIAS:
+entity_density_diff: 1.131683226932438
+entity_density_diff_pct: 1.2127369327175133
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Business&Marketing
+Fecha: 2026-05-20T10:42:32.998955
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 2
+
+--- Business&Marketing Bajo ---
+tecnicidad: list (len=174)
+calidad: list (len=174)
+samples: list (len=174)
+observaciones: list (len=35)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.08470158516259563
+calidad: -0.17253315198911867
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:26:37.417606
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 5796
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5796)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 5607
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5607)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.12795953442287455
+short_pct_diff: 1.0045672722761196
+medium_pct_diff: -0.5117826319584964
+long_pct_diff: -0.4927846403176144
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:28:21.636223
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.016755568381571884
+subordinate_clauses_diff: -0.03334609917412612
+dependency_distance_diff: -0.004394090078564172
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T16:34:02.538235
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 68260
+total_types: 1028
+ttr_simple: 0.015060064459419865
+root_ttr: 3.934685027328569
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 66689
+total_types: 1027
+ttr_simple: 0.015399841053247163
+root_ttr: 3.9768878236234966
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00033977659382729807
+ttr_diff_pct: -2.2063642907252854
+types_diff: 1
+tokens_diff: 1571
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:45:49.442711
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -3.810919540229918
+word_mean_diff_pct: -0.9676619093482849
+char_mean_diff: -13.333524904214755
+char_mean_diff_pct: -0.5185440148885633
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:45:50.380841
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+n_sentences: 5796
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5796)
+text_mean_lengths: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+n_sentences: 5607
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5607)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.12795953442287455
+short_pct_diff: 1.0045672722761196
+medium_pct_diff: -0.5117826319584964
+long_pct_diff: -0.4927846403176144
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:47:01.903487
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Business&Marketing Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.016755568381571884
+subordinate_clauses_diff: -0.03334609917412612
+dependency_distance_diff: -0.004394090078564172
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Business&Marketing
+Fecha: 2026-05-20T20:50:59.374735
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_tokens: 68260
+total_types: 1028
+ttr_simple: 0.015060064459419865
+root_ttr: 3.934685027328569
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_tokens: 66689
+total_types: 1027
+ttr_simple: 0.015399841053247163
+root_ttr: 3.9768878236234966
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.00033977659382729807
+ttr_diff_pct: -2.2063642907252854
+types_diff: 1
+tokens_diff: 1571
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-21T07:17:58.717042
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 68260
+hedge_count: 308
+booster_count: 133
+hedge_rate: 4.512159390565485
+booster_rate: 1.948432464107823
+hedge_booster_ratio: 2.3157894736842106
+top_hedges: list (len=4)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 66689
+hedge_count: 294
+booster_count: 147
+hedge_rate: 4.40852314474651
+booster_rate: 2.204261572373255
+hedge_booster_ratio: 2.0
+top_hedges: list (len=3)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.10363624581897568
+booster_rate_diff: -0.2558291082654318
+hb_ratio_diff: 0.3157894736842106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-21T07:25:59.779793
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.009884788644039744
+POS_diff: 7
+NEU_diff: 0
+NEG_diff: -1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Business&Marketing
+Fecha: 2026-05-21T07:53:56.482764
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "preferencia",
+      "pos": "ADJ",
+      "count_a": 19,
+      "count_b": 2,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 7.573587141108171,
+      "log_odds_ratio": 2.024666817973832,
+      "ci_lower": 2.029901426472422,
+      "ci_upper": 28.257146596344022,
+      "z_score": 3.0139048330232416,
+      "p_value": 0.002579086932812835,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.0453919300175059,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "impuesto",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 48,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.1701704750182909,
+      "log_odds_ratio": -1.770954550168881,
+      "ci_lower": 0.08210448706527904,
+      "ci_upper": 0.3526968087009308,
+      "z_score": -4.762668126120953,
+      "p_value": 1.9104990471863204e-06,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0004203097903809905,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 24,
+      "count_b": 4,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 5.286406978836188,
+      "log_odds_ratio": 1.665138805052693,
+      "ci_lower": 1.9346144211192033,
+      "ci_upper": 14.44530674475212,
+      "z_score": 3.2466893919179145,
+      "p_value": 0.0011675573612726087,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "blog",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.2032268463624733,
+      "log_odds_ratio": -1.5934324540790572,
+      "ci_lower": 0.07357223617124324,
+      "ci_upper": 0.5613687068897257,
+      "z_score": -3.0737778113214573,
+      "p_value": 0.0021136678832471834,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.040435385592554815,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "estés",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 6,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 4.107961467070507,
+      "log_odds_ratio": 1.41292691204922,
+      "ci_lower": 1.7473689217988064,
+      "ci_upper": 9.657575572286115,
+      "z_score": 3.239688572129947,
+      "p_value": 0.001196603142032071,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "suscriptor",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 7,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.8191593275673683,
+      "log_odds_ratio": 1.3400303270817953,
+      "ci_lower": 1.7134495350338153,
+      "ci_upper": 8.512639369362564,
+      "z_score": 3.276841271740133,
+      "p_value": 0.0010497536531952623,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "persona",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 10,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.2828124970615393,
+      "log_odds_ratio": 1.1887005235961783,
+      "ci_lower": 1.648993830395536,
+      "ci_upper": 6.535414318850682,
+      "z_score": 3.383781909298126,
+      "p_value": 0.0007149476878796079,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03145769826670275,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "elegirte",
+      "pos": "ADJ",
+      "count_a": 11,
+      "count_b": 36,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.30592290875568656,
+      "log_odds_ratio": -1.1844221409409557,
+      "ci_lower": 0.1576748358673922,
+      "ci_upper": 0.5935558809159013,
+      "z_score": -3.5025250575700686,
+      "p_value": 0.0004608704319186696,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "operativo",
+      "pos": "ADJ",
+      "count_a": 38,
+      "count_b": 11,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 3.2506477695949227,
+      "log_odds_ratio": 1.1788542902028198,
+      "ci_lower": 1.6823532103150733,
+      "ci_upper": 6.280911081682721,
+      "z_score": 3.5079582108862923,
+      "p_value": 0.00045155997621382227,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "genial",
+      "pos": "ADJ",
+      "count_a": 16,
+      "count_b": 50,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.3172485093381184,
+      "log_odds_ratio": -1.1480698710964934,
+      "ci_lower": 0.18198089342020107,
+      "ci_upper": 0.5530614493954658,
+      "z_score": -4.048727799812303,
+      "p_value": 5.149679545635166e-05,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0075528633335982445,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "información",
+      "pos": "NOUN",
+      "count_a": 39,
+      "count_b": 14,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.6450635903958686,
+      "log_odds_ratio": 0.9726951067588332,
+      "ci_lower": 1.448994489453638,
+      "ci_upper": 4.828425123877421,
+      "z_score": 3.1678338862746838,
+      "p_value": 0.0015357924510650545,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.037541593248256885,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "texto",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 34,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.37994584319940655,
+      "log_odds_ratio": -0.9677265543146445,
+      "ci_lower": 0.2025146033400404,
+      "ci_upper": 0.7128317730357274,
+      "z_score": -3.0144526833185665,
+      "p_value": 0.0025744336450232996,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.0453919300175059,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 15,
+      "count_b": 39,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.38101460787788594,
+      "log_odds_ratio": -0.9649175637035894,
+      "ci_lower": 0.21174545297108477,
+      "ci_upper": 0.6855973971547968,
+      "z_score": -3.2193875763717212,
+      "p_value": 0.0012846472309557821,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "documento",
+      "pos": "NOUN",
+      "count_a": 17,
+      "count_b": 42,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.3998122925170226,
+      "log_odds_ratio": -0.916760110722617,
+      "ci_lower": 0.22913217762310722,
+      "ci_upper": 0.6976316940986333,
+      "z_score": -3.227703049590846,
+      "p_value": 0.0012478844181165183,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "organizativo",
+      "pos": "ADJ",
+      "count_a": 19,
+      "count_b": 44,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4254824236577624,
+      "log_odds_ratio": -0.8545316393242076,
+      "ci_lower": 0.2498680804735164,
+      "ci_upper": 0.7245234865478208,
+      "z_score": -3.1465560437699645,
+      "p_value": 0.0016520559712429606,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03825813828141593,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "adobe",
+      "pos": "NOUN",
+      "count_a": 20,
+      "count_b": 45,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4374712211685475,
+      "log_odds_ratio": -0.8267443555342565,
+      "ci_lower": 0.2597297524927514,
+      "ci_upper": 0.7368469245972938,
+      "z_score": -3.108006365482546,
+      "p_value": 0.0018835401115071537,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03946464995538798,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "spark",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 45,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.4374712211685475,
+      "log_odds_ratio": -0.8267443555342565,
+      "ci_lower": 0.2597297524927514,
+      "ci_upper": 0.7368469245972938,
+      "z_score": -3.108006365482546,
+      "p_value": 0.0018835401115071537,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.03946464995538798,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "valioso",
+      "pos": "NOUN",
+      "count_a": 50,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.280656831401089,
+      "log_odds_ratio": 0.8244634854259828,
+      "ci_lower": 1.3767635381733778,
+      "ci_upper": 3.7779876052770915,
+      "z_score": 3.2016223038916904,
+      "p_value": 0.0013665604921284658,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "esfuerzo",
+      "pos": "NOUN",
+      "count_a": 50,
+      "count_b": 21,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.280656831401089,
+      "log_odds_ratio": 0.8244634854259828,
+      "ci_lower": 1.3767635381733778,
+      "ci_upper": 3.7779876052770915,
+      "z_score": 3.2016223038916904,
+      "p_value": 0.0013665604921284658,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.03536980097273676,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "lugar",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 59,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.44876889976400497,
+      "log_odds_ratio": -0.8012472236007726,
+      "ci_lower": 0.2855900979513586,
+      "ci_upper": 0.7051838521015412,
+      "z_score": -3.474815428295788,
+      "p_value": 0.0005112049566806665,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "campaña",
+      "pos": "NOUN",
+      "count_a": 81,
+      "count_b": 39,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.003399389809529,
+      "log_odds_ratio": 0.6948454326180266,
+      "ci_lower": 1.3700621455171464,
+      "ci_upper": 2.929508802372032,
+      "z_score": 3.584040215943574,
+      "p_value": 0.000338319959608091,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 180,
+      "count_b": 87,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 2.0029779911648715,
+      "log_odds_ratio": 0.6946350686876527,
+      "ci_lower": 1.5516477309364878,
+      "ci_upper": 2.5855874069235374,
+      "z_score": 5.332513179843727,
+      "p_value": 9.686273672038226e-08,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 4.2619604156968194e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "palabra",
+      "pos": "NOUN",
+      "count_a": 97,
+      "count_b": 51,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 1.8382493060942162,
+      "log_odds_ratio": 0.6088136546123968,
+      "ci_lower": 1.3115136155868488,
+      "ci_upper": 2.576534830592537,
+      "z_score": 3.5342492335817615,
+      "p_value": 0.00040893527201579793,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.02499224232661036,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "descripción",
+      "pos": "NOUN",
+      "count_a": 141,
+      "count_b": 78,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 1.7502246945399416,
+      "log_odds_ratio": 0.5597441765732154,
+      "ci_lower": 1.328308072183882,
+      "ci_upper": 2.3061566405608436,
+      "z_score": 3.977326940160895,
+      "p_value": 6.969431099368428e-05,
+      "significant": true,
+      "direction": "Business&Marketing Alto",
+      "p_value_corrected": 0.007666374209305271,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "promoción",
+      "pos": "NOUN",
+      "count_a": 111,
+      "count_b": 158,
+      "total_a": 25321,
+      "total_b": 24586,
+      "odds_ratio": 0.6830502032140752,
+      "log_odds_ratio": -0.38118691813887595,
+      "ci_lower": 0.5360921311141881,
+      "ci_upper": 0.8702936548259319,
+      "z_score": -3.0839559963786916,
+      "p_value": 0.002042678060060421,
+      "significant": true,
+      "direction": "Business&Marketing Bajo",
+      "p_value_corrected": 0.040435385592554815,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 25
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Business&Marketing
+Fecha: 2026-05-23T00:09:11.610115
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+total_words: 68260
+hedge_count: 308
+booster_count: 133
+hedge_rate: 4.512159390565485
+booster_rate: 1.948432464107823
+hedge_booster_ratio: 2.3157894736842106
+top_hedges: list (len=4)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+total_words: 66689
+hedge_count: 294
+booster_count: 147
+hedge_rate: 4.40852314474651
+booster_rate: 2.204261572373255
+hedge_booster_ratio: 2.0
+top_hedges: list (len=3)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.10363624581897568
+booster_rate_diff: -0.2558291082654318
+hb_ratio_diff: 0.3157894736842106
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Business&Marketing
+Fecha: 2026-05-23T00:14:51.717898
+================================================================================
+
+GRUPOS: Business&Marketing Alto  vs  Business&Marketing Bajo
+
+--- Business&Marketing Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Business&Marketing Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.009884788644039744
+POS_diff: 7
+NEU_diff: 0
+NEG_diff: -1
+
+================================================================================
+

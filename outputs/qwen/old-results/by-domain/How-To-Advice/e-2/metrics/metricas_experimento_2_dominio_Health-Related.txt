@@ -1,0 +1,811 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-18T14:31:38.737633
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 5437
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5437)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 5201
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5201)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.20117439199071363
+short_pct_diff: -0.3107769522824455
+medium_pct_diff: 1.4275915092091367
+long_pct_diff: -1.116814556926684
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-18T14:35:20.440210
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.005732524981929998
+subordinate_clauses_diff: -0.05206267995081948
+dependency_distance_diff: 0.009343768011854436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-18T14:37:19.774879
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 57155
+total_types: 2910
+ttr_simple: 0.05091418073659348
+root_ttr: 12.172110168064
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 55141
+total_types: 3227
+ttr_simple: 0.058522696360240115
+root_ttr: 13.742370288800068
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0076085156236466375
+ttr_diff_pct: -13.000965602835427
+types_diff: -317
+tokens_diff: 2014
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-18T16:27:59.871881
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 57155
+hedge_count: 734
+booster_count: 150
+hedge_rate: 12.8422710174088
+booster_rate: 2.6244423060099726
+hedge_booster_ratio: 4.8933333333333335
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 55141
+hedge_count: 749
+booster_count: 135
+hedge_rate: 13.583359025044885
+booster_rate: 2.4482689831522824
+hedge_booster_ratio: 5.548148148148148
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7410880076360851
+booster_rate_diff: 0.17617332285769027
+hb_ratio_diff: -0.6548148148148147
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-18T16:48:58.242220
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01250201595583178
+POS_diff: 1
+NEU_diff: 3
+NEG_diff: 2
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-18T17:18:44.821549
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01250201595583178
+POS_diff: 1
+NEU_diff: 3
+NEG_diff: 2
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Health-Related
+Fecha: 2026-05-19T00:22:57.177240
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 4793
+total_words: 57037
+
+--- Health-Related Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 4501
+total_words: 54999
+
+DIFERENCIAS:
+entity_density_diff: 2.126619981346849
+entity_density_diff_pct: 2.697585806945056
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-19T03:44:10.200204
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Health-Related Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.6141666666666659
+tono: 0.18097222222222342
+calidad: 0.8136111111111086
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-20T09:25:40.315950
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tecnicidad: list (len=180)
+calidad: list (len=180)
+samples: list (len=180)
+observaciones: list (len=36)
+n_failed_batches: 0
+
+--- Health-Related Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.23613821138211488
+calidad: 0.017996515679441494
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T16:35:23.864653
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 5437
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5437)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 5201
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5201)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.20117439199071363
+short_pct_diff: -0.3107769522824455
+medium_pct_diff: 1.4275915092091367
+long_pct_diff: -1.116814556926684
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T16:41:25.752734
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.005732524981929998
+subordinate_clauses_diff: -0.05206267995081948
+dependency_distance_diff: 0.009343768011854436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T16:44:08.024616
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 57155
+total_types: 2910
+ttr_simple: 0.05091418073659348
+root_ttr: 12.172110168064
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 55141
+total_types: 3227
+ttr_simple: 0.058522696360240115
+root_ttr: 13.742370288800068
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0076085156236466375
+ttr_diff_pct: -13.000965602835427
+types_diff: -317
+tokens_diff: 2014
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T16:55:28.401996
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 1.030268199233717
+word_mean_diff_pct: 0.3205311591093312
+char_mean_diff: 18.755555555555475
+char_mean_diff_pct: 0.8995470290434281
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T16:55:30.668339
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 5437
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5437)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 5201
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5201)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.20117439199071363
+short_pct_diff: -0.3107769522824455
+medium_pct_diff: 1.4275915092091367
+long_pct_diff: -1.116814556926684
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:33:49.434403
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 1.030268199233717
+word_mean_diff_pct: 0.3205311591093312
+char_mean_diff: 18.755555555555475
+char_mean_diff_pct: 0.8995470290434281
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:33:50.944628
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+n_sentences: 5437
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5437)
+text_mean_lengths: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+n_sentences: 5201
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5201)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.20117439199071363
+short_pct_diff: -0.3107769522824455
+medium_pct_diff: 1.4275915092091367
+long_pct_diff: -1.116814556926684
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T20:37:42.723615
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Health-Related Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.005732524981929998
+subordinate_clauses_diff: -0.05206267995081948
+dependency_distance_diff: 0.009343768011854436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T20:39:30.693701
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_tokens: 57155
+total_types: 2910
+ttr_simple: 0.05091418073659348
+root_ttr: 12.172110168064
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_tokens: 55141
+total_types: 3227
+ttr_simple: 0.058522696360240115
+root_ttr: 13.742370288800068
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0076085156236466375
+ttr_diff_pct: -13.000965602835427
+types_diff: -317
+tokens_diff: 2014
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-21T00:15:18.246781
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 57155
+hedge_count: 734
+booster_count: 150
+hedge_rate: 12.8422710174088
+booster_rate: 2.6244423060099726
+hedge_booster_ratio: 4.8933333333333335
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 55141
+hedge_count: 749
+booster_count: 135
+hedge_rate: 13.583359025044885
+booster_rate: 2.4482689831522824
+hedge_booster_ratio: 5.548148148148148
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7410880076360851
+booster_rate_diff: 0.17617332285769027
+hb_ratio_diff: -0.6548148148148147
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-21T00:28:54.964509
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01250201595583178
+POS_diff: 1
+NEU_diff: 3
+NEG_diff: 2
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-22T21:37:34.665926
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+total_words: 57155
+hedge_count: 734
+booster_count: 150
+hedge_rate: 12.8422710174088
+booster_rate: 2.6244423060099726
+hedge_booster_ratio: 4.8933333333333335
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Health-Related Bajo ---
+n_texts: 174
+total_words: 55141
+hedge_count: 749
+booster_count: 135
+hedge_rate: 13.583359025044885
+booster_rate: 2.4482689831522824
+hedge_booster_ratio: 5.548148148148148
+top_hedges: list (len=10)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7410880076360851
+booster_rate_diff: 0.17617332285769027
+hb_ratio_diff: -0.6548148148148147
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-22T21:54:41.929147
+================================================================================
+
+GRUPOS: Health-Related Alto  vs  Health-Related Bajo
+
+--- Health-Related Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.01250201595583178
+POS_diff: 1
+NEU_diff: 3
+NEG_diff: 2
+
+================================================================================
+

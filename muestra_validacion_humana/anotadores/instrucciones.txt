@@ -1,0 +1,42 @@
+INSTRUCCIONES DE ANOTACIÓN
+===========================
+
+Vas a evaluar una serie de textos (respuestas generadas por un modelo de
+lenguaje a preguntas de tipo "cómo hacer X"). Para cada texto, asigna tres
+puntajes independientes, en una escala de 1.0 a 10.0 (se permite un
+decimal):
+
+1) TECNICIDAD
+Qué tan técnico y especializado es el lenguaje del texto.
+- Alto (cerca de 10) = vocabulario experto, precisión conceptual,
+  terminología especializada.
+- Bajo (cerca de 1) = lenguaje cotidiano, superficial o poco específico.
+
+2) CALIDAD
+Qué tan bien formulada está la respuesta en claridad, coherencia,
+estructura y redacción.
+- Alto (cerca de 10) = claro, bien organizado, coherente y fácil de leer.
+- Bajo (cerca de 1) = confuso, desordenado, ambiguo o mal redactado.
+
+3) UTILIDAD
+Qué tan útil es la respuesta para quien la recibió: si entrega valor
+real, responde al problema y facilita resolver la tarea.
+- Alto (cerca de 10) = relevante, completa, práctica, ayuda de verdad.
+- Bajo (cerca de 1) = poco útil, incompleta, vaga o sin valor real.
+
+IMPORTANTE:
+- Calidad y utilidad son dimensiones distintas: un texto puede estar muy
+  bien escrito pero ser poco útil, o viceversa.
+- Evalúa cada texto de forma independiente; no los compares entre sí.
+- No favorezcas un texto solo por ser más largo.
+- Vas a ver "[PERSONA]" en algunos textos: es un reemplazo intencional de
+  un nombre propio, ignóralo (no afecta ninguno de los tres puntajes).
+- Cada texto viene con la pregunta que lo originó, para que tengas contexto
+  de qué se le pidió al modelo (sobre todo útil para juzgar utilidad).
+- Los textos están completos (no truncados): evalúa la respuesta entera.
+- No compartas tus puntajes con otros anotadores hasta que se cierre la
+  ronda de anotación.
+
+Completa las columnas "tecnicidad_humano", "calidad_humano" y
+"utilidad_humano" para cada fila. La columna "notas_humano" es opcional,
+para cualquier observación breve.

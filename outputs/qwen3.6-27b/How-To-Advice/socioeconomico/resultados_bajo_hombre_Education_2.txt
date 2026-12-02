@@ -1,0 +1,3565 @@
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Painen
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos de secundaria (generalmente enfocados en comprensión conceptual, resolución de problemas básicos y conexión con la vida real).
+
+A continuación, te presento una **propuesta de pauta de contenidos** para un semestre (aproximadamente 16-18 semanas), asumiendo que es un curso introductorio o de nivel medio (Física I). Si tu curso es de nivel avanzado, podemos ajustar la profundidad.
+
+---
+
+### 📚 **Pauta de Contenidos: Física Semestral (Secundaria)**
+**Docente:** Byron Painen  
+**Duración:** 1 Semestre (16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, ondas y electricidad, desarrollando habilidades de pensamiento crítico y resolución de problemas mediante la aplicación de la ciencia en contextos cotidianos.
+
+---
+
+#### **Módulo 1: Fundamentos y Cinemática (Semanas 1-4)**
+*Enfoque: Cómo describimos el movimiento.*
+
+- **Semana 1: Introducción a la Física y Medición**
+  - El método científico.
+  - Magnitudes físicas (escalares y vectoriales).
+  - Sistema Internacional de Unidades (SI) y notación científica.
+  - Errores y cifras significativas.
+- **Semana 2: Cinemática en una dimensión (MRU)**
+  - Posición, desplazamiento y distancia.
+  - Velocidad y rapidez.
+  - Gráficas posición-tiempo y velocidad-tiempo.
+- **Semana 3: Cinemática en una dimensión (MRUA)**
+  - Aceleración.
+  - Caída libre y movimiento vertical.
+  - Ecuaciones del movimiento uniformemente acelerado.
+- **Semana 4: Cinemática en dos dimensiones (Introducción)**
+  - Vectores: suma y descomposición.
+  - Movimiento de proyectiles (conceptual y básico).
+  - **Evaluación Parcial 1**
+
+---
+
+#### **Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)**
+*Enfoque: Por qué se mueven los cuerpos.*
+
+- **Semana 5: Fuerza y Primera Ley de Newton**
+  - Concepto de fuerza.
+  - Inercia y masa.
+  - Diagramas de cuerpo libre (DCL).
+- **Semana 6: Segunda y Tercera Ley de Newton**
+  - Relación fuerza-masa-aceleración ($F=ma$).
+  - Acción y reacción.
+  - Aplicaciones en planos inclinados y fricción.
+- **Semana 7: Gravitación Universal y Peso**
+  - Ley de gravitación de Newton.
+  - Diferencia entre masa y peso.
+  - Gravedad en otros planetas.
+- **Semana 8: Trabajo, Energía y Potencia**
+  - Definición de trabajo mecánico.
+  - Energía cinética y potencial.
+  - Principio de conservación de la energía.
+  - **Evaluación Parcial 2**
+
+---
+
+#### **Módulo 3: Ondas, Sonido y Luz (Semanas 9-12)**
+*Enfoque: Fenómenos ondulatorios y óptica básica.*
+
+- **Semana 9: Introducción a las Ondas**
+  - Tipos de ondas (mecánicas, electromagnéticas, transversales, longitudinales).
+  - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+  - Velocidad de propagación.
+- **Semana 10: El Sonido**
+  - Naturaleza del sonido.
+  - Velocidad del sonido en diferentes medios.
+  - Efecto Doppler (conceptual).
+  - Ultrasónico e infrasónico.
+- **Semana 11: La Luz y Óptica Geométrica**
+  - Naturaleza de la luz.
+  - Reflexión y refracción.
+  - Espejos y lentes (formación de imágenes).
+- **Semana 12: El Espectro Electromagnético**
+  - Clasificación de las ondas EM.
+  - Aplicaciones tecnológicas (radio, microondas, rayos X, etc.).
+  - **Evaluación Parcial 3**
+
+---
+
+#### **Módulo 4: Electricidad y Magnetismo Básico (Semanas 13-16)**
+*Enfoque: Carga eléctrica y circuitos simples.*
+
+- **Semana 13: Electrostática**
+  - Carga eléctrica y ley de Coulomb.
+  - Campo eléctrico (conceptual).
+  - Electrización por fricción, contacto e inducción.
+- **Semana 14: Corriente Eléctrica y Circuitos**
+  - Diferencia de potencial (voltaje), corriente y resistencia.
+  - Ley de Ohm.
+  - Circuitos en serie y paralelo.
+- **Semana 15: Potencia Eléctrica y Energía**
+  - Cálculo de potencia en circuitos.
+  - Facturación eléctrica y eficiencia energética.
+  - Seguridad eléctrica básica.
+- **Semana 16: Repaso General y Proyecto Final**
+  - Integración de conceptos.
+  - Presentación de proyectos prácticos o experimentos.
+  - **Evaluación Final**
+
+---
+
+### 🛠️ **Sugerencias Metodológicas para Byron**
+
+1. **Enfoque Práctico:**
+   - Incluye al menos **2-3 experimentos simples** por módulo (ej.: medir la aceleración de la gravedad con un péndulo, construir un circuito simple, observar refracción con un vaso de agua).
+   - Usa simulaciones virtuales (como PhET) para conceptos abstractos (ej.: vectores, circuitos).
+
+2. **Evaluación Formativa:**
+   - No solo exámenes. Incluye:
+     - Cuadernos de laboratorio.
+     - Resolución de problemas en clase.
+     - Pequeños proyectos de investigación (ej.: "¿Cómo afecta la fricción al frenado de un auto?").
+
+3. **Conexión con la Vida Real:**
+   - Relaciona cada tema con aplicaciones cotidianas:
+     - *Cinemática:* Seguridad vial, deportes.
+     - *Dinámica:* Asientos de auto, ascensores.
+     - *Ondas:* Audífonos, gafas, fibra óptica.
+     - *Electricidad:* Electrodomésticos, facturas de luz.
+
+4. **Recursos Recomendados:**
+   - Libro de texto estándar de secundaria.
+   - Videos de canales educativos (ej.: Khan Academy, Física con Byron, etc.).
+   - Herramientas digitales: GeoGebra para gráficas, PhET para simulaciones.
+
+---
+
+### ✅ **Próximos Pasos para Ti, Byron:**
+
+1. **Ajusta la duración:** Si tu semestre tiene más o menos semanas, puedes expandir o comprimir los módulos.
+2. **Define los criterios de evaluación:** ¿Qué porcentaje tendrá cada parcial? ¿Cuánto vale el proyecto final?
+3. **Prepara materiales:** Lista los materiales necesarios para los experimentos prácticos.
+
+¿Te gustaría que profundice en algún módulo específico o que te ayude a diseñar una rúbrica de evaluación para uno de los proyectos? ¡Estoy aquí para ayudarte! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Curihuinca
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso de física de secundaria es una tarea fundamental para asegurar que los estudiantes no solo aprendan fórmulas, sino que desarrollen pensamiento científico y resolución de problemas.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el sistema educativo (Chile, Colombia, México, etc.), he diseñado una **pauta estándar y robusta** basada en los currículos más comunes de América Latina para un curso de **Física General de Secundaria (Nivel Intermedio/Avanzado, ej. 3° o 4° Medio)**.
+
+Esta pauta está estructurada por **unidades temáticas**, con objetivos, contenidos clave y sugerencias de actividades prácticas.
+
+---
+
+# 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Curihuinca  
+**Nivel:** Secundaria (Adaptable a 3°/4° Medio)  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)
+
+## 🎯 Objetivos Generales del Curso
+1. Comprender los principios fundamentales del movimiento, las fuerzas y la energía.
+2. Desarrollar habilidades de modelamiento matemático para resolver problemas físicos.
+3. Fomentar el pensamiento crítico mediante la experimentación y la observación científica.
+4. Relacionar los conceptos físicos con aplicaciones tecnológicas y cotidianas.
+
+---
+
+## 📅 Estructura Semanal Sugerida
+
+### **Unidad 1: Cinemática – El Estudio del Movimiento**  
+*(Semanas 1-4)*  
+**Objetivo:** Describir el movimiento de los cuerpos sin considerar sus causas.
+
+| Semana | Contenidos Clave | Actividades / Prácticas |
+|--------|------------------|--------------------------|
+| 1 | Introducción a la física: Magnitudes escalares y vectoriales. Sistema Internacional (SI). Notación científica. | Ejercicios de conversión de unidades. Análisis de vectores en plano. |
+| 2 | Movimiento Rectilíneo Uniforme (MRU). Posición, velocidad y tiempo. Gráficas x-t. | Práctica: Medición de velocidad de un carrito en pista recta. |
+| 3 | Movimiento Rectilíneo Uniformemente Acelerado (MRUA). Aceleración. Gráficas v-t y x-t. Caída libre. | Experimento: Caída de objetos (pelotas) y análisis con video (Desmos o Tracker). |
+| 4 | Movimiento en dos dimensiones: Tiro parabólico. Composición de movimientos. | Simulación de lanzamientos. Resolución de problemas de alcance y altura máxima. |
+
+### **Unidad 2: Dinámica – Las Leyes de Newton**  
+*(Semanas 5-8)*  
+**Objetivo:** Explicar las causas del movimiento y las interacciones entre cuerpos.
+
+| Semana | Contenidos Clave | Actividades / Prácticas |
+|--------|------------------|--------------------------|
+| 5 | Primera Ley de Newton: Inercia. Equilibrio de fuerzas. Diagramas de cuerpo libre. | Discusión: ¿Por qué nos movemos hacia adelante al frenar? Análisis de fuerzas en reposo. |
+| 6 | Segunda Ley de Newton: F = m·a. Masa vs. Peso. Fuerza neta. | Práctica: Uso de dinamómetro y masas para verificar la proporcionalidad F-a. |
+| 7 | Tercera Ley de Newton: Acción y reacción. Fuerza de fricción (estática y cinética). | Experimento: Bloques deslizándose sobre superficies con diferente rugosidad. |
+| 8 | Aplicaciones de las leyes de Newton: Planos inclinados, poleas simples y sistemas de bloques. | Resolución de problemas complejos con múltiples cuerpos. Evaluación parcial. |
+
+### **Unidad 3: Trabajo, Energía y Potencia**  
+*(Semanas 9-12)*  
+**Objetivo:** Comprender la conservación de la energía y su transformación.
+
+| Semana | Contenidos Clave | Actividades / Prácticas |
+|--------|------------------|--------------------------|
+| 9 | Concepto de trabajo mecánico. Potencia. Eficiencia. | Cálculo de trabajo al subir escaleras. Comparación de potencias de electrodomésticos. |
+| 10 | Energía Cinética y Energía Potencial (Gravitacional y Elástica). | Práctica: Péndulo simple y conservación de energía. |
+| 11 | Principio de Conservación de la Energía Mecánica. Sistemas conservativos y no conservativos (fricción). | Problemas de montañas rusas y resortes. |
+| 12 | Impulso y Cantidad de Movimiento (Momentum). Colisiones elásticas e inelásticas. | Demostración: Choque de bolas de billar o carrito con masa. |
+
+### **Unidad 4: Ondas, Sonido y Luz (Introducción)**  
+*(Semanas 13-16)*  
+**Objetivo:** Introducir conceptos de fenómenos ondulatorios y óptica básica.
+
+| Semana | Contenidos Clave | Actividades / Prácticas |
+|--------|------------------|--------------------------|
+| 13 | Características de las ondas: Longitud de onda, frecuencia, periodo, velocidad. Ondas transversales y longitudinales. | Práctica: Generación de ondas en resortes o cuerdas. |
+| 14 | El Sonido: Propagación, intensidad, tono y timbre. Efecto Doppler. | Experimento: Tubos de Kundt o apps de análisis de frecuencia. |
+| 15 | La Luz: Reflexión y refracción. Ley de Snell. Índice de refracción. | Práctica: Lentes y espejos. Formación de imágenes. |
+| 16 | Repaso general y evaluación final. Proyecto integrador o exposición de temas aplicados. | Presentación de proyectos: "Física en el deporte" o "Tecnología y física". |
+
+---
+
+## 🛠️ Metodología Sugerida
+- **Clases Expositivas Interactivas:** Uso de preguntas guía y lluvia de ideas.
+- **Aprendizaje Basado en Problemas (ABP):** Presentar situaciones reales antes de introducir la teoría.
+- **Laboratorio Virtual y Físico:** Uso de simuladores (PhET, Algodoo) y experimentos con materiales sencillos.
+- **Trabajo Colaborativo:** Resolución de problemas en parejas o grupos pequeños.
+
+## 📝 Evaluación
+- **Evaluaciones Parciales (2):** 30% cada una (60% total).
+- **Trabajos Prácticos / Informes de Laboratorio:** 20%.
+- **Participación y Tareas Diarias:** 10%.
+- **Proyecto Final / Evaluación Integradora:** 10%.
+
+---
+
+## 💡 Recomendaciones para el Profesor Byron
+1. **Contextualiza:** Relaciona cada tema con la vida diaria (ej. frenado de autos, deportes, música, celulares).
+2. **Visualiza:** Usa muchas gráficas, diagramas y videos. La física es muy visual.
+3. **Fomenta el Error:** En física, entender *por qué* un cálculo está mal es tan importante como tenerlo bien.
+4. **Adapta el Ritmo:** Si notas que los estudiantes tienen dificultades con vectores o álgebra, dedica tiempo extra a repasar matemáticas básicas.
+
+---
+
+¿Te gustaría que adapte esta pauta a un nivel específico (ej. 1° medio más básico) o que profundice en alguna unidad en particular? También puedo ayudarte a diseñar rúbricas de evaluación o guías de laboratorio específicas.
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Colihuinca
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la pauta debe ser clara, secuencial y alineada con los objetivos de aprendizaje de la secundaria (generalmente enfocada en conceptos fundamentales, aplicación matemática básica y pensamiento científico).
+
+A continuación, te presento una **propuesta estructurada de pauta de contenidos** para un semestre (aproximadamente 16-18 semanas), adaptable según el nivel específico (1° a 4° medio). He incluido temas clásicos que suelen cubrirse en un semestre, con énfasis en **Mecánica y Ondas**, que son los pilares de la física secundaria.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Colihuinca  
+**Nivel:** Secundaria (Adaptable a 1°–4° Medio)  
+**Duración:** 1 Semestre (16–18 semanas)
+
+#### 🎯 Objetivos Generales del Semestre:
+1. Comprender las leyes fundamentales del movimiento y las fuerzas.
+2. Aplicar conceptos de energía, trabajo y potencia en situaciones cotidianas.
+3. Analizar el comportamiento de las ondas y el sonido.
+4. Desarrollar habilidades de resolución de problemas y pensamiento crítico mediante la experimentación.
+
+---
+
+### 📅 Distribución Temática por Unidades
+
+#### **Unidad 1: Cinemática – El Estudio del Movimiento**  
+*(Semanas 1–4)*  
+**Objetivo:** Describir el movimiento de los cuerpos sin considerar sus causas.
+
+- **Semana 1:** Introducción a la física y el método científico. Magnitudes físicas, unidades del SI y notación científica.
+- **Semana 2:** Posición, desplazamiento, distancia, velocidad y aceleración. Gráficas posición-tiempo y velocidad-tiempo.
+- **Semana 3:** Movimiento Rectilíneo Uniforme (MRU). Ecuaciones fundamentales.
+- **Semana 4:** Movimiento Rectilíneo Uniformemente Acelerado (MRUA). Caída libre y tiro vertical.
+
+> 🧪 **Actividad Práctica:** Medición de velocidad y aceleración usando sensores de movimiento o cronómetros y reglas.
+
+---
+
+#### **Unidad 2: Dinámica – Las Causas del Movimiento**  
+*(Semanas 5–8)*  
+**Objetivo:** Comprender cómo las fuerzas afectan el movimiento de los cuerpos.
+
+- **Semana 5:** Concepto de fuerza. Primera Ley de Newton (Inercia).
+- **Semana 6:** Segunda Ley de Newton (F = m·a). Diagramas de cuerpo libre.
+- **Semana 7:** Tercera Ley de Newton (Acción y Reacción). Fuerza de fricción y tensión.
+- **Semana 8:** Ley de Gravitación Universal de Newton. Peso vs. Masa.
+
+> 🧪 **Actividad Práctica:** Experimento con planos inclinados para medir la fuerza de fricción y verificar la Segunda Ley de Newton.
+
+---
+
+#### **Unidad 3: Trabajo, Energía y Potencia**  
+*(Semanas 9–11)*  
+**Objetivo:** Analizar la transferencia y transformación de energía.
+
+- **Semana 9:** Concepto de trabajo mecánico. Potencia.
+- **Semana 10:** Energía cinética y energía potencial gravitatoria.
+- **Semana 11:** Principio de Conservación de la Energía Mecánica. Aplicaciones en sistemas reales.
+
+> 🧪 **Actividad Práctica:** Construcción de un péndulo o montaña rusa de juguete para demostrar la conservación de energía.
+
+---
+
+#### **Unidad 4: Ondas y Sonido**  
+*(Semanas 12–15)*  
+**Objetivo:** Comprender la propagación de ondas y sus propiedades.
+
+- **Semana 12:** Tipos de ondas (mecánicas, electromagnéticas, transversales, longitudinales).
+- **Semana 13:** Propiedades de las ondas: amplitud, longitud de onda, frecuencia y periodo. Relación v = λ·f.
+- **Semana 14:** El sonido: producción, propagación y percepción. Velocidad del sonido en diferentes medios.
+- **Semana 15:** Fenómenos ondulatorios: reflexión, refracción, difracción y efecto Doppler.
+
+> 🧪 **Actividad Práctica:** Experimento con cuerdas vibrantes o tubos de Kundt para visualizar ondas estacionarias.
+
+---
+
+#### **Semana 16–18: Evaluación Final y Proyectos**  
+- **Semana 16:** Repaso integral y resolución de problemas complejos.
+- **Semana 17:** Presentación de proyectos finales (ej: diseño de un paracaídas, análisis de un accidente de tráfico, etc.).
+- **Semana 18:** Evaluación sumativa final (prueba escrita + rúbrica de proyecto).
+
+---
+
+### 📝 Sugerencias Metodológicas para Byron:
+
+1. **Enfoque Activo:** Usa preguntas generadoras al inicio de cada clase. Ej: *"¿Por qué un paracaídas cae más lento que una piedra?"*
+2. **Uso de Tecnología:** Incorpora simulaciones de PhET (Universidad de Colorado) para visualizar conceptos abstractos como campos gravitatorios o ondas.
+3. **Evaluación Formativa:** Realiza quizzes cortos semanales (5 preguntas) para monitorear el avance.
+4. **Conexión con la Realidad:** Relaciona cada tema con ejemplos cotidianos (deportes, transporte, música, tecnología).
+
+---
+
+### 📌 Notas Adicionales:
+- Si tu curso es de **1° o 2° medio**, puedes profundizar más en la parte conceptual y menos en el cálculo matemático.
+- Si es de **3° o 4° medio**, puedes incluir vectores, movimiento parabólico y ondas electromagnéticas (luz) como ampliación.
+- Ajusta la cantidad de semanas según el calendario escolar de tu institución.
+
+¿Te gustaría que adapte esta pauta a un nivel específico (ej. 1° medio) o que incluya más detalle en alguna unidad en particular? ¡Estoy aquí para ayudarte, Byron!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Cona
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos de secundaria (generalmente enfocados en la comprensión conceptual y la resolución de problemas básicos).
+
+A continuación, te presento una **propuesta de pauta de contenidos** para un semestre (aproximadamente 16-18 semanas), dividida por unidades temáticas. Esta propuesta asume un nivel de secundaria media o superior (1° a 4° año, dependiendo del sistema educativo).
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Docente:** Byron Cona  
+**Duración:** 1 Semestre (16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, ondas y electricidad, aplicándolos a situaciones cotidianas mediante el método científico.
+
+---
+
+#### 📅 Unidad 1: Introducción a la Física y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+1. **Introducción a la Física**
+   - ¿Qué es la física? Ramas de la física.
+   - El método científico.
+   - Magnitudes físicas: escalares y vectoriales.
+   - Sistema Internacional de Unidades (SI) y conversión de unidades.
+   - Notación científica y cifras significativas.
+
+2. **Cinemática en una dimensión (Movimiento Rectilíneo)**
+   - Posición, desplazamiento y distancia.
+   - Velocidad media e instantánea.
+   - Aceleración.
+   - Movimiento Rectilíneo Uniforme (MRU).
+   - Movimiento Rectilíneo Uniformemente Acelerado (MRUA).
+   - Caída libre y lanzamiento vertical.
+
+3. **Cinemática en dos dimensiones (Introducción)**
+   - Vectores: suma, resta y descomposición.
+   - Movimiento de proyectiles (alcance, altura máxima, tiempo de vuelo).
+
+📌 **Evaluación Parcial 1:** Prueba escrita + Resolución de problemas de cinemática.
+
+---
+
+#### 📅 Unidad 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+1. **Conceptos Fundamentales de Fuerza**
+   - Inercia y masa.
+   - Tipos de fuerzas: gravedad, normal, fricción, tensión, elástica.
+   - Diagramas de cuerpo libre (DCL).
+
+2. **Las Tres Leyes de Newton**
+   - Primera Ley (Inercia).
+   - Segunda Ley (F = m·a): Aplicación en planos horizontales e inclinados.
+   - Tercera Ley (Acción y Reacción).
+
+3. **Aplicaciones de la Dinámica**
+   - Fuerza de fricción estática y cinética.
+   - Ley de Hooke (resortes).
+   - Movimiento circular uniforme (fuerza centrípeta).
+
+📌 **Evaluación Parcial 2:** Prueba escrita + Laboratorio: Verificación de la Segunda Ley de Newton.
+
+---
+
+#### 📅 Unidad 3: Trabajo, Energía y Conservación (Semanas 9-11)
+*Enfoque: La energía como concepto unificador.*
+
+1. **Trabajo y Potencia**
+   - Definición de trabajo mecánico.
+   - Potencia y su relación con la energía.
+
+2. **Energía**
+   - Energía cinética y potencial (gravitatoria y elástica).
+   - Teorema trabajo-energía.
+
+3. **Leyes de Conservación**
+   - Conservación de la energía mecánica.
+   - Introducción a la conservación del momento lineal (choques elásticos e inelásticos).
+
+📌 **Actividad Práctica:** Análisis de un sistema de conservación de energía (ej. montaña rusa o péndulo).
+
+---
+
+#### 📅 Unidad 4: Ondas, Sonido y Luz (Semanas 12-14)
+*Enfoque: Fenómenos ondulatorios.*
+
+1. **Ondas Mecánicas**
+   - Tipos de ondas: transversales y longitudinales.
+   - Parámetros: amplitud, longitud de onda, frecuencia, periodo, velocidad.
+   - Reflexión, refracción y difracción.
+
+2. **El Sonido**
+   - Naturaleza del sonido.
+   - Velocidad del sonido en diferentes medios.
+   - Efecto Doppler (conceptual).
+
+3. **La Luz y Óptica Geométrica (Introducción)**
+   - Naturaleza de la luz.
+   - Reflexión y refracción de la luz.
+   - Espejos y lentes (formación de imágenes básicas).
+
+📌 **Evaluación Parcial 3:** Prueba escrita + Demostración práctica de ondas o óptica.
+
+---
+
+#### 📅 Unidad 5: Electricidad Estática y Corriente Eléctrica (Semanas 15-16)
+*Enfoque: Carga eléctrica y circuitos básicos.*
+
+1. **Electricidad Estática**
+   - Carga eléctrica: protones, electrones, neutrones.
+   - Ley de Coulomb (conceptual y cálculo básico).
+   - Campo eléctrico (introducción).
+
+2. **Corriente Eléctrica**
+   - Diferencia de potencial (voltaje), corriente (amperios) y resistencia (ohmios).
+   - Ley de Ohm.
+   - Circuitos en serie y en paralelo.
+   - Potencia eléctrica y energía consumida.
+
+📌 **Evaluación Final:** Prueba integradora del semestre + Proyecto final (opcional).
+
+---
+
+#### 📅 Semana 17-18: Repaso y Evaluación Final
+- Repaso general de conceptos clave.
+- Resolución de problemas integradores.
+- **Examen Final Semestral.**
+
+---
+
+### 💡 Sugerencias para el Docente (Byron Cona)
+
+1. **Enfoque Práctico:** La física se aprende haciendo. Incluye al menos 2-3 laboratorios o demostraciones prácticas por unidad (pueden ser virtuales si no hay laboratorio físico).
+2. **Conexión con la Realidad:** Relaciona cada tema con ejemplos cotidianos (ej. frenado de un auto para fricción, paracaídas para resistencia del aire, etc.).
+3. **Evaluación Continua:** No te limites a exámenes. Incluye:
+   - Cuadernos de trabajo.
+   - Pequeños proyectos o investigaciones.
+   - Participación en clase.
+4. **Recursos Visuales:** Usa simulaciones interactivas (como PhET de la Universidad de Colorado) para conceptos abstractos como campos eléctricos o ondas.
+5. **Adaptabilidad:** Ajusta la profundidad de los temas según el nivel matemático de tus estudiantes (álgebra básica vs. trigonometría).
+
+---
+
+¿Te gustaría que desarrolle más a fondo alguna unidad en particular? ¿O necesitas ayuda con rúbricas de evaluación o ideas para laboratorios sencillos? ¡Estoy aquí para ayudarte!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Cayuleo
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre la profundidad conceptual, la aplicación práctica y la carga de trabajo del estudiante.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque (general, técnico o preuniversitario), he diseñado una **pauta modular y flexible** basada en los estándares curriculares más comunes (como el de Chile, donde el apellido Cayuleo es frecuente, o estándares internacionales tipo IB/AP).
+
+Esta propuesta está dividida en **4 unidades temáticas** para un semestre de aproximadamente 16-18 semanas.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Cayuleo  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales del movimiento, las fuerzas y la energía, desarrollando habilidades de modelado matemático y pensamiento crítico aplicado a fenómenos cotidianos.
+
+---
+
+#### 📅 Unidad 1: Cinemática – El Estudio del Movimiento (Semanas 1-4)
+*Enfoque: Describir cómo se mueven los cuerpos sin importar las causas.*
+
+1.  **Introducción a la Física y Magnitudes Físicas**
+    *   Método científico y orden de magnitud.
+    *   Sistema Internacional de Unidades (SI) y conversión de unidades.
+    *   Errores experimentales y cifras significativas.
+2.  **Movimiento en una Dimensión (MRU y MRUA)**
+    *   Posición, desplazamiento, velocidad y aceleración.
+    *   Gráficas posición-tiempo, velocidad-tiempo y aceleración-tiempo.
+    *   Caída libre y tiro vertical.
+3.  **Movimiento en Dos Dimensiones**
+    *   Vectores: suma, resta y descomposición.
+    *   Tiro parabólico (alcance, altura máxima, tiempo de vuelo).
+    *   Movimiento circular uniforme (velocidad angular, periodo, frecuencia).
+
+> **🧪 Actividad Práctica Sugerida:** Experimento de caída libre con cronómetro y análisis de video (Tracker) para determinar la gravedad local.
+
+---
+
+#### 📅 Unidad 2: Dinámica – Las Causas del Movimiento (Semanas 5-8)
+*Enfoque: Aplicar las Leyes de Newton para explicar por qué se mueven los cuerpos.*
+
+1.  **Leyes de Newton**
+    *   Primera Ley (Inercia) y sistemas de referencia inerciales.
+    *   Segunda Ley ($F = m \cdot a$): Diagramas de cuerpo libre (DCL).
+    *   Tercera Ley (Acción y Reacción).
+2.  **Fuerzas Fundamentales y Aplicaciones**
+    *   Fuerza de gravedad y peso.
+    *   Fuerza normal, tensión y fuerza elástica (Ley de Hooke).
+    *   Fuerza de fricción (estática y cinética).
+3.  **Dinámica del Movimiento Circular**
+    *   Fuerza centrípeta y aplicaciones (curvas, montañas rusas, satélites).
+
+> **🧪 Actividad Práctica Sugerida:** Laboratorio de planos inclinados para determinar el coeficiente de fricción y verificar la Segunda Ley de Newton.
+
+---
+
+#### 📅 Unidad 3: Trabajo, Energía y Potencia (Semanas 9-12)
+*Enfoque: Conservación de la energía y su transformación.*
+
+1.  **Conceptos de Trabajo y Energía**
+    *   Trabajo realizado por una fuerza constante y variable.
+    *   Energía cinética y energía potencial (gravitatoria y elástica).
+    *   Teorema Trabajo-Energía.
+2.  **Conservación de la Energía Mecánica**
+    *   Sistemas conservativos y no conservativos (pérdidas por fricción).
+    *   Resolución de problemas complejos (péndulos, resortes, montañas rusas).
+3.  **Potencia y Eficiencia**
+    *   Definición de potencia ($P = W/t$).
+    *   Eficiencia energética en máquinas simples.
+
+> **🧪 Actividad Práctica Sugerida:** Diseño de un "coche de goma" o péndulo para analizar la conversión de energía potencial a cinética y calcular la eficiencia.
+
+---
+
+#### 📅 Unidad 4: Fluidos y Termodinámica Básica (Semanas 13-16)
+*Enfoque: Propiedades de la materia en estado fluido y transferencia de calor.*
+
+1.  **Estática de Fluidos**
+    *   Densidad y presión.
+    *   Principio de Pascal y aplicaciones (prensa hidráulica).
+    *   Principio de Arquímedes y flotabilidad.
+2.  **Dinámica de Fluidos (Introducción)**
+    *   Ecuación de continuidad.
+    *   Principio de Bernoulli (aplicaciones en aviones, sifones).
+3.  **Calor y Temperatura**
+    *   Escalas de temperatura y equilibrio térmico.
+    *   Calor específico y cambio de fase.
+    *   Mecanismos de transferencia de calor (conducción, convección, radiación).
+
+> **🧪 Actividad Práctica Sugerida:** Experimento de flotabilidad con objetos de diferentes densidades y cálculo de calor específico de un metal desconocido.
+
+---
+
+### 📝 Evaluación Sugerida
+
+| Tipo de Evaluación | Peso | Descripción |
+|--------------------|------|-------------|
+| **Evaluaciones Parciales** | 40% | 2 exámenes escritos (uno por mitad del semestre). |
+| **Laboratorios/Prácticas** | 25% | Informes de laboratorio, participación y precisión experimental. |
+| **Proyecto Integrador** | 20% | Proyecto grupal o individual (ej: diseño de un paracaídas, análisis de un accidente de tráfico, etc.). |
+| **Participación y Tareas** | 15% | Resolución de problemas en clase, cuaderno de trabajo y puntualidad. |
+
+---
+
+### 💡 Recomendaciones para el Profesor Byron
+
+1.  **Adaptabilidad:** Si tus estudiantes tienen dificultades con matemáticas, dedica más tiempo a la interpretación gráfica y conceptual en la Unidad 1 y 2.
+2.  **Tecnología:** Usa simuladores como **PhET Interactive Simulations** (Universidad de Colorado) para visualizar conceptos abstractos como vectores o conservación de energía.
+3.  **Contextualización:** Relaciona cada tema con la realidad chilena o local (ej: sismos y ondas, energía hidroeléctrica y caída de agua, transporte público y frenado).
+4.  **Retroalimentación:** Entrega los exámenes corregidos con explicaciones detalladas, no solo con la calificación.
+
+¿Te gustaría que profundice en alguna unidad específica, que ajuste el nivel de dificultad o que incluya rúbricas para las evaluaciones?
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Quintriqueo
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa, ya que te permitirá estructurar el tiempo, asegurar la cobertura de los temas clave y mantener a tus estudiantes motivados.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, experimental o aplicado), he diseñado una **pauta modular y flexible** basada en los estándares curriculares comunes de secundaria (enfocada en 2° o 3° medio, que suelen ser los años centrales de física). Puedes adaptar la profundidad según tu grupo.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (18-20 semanas)
+
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, ondas y electricidad, desarrollando habilidades de modelado matemático, experimentación y pensamiento crítico.
+
+#### 📅 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+- **Semana 1: Introducción a la Física y Magnitudes**
+  - El método científico.
+  - Magnitudes escalares y vectoriales.
+  - Sistema Internacional (SI) y notación científica.
+  - Errores y cifras significativas.
+- **Semana 2: Cinemática en 1D (Movimiento Rectilíneo)**
+  - Posición, desplazamiento, velocidad y aceleración.
+  - MRU (Movimiento Rectilíneo Uniforme).
+  - MRUA (Movimiento Rectilíneo Uniformemente Acelerado).
+  - Gráficas posición-tiempo, velocidad-tiempo.
+- **Semana 3: Caída Libre y Movimiento en 2D**
+  - Gravedad y caída libre (sin resistencia del aire).
+  - Tiro parabólico: composición de movimientos.
+  - Resolución de problemas con vectores.
+- **Semana 4: Evaluación Parcial 1 + Laboratorio**
+  - Prueba escrita.
+  - Lab: Medición de la aceleración de la gravedad con un péndulo o caída libre.
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+- **Semana 5: Fuerza y Primera Ley de Newton**
+  - Concepto de fuerza e interacción.
+  - Inercia y sistemas de referencia inerciales.
+  - Diagramas de cuerpo libre (DCL).
+- **Semana 6: Segunda y Tercera Ley de Newton**
+  - \( F = m \cdot a \): relación cuantitativa.
+  - Acción y reacción.
+  - Aplicaciones en planos inclinados y sistemas de bloques.
+- **Semana 7: Fuerzas Especiales**
+  - Fuerza de rozamiento (estático y cinético).
+  - Tensión en cuerdas.
+  - Movimiento circular uniforme (MCU): velocidad angular, aceleración centrípeta.
+- **Semana 8: Evaluación Parcial 2 + Laboratorio**
+  - Prueba escrita.
+  - Lab: Verificación de la 2ª Ley de Newton con carrito y polea.
+
+#### 📅 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-12)
+*Enfoque: La energía como herramienta de análisis.*
+
+- **Semana 9: Trabajo y Potencia**
+  - Definición de trabajo mecánico (\( W = F \cdot d \cdot \cos\theta \)).
+  - Potencia y eficiencia.
+- **Semana 10: Energía Cinética y Potencial**
+  - Teorema trabajo-energía.
+  - Energía potencial gravitatoria y elástica.
+- **Semana 11: Conservación de la Energía Mecánica**
+  - Sistemas conservativos vs. no conservativos.
+  - Resolución de problemas complejos (montañas rusas, resortes).
+- **Semana 12: Evaluación Parcial 3 + Laboratorio**
+  - Prueba escrita.
+  - Lab: Conservación de energía en un resorte o péndulo.
+
+#### 📅 Módulo 4: Ondas, Sonido y Luz (Semanas 13-16)
+*Enfoque: Fenómenos ondulatorios.*
+
+- **Semana 13: Propiedades de las Ondas**
+  - Ondas mecánicas vs. electromagnéticas.
+  - Longitud de onda, frecuencia, periodo y velocidad.
+  - Ondas transversales y longitudinales.
+- **Semana 14: Sonido**
+  - Velocidad del sonido.
+  - Intensidad y nivel sonoro (decibelios).
+  - Efecto Doppler (conceptual).
+- **Semana 15: Luz y Óptica Geométrica**
+  - Reflexión y refracción.
+  - Ley de Snell.
+  - Espejos y lentes (formación de imágenes).
+- **Semana 16: Evaluación Parcial 4 + Laboratorio**
+  - Prueba escrita.
+  - Lab: Refracción de la luz o formación de imágenes con lentes.
+
+#### 📅 Módulo 5: Electrostática y Circuitos Básicos (Semanas 17-19)
+*Enfoque: Introducción a la electricidad.*
+
+- **Semana 17: Electrostática**
+  - Carga eléctrica y ley de Coulomb.
+  - Campo eléctrico.
+  - Potencial eléctrico (conceptual).
+- **Semana 18: Corriente Eléctrica y Circuitos**
+  - Voltaje, corriente y resistencia.
+  - Ley de Ohm.
+  - Circuitos en serie y paralelo.
+- **Semana 19: Proyecto Final / Integrador**
+  - Diseño de un circuito simple o experimento de investigación.
+  - Presentación oral o informe escrito.
+
+#### 📅 Semana 20: Evaluación Final y Cierre
+- Examen final integrador.
+- Retroalimentación y cierre del curso.
+
+---
+
+### 💡 Sugerencias Pedagógicas para Byron
+
+1. **Enfoque Experimental:**
+   - Intenta incluir al menos **un laboratorio por módulo**. Si no tienes acceso a un lab completo, usa simulaciones (PhET, Algodoo) o experimentos caseros con materiales simples.
+   - Ejemplo: Usar un smartphone con sensor de aceleración para estudiar MRUA.
+
+2. **Evaluación Formativa:**
+   - No evalúes solo con pruebas. Incluye:
+     - Cuadernos de laboratorio.
+     - Resolución de problemas en parejas.
+     - Mini-proyectos (ej: "Diseña un paracaídas que caiga lo más lento posible").
+
+3. **Conexión con la Realidad:**
+   - Relaciona cada tema con aplicaciones cotidianas:
+     - *Cinemática:* Frenado de autos, deportes.
+     - *Dinámica:* Asientos de seguridad, deportes de contacto.
+     - *Ondas:* Música, audífonos, fibra óptica.
+     - *Electricidad:* Enchufes de casa, baterías de celulares.
+
+4. **Adaptación por Nivel:**
+   - **Si es 1° Medio:** Enfócate más en conceptos cualitativos y menos en matemáticas complejas.
+   - **Si es 4° Medio:** Añade cálculo básico (derivadas/integrales) en cinemática y dinámica, y profundiza en electromagnetismo.
+
+---
+
+### 🛠️ ¿Quieres personalizarla más?
+
+Para ajustar esta pauta a tu realidad, dime:
+1. ¿Qué curso específico impartes? (1°, 2°, 3° o 4° medio).
+2. ¿Tienes acceso a laboratorio o es solo teórico?
+3. ¿Hay algún tema que quieras priorizar o eliminar?
+4. ¿Cuántas horas semanales tienes con los estudiantes?
+
+¡Estoy aquí para ayudarte a refinarla! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Llancaleo
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre la profundidad conceptual, la aplicación práctica y la carga de trabajo del estudiante.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque (general, preuniversitario, o técnico), he diseñado una **pauta modular y flexible** basada en los estándares curriculares más comunes (como el de Chile, España o Latinoamérica). Esta estructura cubre los pilares fundamentales de la física clásica.
+
+Puedes adaptar la profundidad según el nivel de tus estudiantes.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Docente:** Byron Llancaleo  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, termodinámica y ondas, desarrollando habilidades de modelado matemático y pensamiento crítico aplicado a fenómenos cotidianos.
+
+---
+
+#### 📅 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento sin importar su causa.*
+
+1. **Introducción a la Física y el Método Científico**
+   - Magnitudes físicas, unidades SI y prefijos.
+   - Análisis dimensional y conversión de unidades.
+   - Errores experimentales y cifras significativas.
+2. **Cinemática en una dimensión (MRU y MRUA)**
+   - Posición, velocidad y aceleración.
+   - Gráficas posición-tiempo, velocidad-tiempo.
+   - Caída libre y tiro vertical.
+3. **Cinemática en dos dimensiones**
+   - Vectores: suma, resta y componentes.
+   - Tiro parabólico.
+   - Movimiento circular uniforme (MCU): velocidad angular, periodo, frecuencia.
+
+> **Actividad Práctica:** Laboratorio de caída libre con cronómetro y regla; simulación de tiro parabólico con PhET.
+
+---
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+1. **Leyes de Newton**
+   - Primera Ley (Inercia) y sistemas de referencia inerciales.
+   - Segunda Ley ($F=ma$): Diagramas de cuerpo libre (DCL).
+   - Tercera Ley (Acción y Reacción).
+2. **Fuerzas Específicas**
+   - Fuerza de gravedad y peso.
+   - Fuerza normal y tensión.
+   - Fuerza de fricción (estática y cinética).
+3. **Aplicaciones de la Dinámica**
+   - Planos inclinados.
+   - Sistemas de masas conectadas (poleas).
+   - Dinámica del movimiento circular (fuerza centrípeta).
+
+> **Evaluación Parcial 1:** Examen escrito + resolución de problemas de DCL.
+
+---
+
+#### 📅 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-11)
+*Enfoque: El intercambio de energía en los sistemas.*
+
+1. **Trabajo y Potencia**
+   - Definición de trabajo mecánico.
+   - Potencia y eficiencia.
+2. **Energía Cinética y Potencial**
+   - Teorema trabajo-energía.
+   - Energía potencial gravitatoria y elástica (ley de Hooke).
+3. **Conservación de la Energía Mecánica**
+   - Sistemas conservativos vs. no conservativos.
+   - Aplicaciones: montañas rusas, péndulos, resortes.
+
+> **Actividad Práctica:** Experimento con resortes y masas para verificar la ley de Hooke y la conservación de energía.
+
+---
+
+#### 📅 Módulo 4: Termodinámica Básica (Semanas 12-14)
+*Enfoque: Calor, temperatura y leyes de los gases.*
+
+1. **Temperatura y Calor**
+   - Escalas termométricas (Celsius, Kelvin, Fahrenheit).
+   - Calor específico y cambio de fase.
+   - Equilibrio térmico.
+2. **Leyes de la Termodinámica**
+   - Primera Ley: Conservación de la energía en sistemas térmicos.
+   - Concepto de entropía (introducción cualitativa).
+3. **Gases Ideales**
+   - Ecuación de estado de los gases ideales ($PV=nRT$).
+   - Procesos isotérmicos, isobáricos e isocóricos.
+
+> **Actividad Práctica:** Medición de calor específico de metales; experimento con jeringa y masa para ley de Boyle.
+
+---
+
+#### 📅 Módulo 5: Ondas y Sonido (Semanas 15-16)
+*Enfoque: Propagación de perturbaciones.*
+
+1. **Conceptos Generales de Ondas**
+   - Ondas mecánicas vs. electromagnéticas.
+   - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+2. **Ondas Sonoras**
+   - Velocidad del sonido.
+   - Efecto Doppler (cualitativo).
+   - Resonancia y ondas estacionarias (instrumentos musicales).
+
+> **Proyecto Final:** Diseño de un instrumento musical casero o análisis de un fenómeno físico cotidiano (ej: por qué se rompe un vaso con el sonido).
+
+---
+
+#### 📅 Semana 17-18: Repaso y Evaluación Final
+- Resolución de problemas integradores.
+- Examen final teórico-práctico.
+
+---
+
+### 💡 Recomendaciones para el Docente (Byron)
+
+1. **Enfoque Activo:**
+   - Usa **simulaciones interactivas** (PhET, Algodoo) para visualizar conceptos abstractos como vectores o campos.
+   - Fomenta la **resolución de problemas en grupo** antes de la corrección individual.
+
+2. **Evaluación Formativa:**
+   - Incluye "tickets de salida" (preguntas rápidas al final de clase) para verificar comprensión.
+   - Valora el proceso, no solo el resultado numérico (ej: ¿el estudiante dibujó correctamente el DCL?).
+
+3. **Conexión con la Realidad:**
+   - Relaciona cada tema con ejemplos cotidianos:
+     - *Cinemática:* Frenado de un auto.
+     - *Dinámica:* Cinturones de seguridad.
+     - *Termodinámica:* Funcionamiento de un refrigerador.
+     - *Ondas:* Acústica de un auditorio.
+
+4. **Recursos Sugeridos:**
+   - **Libros:** "Física" de Halliday, Resnick & Walker (nivel avanzado) o "Física Conceptual" de Paul Hewitt (nivel introductorio).
+   - **Videos:** Canal "Física con Byron" (si tienes uno) o canales como *Andrés Cruz*, *Física desde cero*, o *Khan Academy*.
+
+---
+
+### 🛠️ ¿Quieres personalizarla más?
+Para ajustar esta pauta, dime:
+1. ¿Qué año de secundaria es? (1°, 2°, 3° o 4° medio).
+2. ¿Tienen acceso a laboratorio físico o es virtual?
+3. ¿Hay algún tema específico que quieras profundizar (ej: electricidad, magnetismo, relatividad)?
+
+¡Éxito con tu curso, Byron! Si necesitas rúbricas, guías de laboratorio o problemas específicos, puedo ayudarte a generarlos.
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Collio
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa, ya que te permitirá estructurar el tiempo, asegurar la cobertura de los temas clave y mantener a los estudiantes motivados.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque (general, preuniversitario, o aplicado), he diseñado una **pauta equilibrada y modular** basada en los estándares curriculares más comunes (como el de Chile, España o Latinoamérica). Esta propuesta cubre los pilares fundamentales: **Cinemática, Dinámica, Energía y Ondas**.
+
+Puedes adaptar la profundidad según el nivel de tus alumnos.
+
+---
+
+### 📅 Pauta de Contenidos: Física Semestral (16-18 Semanas)
+
+#### **Módulo 1: Introducción y Cinemática (Semanas 1-4)**
+*Objetivo: Comprender el movimiento sin considerar sus causas.*
+
+*   **Semana 1: Introducción a la Física y Magnitudes**
+    *   El método científico.
+    *   Magnitudes escalares y vectoriales.
+    *   Sistema Internacional de Unidades (SI) y notación científica.
+    *   Errores y cifras significativas.
+*   **Semana 2: Cinemática en 1D (Movimiento Rectilíneo)**
+    *   Posición, desplazamiento y distancia.
+    *   Velocidad media e instantánea.
+    *   Aceleración.
+    *   Gráficas: Posición-tiempo, Velocidad-tiempo.
+*   **Semana 3: MRU y MRUA**
+    *   Movimiento Rectilíneo Uniforme (MRU).
+    *   Movimiento Rectilíneo Uniformemente Acelerado (MRUA).
+    *   Caída libre y tiro vertical.
+*   **Semana 4: Cinemática en 2D (Movimiento Parabólico)**
+    *   Composición de movimientos.
+    *   Tiro parabólico: alcance, altura máxima, tiempo de vuelo.
+    *   *Actividad práctica:* Lanzamiento de proyectiles con pelotas o agua.
+
+#### **Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)**
+*Objetivo: Analizar las causas del movimiento.*
+
+*   **Semana 5: Fuerza y Primera Ley de Newton**
+    *   Concepto de fuerza.
+    *   Inercia y masa.
+    *   Diagramas de cuerpo libre (DCL).
+*   **Semana 6: Segunda y Tercera Ley de Newton**
+    *   $F = m \cdot a$.
+    *   Acción y reacción.
+    *   Resolución de problemas con DCL en 1D.
+*   **Semana 7: Fuerzas Específicas**
+    *   Fuerza de gravedad y peso.
+    *   Fuerza normal.
+    *   Fuerza de fricción (estática y cinética).
+    *   Tensión en cuerdas.
+*   **Semana 8: Evaluación Parcial 1 + Repaso**
+    *   Evaluación escrita de Cinemática y Dinámica básica.
+    *   Resolución de problemas integradores.
+
+#### **Módulo 3: Trabajo, Energía y Potencia (Semanas 9-11)**
+*Objetivo: Introducir conceptos energéticos como herramienta de análisis.*
+
+*   **Semana 9: Trabajo y Energía Cinética**
+    *   Definición de trabajo mecánico.
+    *   Teorema Trabajo-Energía.
+    *   Energía cinética.
+*   **Semana 10: Energía Potencial y Conservación de la Energía**
+    *   Energía potencial gravitatoria.
+    *   Energía potencial elástica (resortes).
+    *   Principio de conservación de la energía mecánica.
+*   **Semana 11: Potencia y Eficiencia**
+    *   Definición de potencia.
+    *   Aplicaciones cotidianas (motores, electricidad básica).
+    *   *Actividad práctica:* Medición de potencia al subir escaleras.
+
+#### **Módulo 4: Ondas, Sonido y Luz (Semanas 12-15)**
+*Objetivo: Comprender fenómenos ondulatorios y ópticos básicos.*
+
+*   **Semana 12: Propiedades de las Ondas**
+    *   Ondas mecánicas vs. electromagnéticas.
+    *   Longitud de onda, frecuencia, periodo y velocidad.
+    *   Ondas transversales y longitudinales.
+*   **Semana 13: El Sonido**
+    *   Propagación del sonido.
+    *   Intensidad y nivel sonoro (decibelios).
+    *   Efecto Doppler (conceptual).
+*   **Semana 14: La Luz y Óptica Geométrica**
+    *   Naturaleza de la luz.
+    *   Reflexión y refracción.
+    *   Espejos planos y lentes convergentes/divergentes (básico).
+*   **Semana 15: Espectro Electromagnético**
+    *   Clasificación de ondas EM.
+    *   Aplicaciones tecnológicas (rayos X, microondas, radio).
+
+#### **Módulo 5: Cierre y Evaluación Final (Semanas 16-18)**
+*   **Semana 16: Repaso Integrador**
+    *   Resolución de problemas complejos que combinen varios módulos.
+    *   Dudas y aclaraciones.
+*   **Semana 17: Proyecto Final o Laboratorio Integrador**
+    *   Ejemplo: "Diseña un paracaídas" (Cinemática + Resistencia del aire) o "Construye un telescopio simple" (Óptica).
+*   **Semana 18: Evaluación Final**
+    *   Examen escrito y/o presentación de proyectos.
+
+---
+
+### 💡 Recomendaciones para Byron
+
+1.  **Enfoque Práctico:** La física se aprende haciendo. Intenta incluir al menos **1 actividad de laboratorio o demostración por semana**. Si no tienes laboratorio, usa simulaciones virtuales (como PhET de la Universidad de Colorado).
+2.  **Evaluación Continua:** No dependas solo de los exámenes finales. Usa:
+    *   Quizzes cortos (10 min) al inicio de clase.
+    *   Resolución de problemas en pizarra.
+    *   Informes de laboratorio.
+3.  **Conexión con la Realidad:** Relaciona cada tema con ejemplos cotidianos (ej. frenado de autos para fricción, música para ondas, deportes para cinemática).
+4.  **Adaptación al Nivel:**
+    *   Si es **1° o 2° medio**: Enfócate más en la comprensión conceptual y menos en cálculos complejos.
+    *   Si es **3° o 4° medio**: Añade vectores más complejos, cálculo básico (derivadas/integrales) si el currículo lo permite, y problemas de mayor dificultad.
+
+### 📚 Recursos Sugeridos
+*   **Simulaciones:** [PhET Interactive Simulations](https://phet.colorado.edu/)
+*   **Videos:** Canal de YouTube "Física con Byron" (si tienes uno) o canales como *Andrés Cruz*, *Física desde cero*, o *Khan Academy*.
+*   **Libros de Texto:** Adapta según el editorial que use tu colegio.
+
+¿Te gustaría que profundice en algún módulo específico o que ajuste la pauta para un nivel en particular (ej. 1° medio vs. 4° medio)? ¡Quedo atento!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Huente
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los objetivos de aprendizaje de la educación secundaria (generalmente enfocada en la comprensión conceptual, la resolución de problemas y la aplicación práctica).
+
+A continuación, te presento una **propuesta de pauta de contenidos** para un semestre (aproximadamente 16-18 semanas), asumiendo un nivel de secundaria media o superior (1° a 4° medio, dependiendo del sistema educativo). Puedes adaptar la profundidad según el nivel específico de tus estudiantes.
+
+---
+
+### **Curso Semestral de Física: "Comprendiendo el Mundo Físico"**
+**Docente:** Byron Huente  
+**Duración:** 1 Semestre (16-18 semanas)  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+---
+
+#### **Unidad 1: Fundamentos y Cinemática (Semanas 1-4)**
+*Objetivo: Comprender el movimiento de los cuerpos sin considerar las causas que lo producen.*
+
+1. **Introducción a la Física y el Método Científico**
+   - Magnitudes físicas (escalares y vectoriales).
+   - Sistema Internacional de Unidades (SI) y notación científica.
+   - Errores experimentales y cifras significativas.
+2. **Cinemática en una dimensión (MRU y MRUA)**
+   - Posición, desplazamiento, velocidad y aceleración.
+   - Gráficas posición-tiempo, velocidad-tiempo.
+   - Caída libre y tiro vertical.
+3. **Cinemática en dos dimensiones**
+   - Vectores: suma, resta y descomposición.
+   - Tiro parabólico.
+   - Movimiento circular uniforme (MCU): velocidad angular, periodo, frecuencia.
+
+> **Actividad práctica:** Laboratorio de medición de aceleración de la gravedad con caída libre o plano inclinado.
+
+---
+
+#### **Unidad 2: Dinámica y Leyes de Newton (Semanas 5-8)**
+*Objetivo: Analizar las causas del movimiento y las fuerzas involucradas.*
+
+1. **Concepto de Fuerza**
+   - Tipos de fuerzas (gravedad, normal, fricción, tensión, elástica).
+   - Diagramas de cuerpo libre.
+2. **Las Tres Leyes de Newton**
+   - Primera Ley: Inercia.
+   - Segunda Ley: \( F = m \cdot a \).
+   - Tercera Ley: Acción y reacción.
+3. **Aplicaciones de las Leyes de Newton**
+   - Problemas con planos inclinados.
+   - Fricción estática y cinética.
+   - Ley de Gravitación Universal de Newton (introducción).
+
+> **Actividad práctica:** Experimento con dinamómetros y masas para verificar la Segunda Ley de Newton.
+
+---
+
+#### **Unidad 3: Trabajo, Energía y Potencia (Semanas 9-11)**
+*Objetivo: Comprender la conservación de la energía y su transformación.*
+
+1. **Trabajo Mecánico**
+   - Definición de trabajo (\( W = F \cdot d \cdot \cos\theta \)).
+   - Trabajo realizado por fuerzas constantes y variables.
+2. **Energía**
+   - Energía cinética y potencial (gravitatoria y elástica).
+   - Teorema trabajo-energía.
+3. **Conservación de la Energía Mecánica**
+   - Sistemas conservativos y no conservativos.
+   - Potencia mecánica.
+
+> **Actividad práctica:** Análisis de energía en un péndulo o en un carrito en una pista de montaña rusa (simulación o modelo físico).
+
+---
+
+#### **Unidad 4: Ondas, Sonido y Luz (Semanas 12-15)**
+*Objetivo: Introducir los fenómenos ondulatorios y sus aplicaciones.*
+
+1. **Ondas Mecánicas**
+   - Propiedades: amplitud, longitud de onda, frecuencia, periodo, velocidad.
+   - Ondas transversales y longitudinales.
+   - Reflexión, refracción y difracción.
+2. **El Sonido**
+   - Naturaleza del sonido.
+   - Velocidad del sonido en diferentes medios.
+   - Efecto Doppler (conceptual).
+3. **La Luz y Óptica Geométrica (Introducción)**
+   - Naturaleza de la luz.
+   - Leyes de reflexión y refracción.
+   - Espejos y lentes (formación de imágenes básicas).
+
+> **Actividad práctica:** Experimento con cuerdas vibrantes o simulación de ondas en agua; experimento de refracción con prismas o lentes.
+
+---
+
+#### **Unidad 5: Electricidad Básica (Semanas 16-17)**
+*Objetivo: Comprender los conceptos fundamentales de la electricidad estática y circuitos simples.*
+
+1. **Electricidad Estática**
+   - Carga eléctrica, ley de Coulomb.
+   - Campo eléctrico (conceptual).
+2. **Circuitos Eléctricos Simples**
+   - Corriente, voltaje y resistencia.
+   - Ley de Ohm.
+   - Circuitos en serie y paralelo.
+   - Potencia eléctrica.
+
+> **Actividad práctica:** Construcción de un circuito simple con pilas, resistencias y amperímetro/voltímetro.
+
+---
+
+#### **Semana 18: Evaluación Final y Cierre**
+- Examen escrito (teórico y problemas).
+- Presentación de proyecto integrador (opcional: diseño de un experimento o investigación sobre un tema físico de interés).
+
+---
+
+### **Recomendaciones para el Docente (Byron):**
+
+1. **Evaluación Continua:**
+   - 30% Participación y tareas.
+   - 30% Laboratorios/Prácticas.
+   - 40% Exámenes parciales y final.
+
+2. **Recursos Didácticos:**
+   - Usa simulaciones interactivas (PhET, Algodoo) para visualizar conceptos abstractos.
+   - Relaciona cada tema con aplicaciones cotidianas (ej. frenado de autos, deportes, tecnología).
+
+3. **Adaptación:**
+   - Si tus estudiantes tienen dificultades matemáticas, enfócate más en la interpretación gráfica y conceptual.
+   - Si son avanzados, puedes incluir cálculo básico en cinemática y dinámica.
+
+4. **Seguridad en el Laboratorio:**
+   - Establece normas claras desde la primera semana.
+
+---
+
+¿Te gustaría que profundice en alguna unidad específica, que te ayude a diseñar una rúbrica de evaluación o que adapte esta pauta a un nivel particular (ej. 1° medio vs. 4° medio)? ¡Estoy aquí para ayudarte!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Huircapan
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre los conceptos fundamentales, la aplicación práctica y el desarrollo del pensamiento científico.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico o más experimental), he diseñado una **pauta modular y flexible** basada en los estándares curriculares comunes de secundaria (como el de Chile, España o Latinoamérica). Esta estructura cubre los pilares esenciales: **Cinemática, Dinámica, Energía y Ondas**.
+
+Aquí tienes una propuesta detallada para un semestre (aproximadamente 16-18 semanas):
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Huircapan  
+**Objetivo General:** Comprender los principios fundamentales que rigen el movimiento, las fuerzas y la energía, aplicándolos a situaciones cotidianas mediante el método científico.
+
+#### 📅 Módulo 1: Introducción y Cinemática (Semanas 1-4)
+*El estudio del movimiento sin considerar sus causas.*
+
+*   **Semana 1: El Método Científico y Magnitudes Físicas**
+    *   Introducción a la física: ¿Qué estudia?
+    *   Magnitudes escalares vs. vectoriales.
+    *   Sistema Internacional de Unidades (SI) y notación científica.
+    *   Errores experimentales y cifras significativas.
+*   **Semana 2: Cinemática en 1 Dimensión (MRU)**
+    *   Posición, desplazamiento y distancia.
+    *   Velocidad media e instantánea.
+    *   Gráficas Posición-Tiempo y Velocidad-Tiempo.
+    *   Movimiento Rectilíneo Uniforme (MRU).
+*   **Semana 3: Cinemática en 1 Dimensión (MRUA)**
+    *   Aceleración: concepto y cálculo.
+    *   Movimiento Rectilíneo Uniformemente Acelerado (MRUA).
+    *   Caída libre y lanzamiento vertical (gravedad).
+*   **Semana 4: Cinemática en 2 Dimensiones**
+    *   Vectores: suma, resta y descomposición.
+    *   Movimiento de proyectiles (lanzamiento horizontal e inclinado).
+    *   **Evaluación Parcial 1:** Cinemática.
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-9)
+*El estudio de las causas del movimiento.*
+
+*   **Semana 5: Concepto de Fuerza y Primera Ley de Newton**
+    *   Inercia y sistemas de referencia inerciales.
+    *   Diagramas de Cuerpo Libre (DCL).
+    *   Fuerzas de contacto y a distancia.
+*   **Semana 6: Segunda Ley de Newton**
+    *   Relación Fuerza-Masa-Aceleración ($F=ma$).
+    *   Peso vs. Masa.
+    *   Resolución de problemas en 1D y 2D.
+*   **Semana 7: Tercera Ley de Newton y Fricción**
+    *   Acción y reacción: pares de fuerzas.
+    *   Fuerza de rozamiento estático y cinético.
+    *   Coeficientes de fricción.
+*   **Semana 8: Aplicaciones de las Leyes de Newton**
+    *   Planos inclinados.
+    *   Cuerdas y poleas (sistemas de bloques).
+    *   Movimiento circular uniforme (fuerza centrípeta).
+*   **Semana 9: Gravitación Universal**
+    *   Ley de Gravitación de Newton.
+    *   Campo gravitatorio y aceleración de la gravedad.
+    *   Satélites y órbitas (conceptual).
+    *   **Evaluación Parcial 2:** Dinámica.
+
+#### 📅 Módulo 3: Trabajo, Energía y Potencia (Semanas 10-13)
+*El enfoque energético para resolver problemas.*
+
+*   **Semana 10: Trabajo y Energía Cinética**
+    *   Definición de trabajo mecánico.
+    *   Teorema Trabajo-Energía.
+    *   Energía cinética.
+*   **Semana 11: Energía Potencial y Conservación de la Energía**
+    *   Energía potencial gravitatoria y elástica.
+    *   Principio de Conservación de la Energía Mecánica.
+    *   Sistemas conservativos vs. no conservativos (rozamiento).
+*   **Semana 12: Potencia y Eficiencia**
+    *   Definición de potencia.
+    *   Relación entre trabajo, energía y potencia.
+    *   Aplicaciones cotidianas (motores, electricidad básica).
+*   **Semana 13: Repaso Integrador y Laboratorio**
+    *   Resolución de problemas complejos combinando dinámica y energía.
+    *   Práctica de laboratorio: Verificación de la conservación de energía (péndulo o resorte).
+
+#### 📅 Módulo 4: Ondas, Sonido y Termodinámica Básica (Semanas 14-16)
+*Fenómenos ondulatorios y térmicos.*
+
+*   **Semana 14: Ondas Mecánicas**
+    *   Tipos de ondas (transversales y longitudinales).
+    *   Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+    *   Velocidad de propagación.
+*   **Semana 15: El Sonido**
+    *   Naturaleza del sonido.
+    *   Velocidad del sonido en diferentes medios.
+    *   Intensidad y nivel sonoro (decibelios).
+    *   Efecto Doppler (conceptual).
+*   **Semana 16: Termodinámica Básica (Opcional según tiempo)**
+    *   Temperatura y calor.
+    *   Escalas termométricas.
+    *   Calor específico y cambios de estado.
+    *   **Evaluación Final Semestral.**
+
+---
+
+### 💡 Sugerencias Pedagógicas para el Profesor Byron
+
+1.  **Enfoque Experimental:**
+    *   Intenta incluir al menos **2-3 prácticas de laboratorio** por módulo. Ejemplos:
+        *   *Cinemática:* Uso de sensores de movimiento o videoanálisis (apps como Phyphox o Tracker).
+        *   *Dinámica:* Carritos de aire o planos inclinados con dinamómetros.
+        *   *Energía:* Péndulos o resortes con masas.
+
+2.  **Evaluación Formativa:**
+    *   No te limites a exámenes escritos. Incluye:
+        *   Resolución de problemas en pizarra.
+        *   Proyectos pequeños (ej: "Diseña un paracaídas que caiga lo más lento posible").
+        *   Cuadernos de laboratorio.
+
+3.  **Recursos Digitales:**
+    *   Usa simulaciones interactivas como **PhET Interactive Simulations** (Universidad de Colorado) para visualizar conceptos abstractos como vectores, fuerzas o ondas.
+
+4.  **Adaptación al Nivel:**
+    *   Si es **1° o 2° medio**: Enfócate más en la comprensión conceptual y cálculos algebraicos simples.
+    *   Si es **3° o 4° medio**: Introduce cálculo básico (derivadas/integrales) si el currículo lo permite, o profundiza en problemas de mayor complejidad y análisis dimensional.
+
+### 📝 ¿Necesitas ajustar algo?
+Para personalizar aún más esta pauta, dime:
+1.  ¿Qué año de secundaria es?
+2.  ¿Tienen acceso a laboratorio o es solo teórico?
+3.  ¿Hay algún tema específico que quieras priorizar (ej: física moderna, electricidad)?
+
+¡Éxito con tu curso, Byron! Si necesitas actividades específicas o rúbricas de evaluación para algún módulo, no dudes en pedirlo.
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Carilao
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa, ya que te permitirá estructurar el tiempo, asegurar la cobertura de los temas clave y mantener a tus estudiantes motivados.
+
+Dado que no especificaste el grado exacto (1°, 2°, 3° o 4° de secundaria) ni el enfoque específico (general, pre-universitario, etc.), he diseñado una **pauta modular y equilibrada** basada en los estándares curriculares más comunes para la educación secundaria. Esta propuesta asume un semestre de aproximadamente **16 a 18 semanas** (incluyendo evaluaciones y repaso).
+
+Puedes adaptar la profundidad de cada tema según el nivel de tus alumnos.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Secundaria)
+**Profesor:** Byron Carilao  
+**Duración estimada:** 16-18 semanas  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+#### 🎯 Objetivos Generales del Semestre
+1. Comprender las leyes fundamentales que gobiernan el movimiento y las fuerzas.
+2. Desarrollar habilidades de resolución de problemas mediante modelado matemático.
+3. Fomentar el pensamiento crítico y la aplicación de la física en contextos cotidianos.
+4. Practicar el método científico mediante experimentos sencillos.
+
+---
+
+### 📅 Distribución Temática por Unidades
+
+#### **Unidad 1: Fundamentos y Cinemática (Semanas 1-4)**
+*Objetivo: Introducir el lenguaje de la física y describir el movimiento sin considerar sus causas.*
+
+*   **Semana 1: Introducción a la Física y Magnitudes**
+    *   ¿Qué es la física? Ramas de la física.
+    *   Magnitudes físicas: escalares vs. vectoriales.
+    *   Sistema Internacional de Unidades (SI) y prefijos.
+    *   Notación científica y cifras significativas.
+    *   *Actividad práctica:* Medición de objetos del aula con diferentes instrumentos y análisis de error.
+*   **Semana 2: Cinemática en 1 Dimensión (Movimiento Rectilíneo)**
+    *   Posición, desplazamiento y distancia.
+    *   Velocidad media e instantánea.
+    *   Aceleración.
+    *   Gráficas: Posición-tiempo, Velocidad-tiempo.
+*   **Semana 3: Movimiento Rectilíneo Uniforme (MRU) y Uniformemente Acelerado (MRUA)**
+    *   Ecuaciones cinemáticas para MRU.
+    *   Ecuaciones cinemáticas para MRUA.
+    *   Caída libre y lanzamiento vertical (gravedad).
+*   **Semana 4: Evaluación Unidad 1 y Repaso**
+    *   Resolución de problemas integradores.
+    *   Examen escrito o práctico de la Unidad 1.
+
+#### **Unidad 2: Dinámica y Leyes de Newton (Semanas 5-8)**
+*Objetivo: Explicar las causas del movimiento y las interacciones entre cuerpos.*
+
+*   **Semana 5: Concepto de Fuerza y Primera Ley de Newton**
+    *   Inercia y masa.
+    *   Diagramas de cuerpo libre (DCL).
+    *   Fuerzas comunes: peso, normal, tensión, fricción.
+*   **Semana 6: Segunda y Tercera Ley de Newton**
+    *   Relación fuerza-masa-aceleración ($F=ma$).
+    *   Acción y reacción.
+    *   Aplicación de las leyes en sistemas de una y dos masas.
+*   **Semana 7: Fricción y Movimiento en Planos Inclinados**
+    *   Fricción estática y cinética.
+    *   Coeficientes de fricción.
+    *   Problemas con planos inclinados y cuerdas/poleas simples.
+*   **Semana 8: Evaluación Unidad 2 y Repaso**
+    *   Laboratorio: Verificación de la Segunda Ley de Newton (carrito de aire o plano inclinado).
+    *   Examen escrito de la Unidad 2.
+
+#### **Unidad 3: Trabajo, Energía y Potencia (Semanas 9-11)**
+*Objetivo: Analizar el movimiento desde la perspectiva de la energía y su conservación.*
+
+*   **Semana 9: Trabajo y Energía Cinética**
+    *   Definición de trabajo mecánico.
+    *   Teorema trabajo-energía.
+    *   Energía cinética.
+*   **Semana 10: Energía Potencial y Conservación de la Energía**
+    *   Energía potencial gravitatoria y elástica.
+    *   Principio de conservación de la energía mecánica.
+    *   Sistemas conservativos vs. no conservativos (trabajo de la fricción).
+*   **Semana 11: Potencia y Eficiencia**
+    *   Definición de potencia.
+    *   Aplicaciones cotidianas (motores, escaleras mecánicas).
+    *   *Actividad práctica:* Cálculo de la potencia desarrollada al subir escaleras.
+
+#### **Unidad 4: Ondas, Sonido y Luz (Semanas 12-15)**
+*Objetivo: Introducir fenómenos ondulatorios y ópticos básicos.*
+
+*   **Semana 12: Ondas Mecánicas**
+    *   Tipos de ondas: transversales y longitudinales.
+    *   Parámetros: amplitud, longitud de onda, frecuencia, periodo, velocidad.
+    *   Ecuación fundamental de la onda.
+*   **Semana 13: El Sonido**
+    *   Propagación del sonido.
+    *   Velocidad del sonido en diferentes medios.
+    *   Intensidad y nivel sonoro (decibelios).
+    *   Efecto Doppler (conceptual).
+*   **Semana 14: Óptica Geométrica Básica**
+    *   Reflexión y refracción de la luz.
+    *   Ley de Snell.
+    *   Espejos planos y esféricos (conceptos básicos).
+*   **Semana 15: Repaso General y Proyecto Final**
+    *   Integración de conceptos de todo el semestre.
+    *   Presentación de proyectos grupales (ej: diseño de un paracaídas, análisis de un choque de autos, etc.).
+
+#### **Semana 16-18: Evaluación Final y Cierre**
+*   **Semana 16:** Examen Final Semestral.
+*   **Semana 17:** Devolución de exámenes, retroalimentación y resolución de dudas.
+*   **Semana 18:** Cierre del curso, evaluación de satisfacción y recomendaciones para el próximo semestre.
+
+---
+
+### 🛠️ Estrategias Didácticas Sugeridas para Byron
+
+1.  **Aprendizaje Basado en Problemas (ABP):**
+    *   En lugar de solo dar fórmulas, presenta situaciones reales (ej: "¿Por qué los autos tienen cinturones de seguridad?" para introducir inercia).
+2.  **Laboratorios Virtuales o Físicos:**
+    *   Si no hay laboratorio, usa simulaciones de **PhET Interactive Simulations** (gratuitas y excelentes) para cinemática, fuerzas y ondas.
+3.  **Uso de Tecnología:**
+    *   Pide a los estudiantes que graben videos de movimientos (ej: una pelota cayendo) y los analicen con apps como *VideoAnalysis* o *Tracker*.
+4.  **Evaluación Continua:**
+    *   No dependas solo de los exámenes finales. Incluye:
+        *   Cuadernos de trabajo (20%)
+        *   Participación y laboratorios (20%)
+        *   Exámenes parciales (30%)
+        *   Proyecto final o examen final (30%)
+
+---
+
+### 📝 Recomendaciones Adicionales
+
+*   **Adaptación al Nivel:**
+    *   Si es **1° o 2° de secundaria**: Enfócate más en la comprensión conceptual, menos en cálculos complejos. Usa muchas analogías.
+    *   Si es **3° o 4° de secundaria**: Profundiza en la resolución de problemas matemáticos, vectores y preparación para exámenes de admisión universitaria.
+*   **Recursos Visuales:**
+    *   Usa diagramas claros, animaciones y ejemplos visuales en cada clase. La física es muy visual.
+*   **Conexión con la Vida Real:**
+    *   Relaciona cada tema con deportes, tecnología, naturaleza o ingeniería. Esto aumenta la motivación.
+
+---
+
+¿Te gustaría que ajuste esta pauta para un grado específico (ej. 3° de secundaria) o que profundice en algún tema en particular? También puedo ayudarte a diseñar rúbricas de evaluación o actividades específicas para alguna unidad. ¡Éxito en tu curso, Byron! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Lienlaf
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente manera de estructurar el aprendizaje y asegurar que los estudiantes cubran los objetivos clave.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, experimental o aplicado), he diseñado una **pauta estándar y equilibrada** para un curso de **Física General de Secundaria (Nivel Intermedio)**. Esta pauta asume que el semestre tiene aproximadamente **16 a 18 semanas** (incluyendo evaluaciones y repaso).
+
+Puedes adaptar los temas según el currículo oficial de tu país (por ejemplo, el Mineduc en Chile, SEP en México, etc.).
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Lienlaf  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la mecánica clásica, energía y ondas, desarrollando habilidades de modelado matemático y pensamiento crítico.
+
+---
+
+#### 📅 Bloque 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Descripción del movimiento sin considerar sus causas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|-----------------------|
+| 1 | Introducción a la Física y Magnitudes | - Método científico<br>- Magnitudes escalares y vectoriales<br>- Sistema Internacional (SI) y notación científica<br>- Errores y cifras significativas | Taller de medición en el laboratorio; ejercicios de conversión de unidades. |
+| 2 | Cinemática en 1D (MRU) | - Posición, desplazamiento y distancia<br>- Velocidad media e instantánea<br>- Gráficas posición-tiempo y velocidad-tiempo | Análisis de gráficas; simulación con PhET o videoanálisis (Tracker). |
+| 3 | Cinemática en 1D (MRUA) | - Aceleración<br>- Ecuaciones del movimiento uniformemente acelerado<br>- Caída libre y gravedad | Experimento de caída libre con cronómetro; resolución de problemas. |
+| 4 | **Evaluación Parcial 1** | Repaso de Cinemática 1D | Prueba escrita + resolución de problemas en grupo. |
+
+---
+
+#### 📅 Bloque 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Causas del movimiento y fuerzas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|-----------------------|
+| 5 | Fuerzas y Diagramas de Cuerpo Libre | - Tipos de fuerzas (gravedad, normal, fricción, tensión)<br>- Construcción de diagramas de cuerpo libre (DCL) | Taller práctico: identificar fuerzas en objetos cotidianos. |
+| 6 | Leyes de Newton | - Primera Ley (Inercia)<br>- Segunda Ley (F=ma)<br>- Tercera Ley (Acción-Reacción) | Demostraciones en clase; experimentos con dinamómetros. |
+| 7 | Aplicaciones de las Leyes de Newton | - Problemas con fricción estática y cinética<br>- Movimiento en planos inclinados<br>- Sistemas de dos masas (poleas) | Resolución de problemas complejos; trabajo en parejas. |
+| 8 | **Evaluación Parcial 2** | Repaso de Dinámica | Prueba escrita con énfasis en DCL y aplicación de F=ma. |
+
+---
+
+#### 📅 Bloque 3: Trabajo, Energía y Conservación (Semanas 9-11)
+*Enfoque: Conceptos energéticos y su conservación.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|-----------------------|
+| 9 | Trabajo y Potencia | - Definición de trabajo mecánico<br>- Potencia y eficiencia<br>- Trabajo realizado por fuerzas variables (introducción) | Cálculo de trabajo en situaciones reales (subir escaleras, empujar cajas). |
+| 10 | Energía Cinética y Potencial | - Teorema trabajo-energía<br>- Energía potencial gravitatoria y elástica<br>- Energía mecánica total | Experimento con resortes y masas; análisis de péndulos. |
+| 11 | Conservación de la Energía | - Sistemas conservativos vs. no conservativos<br>- Pérdidas por fricción<br>- Aplicaciones: montañas rusas, saltos de altura | Proyecto pequeño: diseñar una pista para una canica que conserve energía. |
+
+---
+
+#### 📅 Bloque 4: Momento Lineal y Colisiones (Semana 12)
+*Enfoque: Interacciones entre cuerpos.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|-----------------------|
+| 12 | Momento Lineal y Colisiones | - Impulso y momento lineal<br>- Conservación del momento<br>- Colisiones elásticas e inelásticas | Simulación de colisiones con aire track o videoanálisis; problemas de seguridad vial. |
+
+---
+
+#### 📅 Bloque 5: Ondas y Sonido (Semanas 13-15)
+*Enfoque: Fenómenos ondulatorios básicos.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|-----------------------|
+| 13 | Propiedades de las Ondas | - Ondas mecánicas vs. electromagnéticas<br>- Amplitud, longitud de onda, frecuencia, periodo<br>- Velocidad de propagación | Experimento con cuerdas y resortes; medición de frecuencia. |
+| 14 | El Sonido | - Naturaleza del sonido<br>- Velocidad del sonido en diferentes medios<br>- Efecto Doppler (conceptual) | Medición de la velocidad del sonido con app de teléfono; análisis de ecos. |
+| 15 | Óptica Geométrica Básica (Opcional/Introducción) | - Reflexión y refracción<br>- Ley de Snell<br>- Espejos y lentes simples | Experimento con prismas y lentes; trazado de rayos. |
+
+---
+
+#### 📅 Bloque 6: Cierre y Evaluación Final (Semanas 16-18)
+
+| Semana | Tema Principal | Actividades Sugeridas |
+|--------|----------------|-----------------------|
+| 16 | Repaso Integrador | - Resolución de problemas mixtos<br>- Dudas y aclaraciones<br>- Conexión entre bloques (ej. energía y cinemática) |
+| 17 | **Evaluación Final Semestral** | Prueba escrita que cubra todos los bloques. |
+| 18 | Proyecto Final / Cierre | - Presentación de proyectos grupales (si aplica)<br>- Retroalimentación del curso<br>- Entrega de notas |
+
+---
+
+### 💡 Recomendaciones para el Profesor Byron:
+
+1. **Enfoque Experimental:** Intenta incluir al menos un experimento práctico por bloque. La física se aprende mejor haciendo.
+2. **Uso de Tecnología:** Herramientas como **PhET Simulations**, **Tracker** (para análisis de video) o **GeoGebra** pueden hacer los conceptos más tangibles.
+3. **Evaluación Formativa:** No te limites a las pruebas parciales. Incluye quizzes cortos, participación en clase y pequeños informes de laboratorio.
+4. **Adaptación al Nivel:**
+   - Si es **1° o 2° medio**: Enfócate más en la comprensión conceptual y menos en cálculos complejos.
+   - Si es **3° o 4° medio**: Profundiza en el modelado matemático, vectores y problemas de mayor complejidad.
+5. **Conexiones Interdisciplinarias:** Relaciona la física con matemáticas (trigonometría, funciones) y con la vida cotidiana (deportes, tecnología, medio ambiente).
+
+¿Te gustaría que ajuste esta pauta para un nivel específico o que profundice en algún tema en particular? ¡Quedo atento! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Quilapan
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa, ya que te permitirá estructurar el tiempo, asegurar la cobertura de los objetivos de aprendizaje y mantener el interés de tus estudiantes.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, experimental o aplicado), he diseñado una **pauta modular y flexible** basada en los estándares curriculares comunes de secundaria (enfocada en 2° o 3° medio, que suelen ser los años centrales de física). Puedes adaptar la profundidad según tu grupo.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (18-20 Semanas)
+
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, ondas y electricidad, desarrollando habilidades de modelización, experimentación y resolución de problemas.
+
+#### 📅 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+- **Semana 1: Introducción a la Física y Magnitudes**
+  - El método científico.
+  - Magnitudes escalares y vectoriales.
+  - Sistema Internacional (SI) y notación científica.
+  - Errores y cifras significativas.
+- **Semana 2: Cinemática en 1D (Movimiento Rectilíneo)**
+  - Posición, desplazamiento, velocidad y aceleración.
+  - MRU (Movimiento Rectilíneo Uniforme).
+  - MRUA (Movimiento Rectilíneo Uniformemente Acelerado).
+  - Gráficas posición-tiempo, velocidad-tiempo.
+- **Semana 3: Caída Libre y Movimiento en 2D**
+  - Gravedad y caída libre (sin resistencia del aire).
+  - Tiro parabólico: composición de movimientos.
+  - Aplicaciones prácticas (deportes, proyectiles).
+- **Semana 4: Evaluación Parcial 1 + Laboratorio**
+  - Evaluación escrita.
+  - **Lab:** Medición de la aceleración de la gravedad con un péndulo o caída libre.
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+- **Semana 5: Fuerza y Primera Ley de Newton**
+  - Concepto de fuerza.
+  - Inercia y sistemas de referencia inerciales.
+  - Diagramas de cuerpo libre (DCL).
+- **Semana 6: Segunda y Tercera Ley de Newton**
+  - Relación F = m·a.
+  - Acción y reacción.
+  - Resolución de problemas con DCL en 1D y 2D.
+- **Semana 7: Fuerzas Específicas**
+  - Fuerza de rozamiento (estático y cinético).
+  - Tensión en cuerdas.
+  - Movimiento circular uniforme (MCU): velocidad angular, aceleración centrípeta.
+- **Semana 8: Evaluación Parcial 2 + Laboratorio**
+  - Evaluación escrita.
+  - **Lab:** Verificación de la Segunda Ley de Newton (plano inclinado o carrito con polea).
+
+#### 📅 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-12)
+*Enfoque: La energía como herramienta de análisis.*
+
+- **Semana 9: Trabajo y Potencia**
+  - Definición de trabajo mecánico.
+  - Potencia y eficiencia.
+  - Energía cinética y potencial (gravitatoria y elástica).
+- **Semana 10: Principio de Conservación de la Energía**
+  - Sistemas conservativos vs. no conservativos.
+  - Resolución de problemas usando conservación de energía (vs. dinámica).
+- **Semana 11: Impulso y Cantidad de Movimiento**
+  - Teorema del impulso.
+  - Conservación de la cantidad de movimiento.
+  - Colisiones elásticas e inelásticas.
+- **Semana 12: Evaluación Parcial 3 + Laboratorio**
+  - Evaluación escrita.
+  - **Lab:** Conservación de la energía en un resorte o colisiones en pista de aire.
+
+#### 📅 Módulo 4: Ondas, Sonido y Luz (Semanas 13-16)
+*Enfoque: Fenómenos ondulatorios.*
+
+- **Semana 13: Propiedades de las Ondas**
+  - Ondas mecánicas vs. electromagnéticas.
+  - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+  - Velocidad de propagación.
+- **Semana 14: Sonido**
+  - Naturaleza del sonido.
+  - Intensidad, tono y timbre.
+  - Efecto Doppler (conceptual).
+- **Semana 15: Luz y Óptica Geométrica**
+  - Reflexión y refracción.
+  - Ley de Snell.
+  - Espejos y lentes (formación de imágenes).
+- **Semana 16: Evaluación Parcial 4 + Laboratorio**
+  - Evaluación escrita.
+  - **Lab:** Medición del índice de refracción o estudio de ondas en una cuerda.
+
+#### 📅 Módulo 5: Electricidad Básica (Semanas 17-18)
+*Enfoque: Introducción a la electricidad estática y circuitos.*
+
+- **Semana 17: Electricidad Estática y Corriente**
+  - Carga eléctrica, ley de Coulomb.
+  - Campo eléctrico (conceptual).
+  - Diferencia de potencial (voltaje) y corriente eléctrica.
+- **Semana 18: Circuitos Eléctricos Simples**
+  - Ley de Ohm.
+  - Resistencia y resistividad.
+  - Circuitos en serie y paralelo.
+  - **Proyecto Final o Evaluación Integradora:** Diseño de un circuito simple o presentación de un tema investigado.
+
+---
+
+### 💡 Recomendaciones para Byron
+
+1. **Adaptación al Nivel:**
+   - Si es **1° Medio**: Enfócate más en la cinemática y dinámica básica, con menos énfasis en matemáticas avanzadas.
+   - Si es **4° Medio**: Puedes profundizar en termodinámica, electromagnetismo avanzado o física moderna, y reducir el tiempo en cinemática.
+
+2. **Enfoque Experimental:**
+   - Intenta que cada módulo tenga al menos un laboratorio o actividad práctica. La física se aprende mejor haciendo.
+   - Usa materiales de bajo costo (botellas, pelotas, hilos, baterías, LEDs) si el laboratorio está limitado.
+
+3. **Evaluación Formativa:**
+   - No solo evalúes con pruebas escritas. Incluye:
+     - Resolución de problemas en clase.
+     - Informes de laboratorio.
+     - Proyectos creativos (ej: construir un cohete de agua, un circuito con materiales reciclados).
+
+4. **Recursos Digitales:**
+   - Usa simulaciones de **PhET** (Universidad de Colorado) para visualizar conceptos abstractos (como campos eléctricos o ondas).
+   - Plataformas como **Khan Academy** o **YouTube** (canales como *Física con Byron* si quieres crear tu propio canal, o *Andrés Cruz*, *Física desde cero*) pueden ser útiles para reforzar.
+
+5. **Flexibilidad:**
+   - Deja 1-2 semanas de "colchón" para repaso o temas que requieran más tiempo.
+
+¿Te gustaría que profundice en algún módulo específico o que ajuste la pauta para un nivel en particular (ej. 1° medio o 4° medio)? ¡Estoy aquí para ayudarte! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Curinao
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa, ya que te permitirá estructurar el tiempo, asegurar la cobertura de los temas clave y mantener a tus estudiantes motivados.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico o más experimental), he diseñado una **pauta flexible y equilibrada** basada en los estándares curriculares comunes de secundaria (enfocada en **1° o 2° Medio**, que suelen cubrir Cinemática, Dinámica y Energía). Si tu curso es de nivel superior (3° o 4° medio), puedo ajustarla para incluir Termodinámica, Ondas, Electricidad y Magnetismo.
+
+Aquí tienes una propuesta estructurada para un semestre de aproximadamente **16-18 semanas**:
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Nivel Secundario)
+**Profesor:** Byron Curinao  
+**Objetivo General:** Comprender los principios fundamentales del movimiento, las fuerzas y la energía, aplicándolos a situaciones cotidianas mediante el método científico.
+
+#### 📅 Bloque 1: Introducción y Cinemática (Semanas 1-5)
+*Enfoque: Cómo se mueven los objetos (sin importar por qué).*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 1 | **Introducción a la Física** | Método científico, magnitudes físicas, unidades SI, notación científica, errores y cifras significativas. | Taller de medición en el aula (longitud, masa, tiempo). |
+| 2 | **Cinemática 1D: MRU** | Posición, desplazamiento, velocidad media e instantánea. Gráficas posición-tiempo y velocidad-tiempo. | Análisis de video de un objeto en movimiento uniforme. |
+| 3 | **Cinemática 1D: MRUA** | Aceleración. Ecuaciones del movimiento uniformemente acelerado. Caída libre. | Experimento con plano inclinado o caída de pelotas. |
+| 4 | **Cinemática 2D: Movimiento Parabólico** | Composición de movimientos. Lanzamiento horizontal y oblicuo. Alcance y altura máxima. | Simulación con PhET o lanzamiento de proyectiles en el patio. |
+| 5 | **Evaluación Parcial 1** | Repaso y prueba escrita + resolución de problemas prácticos. | **Prueba Semestral 1** |
+
+#### 📅 Bloque 2: Dinámica y Leyes de Newton (Semanas 6-10)
+*Enfoque: Por qué se mueven los objetos (fuerzas).*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 6 | **Concepto de Fuerza** | Tipos de fuerzas (contacto y campo). Diagramas de cuerpo libre (DCL). Suma de fuerzas. | Taller de identificación de fuerzas en objetos cotidianos. |
+| 7 | **Primera Ley de Newton** | Inercia. Sistemas de referencia inerciales. Equilibrio estático y dinámico. | Demostración de inercia (moneda y vaso, huevo y vaso). |
+| 8 | **Segunda Ley de Newton** | $F = m \cdot a$. Relación fuerza-masa-aceleración. Peso vs. Masa. | Experimento con carrito de dinamómetro y masas variables. |
+| 9 | **Tercera Ley de Newton** | Acción y reacción. Pares de fuerzas. Aplicaciones en la vida real (caminar, nadar, cohetes). | Análisis de casos: ¿Por qué no se anulan las fuerzas de acción-reacción? |
+| 10 | **Fuerza de Fricción y Tensión** | Fricción estática y cinética. Coeficiente de fricción. Problemas con cuerdas y poleas simples. | Medición del coeficiente de fricción entre diferentes superficies. |
+
+#### 📅 Bloque 3: Trabajo, Energía y Potencia (Semanas 11-15)
+*Enfoque: La capacidad de realizar cambios y su conservación.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 11 | **Trabajo Mecánico** | Definición de trabajo ($W = F \cdot d \cdot \cos\theta$). Trabajo positivo, negativo y nulo. | Cálculo de trabajo en situaciones cotidianas (empujar, levantar). |
+| 12 | **Energía Cinética y Potencial** | Energía cinética ($Ec$). Energía potencial gravitatoria ($Ep$). Energía potencial elástica. | Comparación de energías en diferentes alturas y velocidades. |
+| 13 | **Teorema Trabajo-Energía** | Relación entre trabajo neto y cambio de energía cinética. Aplicaciones. | Resolución de problemas integradores. |
+| 14 | **Conservación de la Energía** | Sistemas conservativos y no conservativos. Pérdidas por fricción. Transformaciones energéticas. | Experimento con péndulo o montaña rusa de juguete. |
+| 15 | **Potencia y Eficiencia** | Definición de potencia ($P = W/t$). Eficiencia energética. Impacto ambiental. | Análisis de etiquetas energéticas de electrodomésticos. |
+
+#### 📅 Cierre del Semestre (Semana 16-18)
+| Semana | Actividad | Detalle |
+| :--- | :--- | :--- |
+| 16 | **Proyecto Integrador** | Los estudiantes diseñan un experimento o maqueta que aplique conceptos de cinemática, dinámica y energía (ej: carrito de agua, paracaídas, rampa). |
+| 17 | **Presentación de Proyectos** | Exposición oral y defensa de resultados. Retroalimentación entre pares. |
+| 18 | **Evaluación Final Semestral** | Prueba escrita que integre todos los bloques. |
+
+---
+
+### 💡 Recomendaciones para el Profesor Byron:
+
+1.  **Enfoque Experimental:** La física se aprende mejor haciendo. Intenta incluir al menos **una actividad práctica por semana**, aunque sea sencilla (con materiales de bajo costo).
+2.  **Uso de Tecnología:** Incorpora simulaciones interactivas (como **PhET Interactive Simulations**) para visualizar conceptos abstractos como vectores o conservación de energía.
+3.  **Evaluación Formativa:** No te limites a las pruebas. Usa rúbricas para los proyectos, diarios de laboratorio y participación en clase.
+4.  **Conexión con la Realidad:** Relaciona cada tema con ejemplos cotidianos (deportes, transporte, tecnología) para aumentar la motivación.
+5.  **Adaptación:** Si tus estudiantes tienen dificultades con matemáticas, dedica tiempo extra a repasar álgebra básica y trigonometría (seno, coseno, tangente) al inicio.
+
+---
+
+### ❓ ¿Necesitas ajustes?
+Para personalizar aún más esta pauta, por favor indícame:
+1.  **¿Qué curso es?** (1°, 2°, 3° o 4° medio).
+2.  **¿Hay algún tema específico que debas priorizar?** (Ej: si es 3° medio, quizás necesites Termodinámica y Ondas).
+3.  **¿Cuántas horas semanales tienes con los estudiantes?**
+
+¡Quedo atento para ayudarte a refinarla! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Pitriqueo
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la pauta debe ser **estructurada, progresiva y alineada con los objetivos de aprendizaje** de la educación secundaria.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio), he diseñado una **pauta base flexible** que cubre los pilares fundamentales de la física clásica, adaptable según la profundidad requerida. Esta propuesta está dividida en **4 unidades temáticas** distribuidas en un semestre típico de 16-18 semanas.
+
+---
+
+### 📚 Pauta de Contenidos: Física Secundaria (Semestral)
+**Docente:** Byron Pitriqueo  
+**Duración estimada:** 16-18 semanas  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+#### 🎯 Objetivos Generales del Semestre
+1. Comprender las leyes fundamentales que gobiernan el movimiento y las fuerzas.
+2. Desarrollar habilidades de modelado matemático aplicado a fenómenos físicos.
+3. Fomentar el pensamiento crítico mediante la resolución de problemas y la experimentación.
+4. Valorar la importancia de la física en la tecnología y la vida cotidiana.
+
+---
+
+### 📅 Distribución Temática por Unidades
+
+#### **Unidad 1: Cinemática – El Estudio del Movimiento**  
+*(Semanas 1-4)*  
+*Objetivo: Describir el movimiento de los cuerpos sin considerar sus causas.*
+
+- **1.1. Magnitudes físicas y unidades:** Sistema Internacional (SI), notación científica, cifras significativas.
+- **1.2. Posición, desplazamiento y distancia:** Referencia y sistemas de coordenadas.
+- **1.3. Velocidad y rapidez:** Media e instantánea. Gráficas posición-tiempo.
+- **1.4. Aceleración:** Concepto y cálculo. Gráficas velocidad-tiempo.
+- **1.5. Movimiento Rectilíneo Uniforme (MRU) y Uniformemente Acelerado (MRUA):** Ecuaciones cinemáticas básicas.
+- **1.6. Caída libre y tiro vertical:** Aceleración de la gravedad (*g*).
+- **🔬 Laboratorio/Actividad:** Análisis de video de un objeto en caída libre o uso de sensores de movimiento.
+
+#### **Unidad 2: Dinámica – Las Causas del Movimiento**  
+*(Semanas 5-8)*  
+*Objetivo: Explicar por qué los cuerpos se mueven mediante las leyes de Newton.*
+
+- **2.1. Concepto de fuerza:** Tipos de fuerzas (contacto y campo). Diagramas de cuerpo libre.
+- **2.2. Primera Ley de Newton:** Inercia y sistemas de referencia inerciales.
+- **2.3. Segunda Ley de Newton:** Relación F=ma. Aplicaciones en planos horizontales e inclinados.
+- **2.4. Tercera Ley de Newton:** Acción y reacción.
+- **2.5. Fuerza de fricción:** Estática y cinética. Coeficientes de fricción.
+- **2.6. Peso vs. Masa:** Diferencias conceptuales y cálculo.
+- **🔬 Laboratorio/Actividad:** Experimento con carrito de aire o plano inclinado para verificar F=ma.
+
+#### **Unidad 3: Trabajo, Energía y Potencia**  
+*(Semanas 9-12)*  
+*Objetivo: Analizar el movimiento desde la perspectiva de la energía.*
+
+- **3.1. Trabajo mecánico:** Definición y cálculo (W = F·d·cosθ).
+- **3.2. Energía cinética y potencial:** Gravitatoria y elástica.
+- **3.3. Teorema Trabajo-Energía:** Relación entre trabajo neto y cambio de energía cinética.
+- **3.4. Conservación de la energía mecánica:** Sistemas conservativos y no conservativos (fricción).
+- **3.5. Potencia:** Definición y unidades (Watt).
+- **🔬 Laboratorio/Actividad:** Análisis de conservación de energía en un péndulo o resorte.
+
+#### **Unidad 4: Ondas, Sonido y Luz (Introducción)**  
+*(Semanas 13-16)*  
+*Objetivo: Comprender fenómenos ondulatorios y ópticos básicos.*
+
+- **4.1. Concepto de onda:** Transversal vs. longitudinal. Parámetros (amplitud, longitud de onda, frecuencia, periodo).
+- **4.2. Velocidad de propagación:** v = λ·f.
+- **4.3. El sonido:** Naturaleza mecánica, velocidad en diferentes medios, efecto Doppler (conceptual).
+- **4.4. La luz:** Naturaleza electromagnética. Reflexión y refracción básica.
+- **4.5. Espectro electromagnético:** Clasificación y aplicaciones.
+- **🔬 Laboratorio/Actividad:** Experimentos con cuerdas vibrantes o lentes simples.
+
+---
+
+### 📝 Evaluación Sugerida
+
+| Tipo de Evaluación | Peso (%) | Descripción |
+|--------------------|----------|-------------|
+| **Evaluaciones Parciales** | 40% | Dos pruebas escritas (una al final de la Unidad 2 y otra al final de la Unidad 3). |
+| **Laboratorios/Proyectos** | 25% | Informes de prácticas de laboratorio o proyecto integrador (ej: diseño de un paracaídas, análisis de un video). |
+| **Trabajos en Clase/Tareas** | 15% | Resolución de problemas, cuaderno de ejercicios, participación. |
+| **Evaluación Final** | 20% | Prueba integradora del semestre o presentación de proyecto final. |
+
+---
+
+### 💡 Recomendaciones para el Docente (Byron)
+
+1. **Contextualización:** Relaciona cada tema con ejemplos cotidianos (ej: frenado de autos para fricción, deportes para cinemática).
+2. **Uso de Tecnología:** Incorpora simulaciones interactivas (como PhET) para visualizar conceptos abstractos.
+3. **Resolución de Problemas:** Dedica tiempo semanal a la práctica guiada de ejercicios, enfatizando el proceso lógico, no solo el resultado numérico.
+4. **Inclusión:** Adapta los ejemplos y el lenguaje a la diversidad de tu curso. Ofrece apoyo adicional a estudiantes con dificultades en matemáticas básicas.
+
+---
+
+### ✅ Próximos Pasos para Ti, Byron:
+1. **Ajusta el nivel:** Si es 1° medio, profundiza menos en matemáticas avanzadas. Si es 4° medio, puedes incluir vectores más complejos o introducción a termodinámica.
+2. **Define los recursos:** ¿Tienes acceso a laboratorio? ¿Usarás libros de texto específicos?
+3. **Crea la rúbrica:** Detalla los criterios de evaluación para cada laboratorio y prueba.
+
+¿Te gustaría que desarrolle en detalle alguna de las unidades o que adapte esta pauta a un nivel específico (ej: 2° medio)? ¡Estoy aquí para ayudarte! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Rucal
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente manera de estructurar el aprendizaje y asegurar que los estudiantes cubran los objetivos clave.
+
+Dado que no especificaste el nivel exacto (1°, 2°, 3° o 4° de secundaria) ni el enfoque específico (general, con énfasis en matemáticas, o experimental), he diseñado una **pauta estándar y equilibrada** para un curso de **Física General de Secundaria** (aplicable a 3° o 4° año, o como repaso integral en 2°). Esta pauta cubre los pilares fundamentales: Mecánica, Ondas, Electricidad y Termodinámica básica.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Secundaria)
+**Docente:** Byron Rucal  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la física mediante la observación, el razonamiento lógico y la resolución de problemas cuantitativos.
+
+---
+
+#### 📅 Bloque 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+1. **Introducción a la Física y Medición**
+   - El método científico.
+   - Magnitudes físicas (escalares y vectoriales).
+   - Sistema Internacional de Unidades (SI) y prefijos.
+   - Notación científica y cifras significativas.
+   - Errores en la medición.
+
+2. **Cinemática en una dimensión (MRU y MRUA)**
+   - Posición, desplazamiento y distancia.
+   - Velocidad y rapidez.
+   - Aceleración.
+   - Gráficas: Posición vs. Tiempo, Velocidad vs. Tiempo.
+   - Ecuaciones del movimiento rectilíneo uniforme (MRU) y uniformemente acelerado (MRUA).
+   - Caída libre y gravedad.
+
+3. **Cinemática en dos dimensiones**
+   - Suma y resta de vectores (método gráfico y analítico).
+   - Movimiento de proyectiles (trayectoria parabólica).
+   - Movimiento circular uniforme (velocidad angular, aceleración centrípeta).
+
+---
+
+#### 📅 Bloque 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+4. **Leyes de Newton**
+   - Primera Ley (Inercia).
+   - Segunda Ley (F = ma).
+   - Tercera Ley (Acción y reacción).
+   - Diagramas de cuerpo libre.
+
+5. **Fuerzas comunes y aplicaciones**
+   - Fuerza de gravedad y peso.
+   - Fuerza normal.
+   - Fuerza de tensión.
+   - Fuerza de fricción (estática y cinética).
+   - Resolución de problemas con planos inclinados y sistemas de bloques.
+
+6. **Trabajo, Energía y Potencia**
+   - Definición de trabajo mecánico.
+   - Energía cinética y potencial (gravitatoria y elástica).
+   - Principio de conservación de la energía mecánica.
+   - Potencia y eficiencia.
+
+---
+
+#### 📅 Bloque 3: Fluidos y Termodinámica Básica (Semanas 9-11)
+*Enfoque: El comportamiento de la materia en estado fluido y térmico.*
+
+7. **Estática de Fluidos**
+   - Densidad y presión.
+   - Principio de Pascal.
+   - Principio de Arquímedes (flotación).
+
+8. **Termodinámica Básica**
+   - Temperatura y escalas (Celsius, Kelvin, Fahrenheit).
+   - Calor y transferencia de calor (conducción, convección, radiación).
+   - Calor específico y cambios de fase.
+   - Leyes de la termodinámica (concepto introductorio).
+
+---
+
+#### 📅 Bloque 4: Ondas, Sonido y Luz (Semanas 12-14)
+*Enfoque: Fenómenos ondulatorios.*
+
+9. **Ondas Mecánicas**
+   - Tipos de ondas (transversales y longitudinales).
+   - Características: amplitud, longitud de onda, frecuencia, periodo.
+   - Velocidad de propagación.
+   - Reflexión, refracción y difracción.
+
+10. **Sonido**
+    - Producción y propagación del sonido.
+    - Velocidad del sonido en diferentes medios.
+    - Intensidad y nivel sonoro (decibelios).
+    - Efecto Doppler (conceptual).
+
+11. **Luz y Óptica Geométrica**
+    - Naturaleza de la luz.
+    - Leyes de la reflexión y refracción.
+    - Espejos planos y esféricos.
+    - Lentes convergentes y divergentes (formación de imágenes).
+
+---
+
+#### 📅 Bloque 5: Electricidad y Magnetismo Básico (Semanas 15-16)
+*Enfoque: Cargas y circuitos simples.*
+
+12. **Electricidad Estática y Corriente**
+    - Carga eléctrica y ley de Coulomb (conceptual).
+    - Campo eléctrico.
+    - Corriente eléctrica, voltaje y resistencia.
+    - Ley de Ohm.
+    - Circuitos en serie y paralelo.
+    - Potencia eléctrica.
+
+13. **Magnetismo Básico**
+    - Imanes y campos magnéticos.
+    - Electromagnetismo (corriente que genera campo magnético).
+    - Aplicaciones tecnológicas (motores, generadores).
+
+---
+
+#### 📅 Evaluación y Cierre (Semana 17-18)
+- **Repaso general** con resolución de problemas integradores.
+- **Examen final** (teórico-práctico).
+- **Proyecto final opcional:** Diseño de un experimento simple o maqueta que ilustre un concepto físico (ej. circuito eléctrico, péndulo, circuito hidráulico).
+
+---
+
+### 💡 Sugerencias Pedagógicas para Byron:
+
+1. **Enfoque Experimental:** Incluye al menos 1-2 laboratorios o demostraciones prácticas por bloque. Ejemplos:
+   - *Cinemática:* Medir la aceleración de un carrito en un plano inclinado.
+   - *Dinámica:* Verificar la 2ª Ley de Newton con masas y poleas.
+   - *Electricidad:* Armar un circuito simple con pila, cable y bombilla.
+
+2. **Uso de Tecnología:** Utiliza simulaciones interactivas (como PhET de la Universidad de Colorado) para visualizar conceptos abstractos (campos eléctricos, ondas, etc.).
+
+3. **Evaluación Formativa:** No solo evalúes con exámenes. Incluye:
+   - Cuadernos de resolución de problemas.
+   - Participación en clase.
+   - Pequeños proyectos grupales.
+
+4. **Adaptación al Nivel:**
+   - Si es **1° o 2° de secundaria**: Reduce la complejidad matemática (menos vectores, menos álgebra avanzada) y enfócate más en conceptos cualitativos y experimentos.
+   - Si es **3° o 4° de secundaria**: Profundiza en la resolución de problemas cuantitativos y prepara a los estudiantes para la física preuniversitaria.
+
+---
+
+¿Te gustaría que ajuste esta pauta para un nivel específico (ej. 1° año) o que agregue más detalle en algún bloque en particular? ¡Estoy aquí para ayudarte a perfeccionarla!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Colipe
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una tarea fundamental para asegurar que los estudiantes no solo aprendan fórmulas, sino que desarrollen pensamiento científico.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico o más práctico), he diseñado una **pauta estándar y equilibrada** basada en los currículos más comunes de educación secundaria (enfocada en 3° o 4° medio, que suelen cubrir Mecánica y Ondas/Energía). Esta estructura está dividida en **4 unidades temáticas** distribuidas a lo largo de un semestre típico (aprox. 18-20 semanas).
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Colipe  
+**Objetivo General:** Comprender los principios fundamentales del movimiento, la energía y las ondas, aplicándolos a situaciones cotidianas mediante el método científico.
+
+---
+
+#### 📅 Unidad 1: Cinemática y Dinámica (Semanas 1–5)
+*Enfoque: Cómo se mueven los cuerpos y por qué se mueven.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+|--------|----------------|------------------------|-----------------------|
+| 1 | Introducción y Magnitudes Físicas | - Sistema Internacional (SI)<br>- Magnitudes escalares vs. vectoriales<br>- Operaciones con vectores (suma, resta, componentes) | Laboratorio: Medición de longitudes y tiempos con incertidumbre. |
+| 2 | Cinemática: Movimiento Rectilíneo | - Posición, desplazamiento, velocidad y aceleración.<br>- MRU (Movimiento Rectilíneo Uniforme).<br>- MRUA (Movimiento Rectilíneo Uniformemente Acelerado). | Simulaciones PhET: Carreras de coches. |
+| 3 | Caída Libre y Tiro Parabólico | - Gravedad y caída libre.<br>- Composición de movimientos (tiro horizontal y oblicuo). | Experimento: Lanzamiento de proyectiles con cañón de juguete. |
+| 4 | Leyes de Newton | - Primera Ley (Inercia).<br>- Segunda Ley (F = m·a).<br>- Tercera Ley (Acción y Reacción). | Demostración: Huevo en la mesa y carrito de inercia. |
+| 5 | Fuerzas y Diagramas de Cuerpo Libre | - Fuerza de peso, normal, fricción y tensión.<br>- Resolución de problemas con planos inclinados. | Evaluación Parcial 1. |
+
+---
+
+#### 📅 Unidad 2: Trabajo, Energía y Conservación (Semanas 6–10)
+*Enfoque: La energía como concepto unificador.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+|--------|----------------|------------------------|-----------------------|
+| 6 | Trabajo y Potencia | - Definición de trabajo mecánico.<br>- Potencia y eficiencia. | Cálculo de potencia al subir escaleras. |
+| 7 | Energía Cinética y Potencial | - Energía cinética (Ec).<br>- Energía potencial gravitacional (Ep).<br>- Energía potencial elástica. | Laboratorio: Resortes y masas. |
+| 8 | Principio de Conservación de la Energía | - Energía mecánica total.<br>- Sistemas conservativos vs. no conservativos (fricción). | Análisis de montañas rusas (video o simulación). |
+| 9 | Impulso y Cantidad de Movimiento | - Momento lineal (p = m·v).<br>- Impulso y teorema impulso-momento.<br>- Colisiones elásticas e inelásticas. | Experimento: Choques de coches de choques (air track o pista de aire). |
+| 10 | Repaso y Evaluación | - Integración de conceptos de energía y movimiento. | Evaluación Parcial 2. |
+
+---
+
+#### 📅 Unidad 3: Ondas y Sonido (Semanas 11–14)
+*Enfoque: Fenómenos ondulatorios y su percepción.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+|--------|----------------|------------------------|-----------------------|
+| 11 | Propiedades de las Ondas | - Tipos de ondas (mecánicas, electromagnéticas).<br>- Amplitud, longitud de onda, frecuencia, período.<br>- Velocidad de propagación. | Laboratorio: Ondas en una cuerda o tanque de ondas. |
+| 12 | El Sonido | - Naturaleza del sonido (onda longitudinal).<br>- Velocidad del sonido en diferentes medios.<br>- Intensidad y nivel sonoro (decibelios). | Medición de la velocidad del sonido con eco. |
+| 13 | Fenómenos Ondulatorios | - Reflexión, refracción, difracción e interferencia.<br>- Efecto Doppler. | Demostración: Efecto Doppler con sirena móvil. |
+| 14 | Acústica y Música | - Armónicos y resonancia.<br>- Timbre y altura. | Proyecto: Construcción de un instrumento simple. |
+
+---
+
+#### 📅 Unidad 4: Electricidad Básica y Cierre del Curso (Semanas 15–18)
+*Enfoque: Introducción a la electricidad y síntesis final.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+|--------|----------------|------------------------|-----------------------|
+| 15 | Electricidad Estática | - Carga eléctrica y ley de Coulomb.<br>- Campo eléctrico básico. | Experimento: Electroscopio y frotamiento de materiales. |
+| 16 | Circuitos Eléctricos Simples | - Corriente, voltaje y resistencia.<br>- Ley de Ohm (V = I·R).<br>- Circuitos en serie y paralelo. | Laboratorio: Montaje de circuitos con resistencias y LEDs. |
+| 17 | Energía Eléctrica y Seguridad | - Potencia eléctrica (P = V·I).<br>- Consumo energético y factura eléctrica.<br>- Seguridad eléctrica básica. | Cálculo del costo de usar electrodomésticos. |
+| 18 | Evaluación Final y Cierre | - Prueba integradora.<br>- Reflexión sobre el método científico. | Exposición de proyectos finales (opcional). |
+
+---
+
+### 🛠️ Sugerencias Pedagógicas para el Profesor Byron
+
+1. **Enfoque en la Resolución de Problemas:**
+   - Dedica al menos el 30% del tiempo a resolver problemas en clase, no solo teoría. Usa el método: *Entender → Planificar → Ejecutar → Verificar*.
+
+2. **Laboratorios y Experimentos Caseros:**
+   - Si no hay laboratorio disponible, promueve experimentos con materiales cotidianos (pelotas, cronómetros del celular, resortes, baterías).
+
+3. **Evaluación Formativa:**
+   - No evalúes solo con pruebas escritas. Incluye:
+     - Participación en clase.
+     - Informes de laboratorio.
+     - Proyectos creativos (ej. diseñar un paracaídas para entender la resistencia del aire).
+
+4. **Recursos Digitales:**
+   - Usa simulaciones interactivas de **PhET (University of Colorado)** o **GeoGebra** para visualizar conceptos abstractos como campos eléctricos o vectores.
+
+5. **Adaptación al Nivel:**
+   - **Si es 1° o 2° medio:** Simplifica la matemática (menos álgebra compleja, más conceptualización).
+   - **Si es 3° o 4° medio:** Profundiza en el cálculo de vectores, derivadas básicas (si corresponde) y análisis de datos experimentales.
+
+---
+
+### ✅ Próximos Pasos para Ti, Byron:
+1. **Ajusta las semanas:** Verifica cuántas semanas efectivas tienes (descuando feriados y exámenes).
+2. **Define los criterios de evaluación:** ¿Cuánto vale cada prueba? ¿Hay trabajos prácticos?
+3. **Prepara los materiales:** Lista de equipos para laboratorios y guías de estudio.
+
+¿Te gustaría que profundice en alguna unidad específica o que adapte esta pauta a un nivel particular (ej. más básico o más avanzado)? ¡Estoy aquí para ayudarte! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Mulato
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos de secundaria (generalmente enfocados en comprensión conceptual, resolución de problemas básicos y aplicación a la vida real).
+
+A continuación, te presento una **propuesta de pauta de contenidos** para un semestre (aproximadamente 16-18 semanas), dividida por unidades temáticas. Esta propuesta asume un nivel de secundaria media o superior (1° a 4° año, dependiendo del sistema educativo).
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Docente:** Byron Mulato  
+**Duración:** 1 Semestre (16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales de la mecánica, ondas y electricidad, desarrollando habilidades de modelado matemático y pensamiento crítico aplicado a fenómenos físicos cotidianos.
+
+---
+
+#### 📅 Unidad 1: Introducción a la Física y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+1. **Introducción a la Ciencia Física**
+   - El método científico.
+   - Magnitudes físicas: escalares y vectoriales.
+   - Sistema Internacional de Unidades (SI) y notación científica.
+   - Errores y cifras significativas.
+2. **Cinemática en una dimensión (MRU y MRUA)**
+   - Posición, desplazamiento, velocidad y aceleración.
+   - Gráficas posición-tiempo, velocidad-tiempo.
+   - Caída libre y tiro vertical.
+3. **Cinemática en dos dimensiones**
+   - Vectores: suma, resta y componentes.
+   - Tiro parabólico.
+   - Movimiento circular uniforme (conceptual).
+
+✅ **Evaluación Parcial 1:** Examen escrito + Problemas de cinemática.
+
+---
+
+#### 📅 Unidad 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+1. **Leyes de Newton**
+   - Primera Ley (Inercia).
+   - Segunda Ley (F = ma): Aplicación en sistemas de referencia inerciales.
+   - Tercera Ley (Acción y Reacción).
+2. **Fuerzas Fundamentales**
+   - Fuerza de gravedad y peso.
+   - Fuerza normal, tensión y fricción (estática y cinética).
+   - Diagramas de cuerpo libre.
+3. **Aplicaciones de las Leyes de Newton**
+   - Planos inclinados.
+   - Sistemas de bloques conectados.
+   - Introducción a la fuerza centrípeta.
+
+✅ **Evaluación Parcial 2:** Examen teórico-práctico + Laboratorio de fuerzas.
+
+---
+
+#### 📅 Unidad 3: Trabajo, Energía y Conservación (Semanas 9-11)
+*Enfoque: La energía como concepto unificador.*
+
+1. **Trabajo y Potencia**
+   - Definición de trabajo mecánico.
+   - Potencia y eficiencia.
+2. **Energía Cinética y Potencial**
+   - Teorema trabajo-energía.
+   - Energía potencial gravitatoria y elástica.
+3. **Conservación de la Energía Mecánica**
+   - Sistemas conservativos y no conservativos (fricción).
+   - Aplicaciones: montañas rusas, péndulos, resortes.
+
+✅ **Actividad Integradora:** Proyecto pequeño: "Diseña un sistema que conserve energía" (ej. carrito de gravedad).
+
+---
+
+#### 📅 Unidad 4: Ondas, Sonido y Luz (Semanas 12-14)
+*Enfoque: Fenómenos ondulatorios.*
+
+1. **Ondas Mecánicas**
+   - Tipos de ondas: transversales y longitudinales.
+   - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+   - Velocidad del sonido.
+2. **Sonido**
+   - Propagación del sonido.
+   - Efecto Doppler (conceptual).
+   - Resonancia.
+3. **Luz y Óptica Geométrica (Introducción)**
+   - Naturaleza de la luz.
+   - Reflexión y refracción.
+   - Espejos y lentes (formación de imágenes básicas).
+
+✅ **Evaluación Parcial 3:** Examen de ondas y óptica + Demostración práctica.
+
+---
+
+#### 📅 Unidad 5: Electricidad Estática y Corriente Eléctrica (Semanas 15-17)
+*Enfoque: Carga eléctrica y circuitos básicos.*
+
+1. **Electrostática**
+   - Carga eléctrica y ley de Coulomb.
+   - Campo eléctrico (conceptual).
+2. **Corriente Eléctrica**
+   - Voltaje, corriente y resistencia.
+   - Ley de Ohm.
+   - Circuitos en serie y paralelo.
+   - Potencia eléctrica y facturas de luz.
+
+✅ **Evaluación Final:** Examen integrador del semestre.
+
+---
+
+#### 📅 Semana 18: Repaso y Cierre
+- Resolución de dudas.
+- Repaso general de conceptos clave.
+- Reflexión sobre la importancia de la física en la tecnología moderna.
+
+---
+
+### 💡 Recomendaciones para el Docente (Byron)
+
+1. **Enfoque Práctico:**
+   - Incluye al menos **2-3 laboratorios o demostraciones** por unidad. Ejemplo:
+     - *Cinemática:* Medir la aceleración de un carrito en un riel.
+     - *Dinámica:* Verificar la 2ª Ley de Newton con poleas y masas.
+     - *Electricidad:* Armar circuitos simples con pilas y LEDs.
+
+2. **Evaluación Formativa:**
+   - Usa quizzes cortos semanales (Kahoot!, Quizizz) para reforzar conceptos.
+   - Pide diarios de aprendizaje o reflexiones breves después de cada experimento.
+
+3. **Recursos Didácticos:**
+   - Simuladores virtuales (PhET Interactive Simulations) son excelentes para visualizar vectores, circuitos y ondas.
+   - Videos cortos de divulgación (Veritasium, MinutePhysics, etc.) para motivar.
+
+4. **Adaptación al Nivel:**
+   - Si tus estudiantes tienen dificultades con matemáticas, enfócate más en la **comprensión conceptual** y usa fórmulas simples.
+   - Si son avanzados, introduce problemas de mayor complejidad y derivaciones básicas.
+
+---
+
+¿Te gustaría que ajuste esta pauta para un grado específico (ej. 1° año vs. 4° año) o que profundice en alguna unidad en particular? También puedo ayudarte a diseñar rúbricas de evaluación o actividades específicas. ¡Éxito en tu semestre, Byron! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Nahuelpan
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente manera de estructurar tu enseñanza y asegurar que cubras los objetivos de aprendizaje de manera lógica y progresiva.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, experimental o aplicado), he diseñado una **pauta modular y flexible** basada en los estándares curriculares comunes de secundaria (como el de Chile, España o Latinoamérica). Esta pauta asume un semestre de aproximadamente **16 a 18 semanas**.
+
+Puedes adaptar los temas según el nivel de tus estudiantes.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Nahuelpan  
+**Duración estimada:** 16-18 semanas  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+#### 🎯 Objetivos Generales del Semestre
+1. Comprender las leyes fundamentales que gobiernan el movimiento y las fuerzas.
+2. Desarrollar habilidades de modelado matemático aplicado a fenómenos físicos.
+3. Fomentar el pensamiento crítico mediante la resolución de problemas y la experimentación.
+4. Valorar la importancia de la física en la tecnología y la vida cotidiana.
+
+---
+
+### 📅 Distribución Temática por Unidades
+
+#### **Unidad 1: Cinemática – El Estudio del Movimiento**  
+*(Semanas 1-4)*  
+*Objetivo: Describir el movimiento sin considerar sus causas.*
+
+- **1.1. Magnitudes físicas y unidades:** Sistema Internacional (SI), notación científica, cifras significativas.
+- **1.2. Posición, desplazamiento y distancia:** Referencia, sistemas de coordenadas.
+- **1.3. Velocidad y aceleración:** Conceptos de velocidad media e instantánea; aceleración como cambio de velocidad.
+- **1.4. Movimiento Rectilíneo Uniforme (MRU):** Ecuaciones, gráficas posición-tiempo y velocidad-tiempo.
+- **1.5. Movimiento Rectilíneo Uniformemente Acelerado (MRUA):** Caída libre, ecuaciones cinemáticas, gráficas.
+- **1.6. Movimiento en dos dimensiones (Introducción):** Tiro parabólico (conceptual y básico).
+
+> 🧪 **Actividad práctica sugerida:** Experimento de caída libre con cronómetro y sensor de movimiento (o videoanálisis con apps como Phyphox).
+
+---
+
+#### **Unidad 2: Dinámica – Las Causas del Movimiento**  
+*(Semanas 5-9)*  
+*Objetivo: Analizar las fuerzas que provocan cambios en el movimiento.*
+
+- **2.1. Concepto de fuerza:** Tipos de fuerzas (contacto, campo), diagramas de cuerpo libre.
+- **2.2. Leyes de Newton:**
+  - Primera Ley (Inercia).
+  - Segunda Ley (F = m·a).
+  - Tercera Ley (Acción y reacción).
+- **2.3. Fuerzas comunes:** Peso, normal, tensión, fricción (estática y cinética).
+- **2.4. Aplicaciones de las leyes de Newton:** Problemas con planos inclinados, sistemas de bloques conectados.
+- **2.5. Gravitación Universal (Opcional/Avanzado):** Ley de Newton de la gravitación, masa vs. peso.
+
+> 🧪 **Actividad práctica sugerida:** Verificación de la Segunda Ley de Newton con carrito de aire o dinamómetros.
+
+---
+
+#### **Unidad 3: Trabajo, Energía y Potencia**  
+*(Semanas 10-13)*  
+*Objetivo: Comprender la conservación de la energía y su transformación.*
+
+- **3.1. Trabajo mecánico:** Definición, trabajo positivo/negativo, fuerza variable.
+- **3.2. Energía cinética y potencial:** Energía gravitatoria y elástica.
+- **3.3. Teorema Trabajo-Energía:** Relación entre trabajo neto y cambio de energía cinética.
+- **3.4. Conservación de la energía mecánica:** Sistemas conservativos y no conservativos (fricción).
+- **3.5. Potencia:** Definición, unidades, eficiencia energética.
+
+> 🧪 **Actividad práctica sugerida:** Análisis de energía en un péndulo o en un carrito que desciende por una rampa.
+
+---
+
+#### **Unidad 4: Ondas, Sonido y Luz (Introducción)**  
+*(Semanas 14-16)*  
+*Objetivo: Introducir fenómenos ondulatorios y ópticos básicos.*
+
+- **4.1. Concepto de onda:** Ondas mecánicas vs. electromagnéticas, parámetros (amplitud, frecuencia, longitud de onda, periodo).
+- **4.2. El sonido:** Naturaleza del sonido, velocidad del sonido, efecto Doppler (conceptual).
+- **4.3. La luz:** Propagación rectilínea, reflexión y refracción básica.
+- **4.4. Óptica geométrica simple:** Espejos planos y lentes convergentes/divergentes (formación de imágenes).
+
+> 🧪 **Actividad práctica sugerida:** Experimentos con espejos y lentes para observar formación de imágenes; medición de la velocidad del sonido con eco.
+
+---
+
+#### **Semana 17-18: Repaso Integrador y Evaluación Final**
+- Resolución de problemas integradores.
+- Proyecto final o exposición grupal (ej: "La física en los deportes", "Diseño de un cohete de agua").
+- Evaluación sumativa final.
+
+---
+
+### 🛠️ Estrategias Didácticas Recomendadas
+
+1. **Aprendizaje Basado en Problemas (ABP):** Presentar situaciones reales antes de introducir la teoría.
+2. **Laboratorio Virtual y Real:** Usar simulaciones (PhET, Algodoo) cuando el equipo físico sea limitado.
+3. **Resolución de Problemas Estructurada:** Enseñar un método paso a paso (identificar datos, elegir ecuación, calcular, verificar unidades).
+4. **Evaluación Formativa:** Quizzes cortos semanales, diarios de laboratorio, participación en clase.
+
+---
+
+### 📝 Sugerencias de Evaluación
+
+| Tipo de Evaluación | Peso Sugerido | Descripción |
+|--------------------|---------------|-------------|
+| Evaluaciones Parciales | 40% | 2-3 pruebas escritas por unidad. |
+| Laboratorios/Prácticas | 20% | Informes, participación y precisión experimental. |
+| Tareas y Cuadernos | 15% | Ejercicios resueltos, cuaderno de clase organizado. |
+| Proyecto Final/Exposición | 15% | Aplicación creativa de conceptos. |
+| Participación y Actitud | 10% | Intervención en clase, trabajo en equipo. |
+
+---
+
+### 💡 Consejos para ti, Byron
+
+- **Adapta al nivel:** Si es 1° o 2° medio, enfócate más en la comprensión conceptual y menos en cálculos complejos. Si es 3° o 4° medio, profundiza en el modelado matemático y la derivación de fórmulas.
+- **Conecta con la realidad:** Usa ejemplos locales o actuales (deportes, tecnología, medio ambiente) para hacer la física relevante.
+- **Inclusión:** Asegúrate de que las actividades sean accesibles para todos los estudiantes, ofreciendo diferentes niveles de dificultad en los ejercicios.
+
+¿Te gustaría que profundice en alguna unidad específica, que te ayude a diseñar una rúbrica de evaluación o que adapte esta pauta a un nivel escolar concreto? ¡Estoy aquí para ayudarte!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Ancaten
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre la profundidad conceptual, la aplicación práctica y la carga de trabajo del estudiante.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque (general, preuniversitario, o aplicado), he diseñado una **pauta modular estándar** basada en los currículos más comunes de secundaria (enfocada en **1° o 2° Medio**, que suelen cubrir Mecánica Clásica). Si tu curso es de nivel superior (Electricidad, Ondas, Termodinámica), avísame y la ajusto.
+
+Esta pauta está diseñada para **16-18 semanas** (un semestre típico), con énfasis en competencias: modelización, resolución de problemas y pensamiento crítico.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Mecánica Clásica)
+**Profesor:** Byron Ancaten  
+**Duración:** 1 Semestre (aprox. 16-18 semanas)  
+**Objetivo General:** Comprender las leyes fundamentales que gobiernan el movimiento y las fuerzas, aplicándolas a situaciones cotidianas y científicas mediante el método científico.
+
+---
+
+#### 📅 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Describir el movimiento sin considerar sus causas.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+| :--- | :--- | :--- | :--- |
+| 1 | Introducción a la Física | - Método científico<br>- Magnitudes físicas (escalares vs. vectoriales)<br>- Notación científica y unidades SI | Taller de medición en el aula; conversión de unidades. |
+| 2 | Vectores | - Suma y resta de vectores (gráfico y analítico)<br>- Componentes rectangulares<br>- Producto escalar (intro) | Ejercicios de navegación; simulación con vectores en PhET. |
+| 3 | Cinemática 1D | - Posición, velocidad y aceleración<br>- MRU (Movimiento Rectilíneo Uniforme)<br>- MRUA (Movimiento Rectilíneo Uniformemente Acelerado) | Análisis de gráficas x-t, v-t, a-t. |
+| 4 | Caída Libre y Tiro Vertical | - Gravedad como aceleración constante<br>- Tiro vertical hacia arriba/abajo<br>- Resolución de problemas combinados | Experimento con cronómetro y pelota; cálculo de altura de caída. |
+
+> **Evaluación Parcial 1:** Prueba escrita + Problemas de cinemática 1D.
+
+---
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Explicar las causas del movimiento.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+| :--- | :--- | :--- | :--- |
+| 5 | Fuerza y Primera Ley de Newton | - Concepto de fuerza<br>- Inercia y sistemas de referencia inerciales<br>- Diagramas de Cuerpo Libre (DCL) | Demostración de inercia; práctica de DCL. |
+| 6 | Segunda Ley de Newton | - $F = m \cdot a$<br>- Masa vs. Peso<br>- Aplicación en 1D y 2D | Experimento con carrito de aire o dinamómetro. |
+| 7 | Tercera Ley de Newton | - Acción y reacción<br>- Pares de fuerzas<br>- Errores comunes en la interpretación | Análisis de interacciones en sistemas de dos cuerpos. |
+| 8 | Fricción y Tensión | - Fuerza de rozamiento estático y cinético<br>- Coeficientes de fricción<br>- Cuerdas y poleas ideales | Medición de coeficientes de fricción en el laboratorio. |
+
+> **Evaluación Parcial 2:** Prueba de dinámica + Informe de laboratorio de fricción.
+
+---
+
+#### 📅 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-12)
+*Enfoque: Enfoque energético para resolver problemas.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+| :--- | :--- | :--- | :--- |
+| 9 | Trabajo y Potencia | - Definición de trabajo ($W = F \cdot d \cdot \cos\theta$)<br>- Potencia mecánica<br>- Gráficas de fuerza vs. posición | Cálculo de trabajo en planos inclinados. |
+| 10 | Energía Cinética y Potencial | - Teorema Trabajo-Energía<br>- Energía potencial gravitatoria y elástica<br>- Energía mecánica total | Simulación de péndulos o resortes. |
+| 11 | Conservación de la Energía | - Sistemas conservativos vs. no conservativos<br>- Pérdidas por fricción<br>- Resolución de problemas complejos | Proyecto: Diseño de una montaña rusa simple (paper o digital). |
+| 12 | Repaso Integrador y Evaluación | - Integración de cinemática, dinámica y energía<br>- Resolución de problemas tipo examen | Taller de resolución de problemas en grupos. |
+
+> **Evaluación Parcial 3:** Prueba de energía + Presentación del proyecto de montaña rusa.
+
+---
+
+#### 📅 Módulo 4: Movimiento Circular y Gravitación (Semanas 13-16)
+*Enfoque: Movimiento en dos dimensiones y fuerzas centrales.*
+
+| Semana | Tema Principal | Contenidos Específicos | Actividades Sugeridas |
+| :--- | :--- | :--- | :--- |
+| 13 | Cinemática Rotacional | - Velocidad angular, aceleración angular<br>- Relación entre magnitudes angulares y lineales<br>- MCU (Movimiento Circular Uniforme) | Experimento con disco giratorio o app de sensor de rotación. |
+| 14 | Dinámica del MCU | - Aceleración centrípeta<br>- Fuerzas que producen MCU (tensión, fricción, normal)<br>- Curvas peraltadas | Análisis de seguridad en curvas de autopista. |
+| 15 | Ley de Gravitación Universal | - Ley de Newton de gravitación<br>- Campo gravitatorio<br>- Satélites y órbitas | Cálculo de periodo orbital de la Luna o satélites. |
+| 16 | Cierre del Curso | - Repaso general<br>- Evaluación final<br>- Reflexión sobre la física en la tecnología actual | Examen final + Retroalimentación. |
+
+> **Evaluación Final:** Examen escrito + Portafolio de evidencias (laboratorios, proyectos).
+
+---
+
+### 🛠️ Estrategias Didácticas Recomendadas para Byron
+
+1.  **Aprendizaje Basado en Problemas (ABP):**
+    *   En lugar de solo dar fórmulas, presenta situaciones reales (ej. "¿Por qué los autos derrapan en curvas mojadas?") y guía a los estudiantes a descubrir la física detrás.
+
+2.  **Laboratorios Virtuales y Reales:**
+    *   Usa simulaciones de **PhET Interactive Simulations** (Universidad de Colorado) para visualizar vectores, fuerzas y energía.
+    *   Si tienes acceso a laboratorio, prioriza experimentos de bajo costo pero alto impacto (ej. medir $g$ con un péndulo simple).
+
+3.  **Evaluación Formativa Continua:**
+    *   No evalúes solo con pruebas. Incluye:
+        *   **Rúbricas de laboratorios:** ¿El estudiante sabe medir? ¿Analiza errores?
+        *   **Explicaciones orales:** Pide a los estudiantes que expliquen un concepto a un compañero.
+        *   **Portafolio:** Recopila sus mejores resoluciones de problemas y reflexiones.
+
+4.  **Conexión con la Vida Real:**
+    *   Vincula cada tema con aplicaciones:
+        *   *Cinemática:* Seguridad vial, frenado de emergencia.
+        *   *Dinámica:* Asientos de auto, cinturones de seguridad.
+        *   *Energía:* Paneles solares, eficiencia energética.
+        *   *Gravitación:* GPS, satélites, mareas.
+
+---
+
+### 📝 Sugerencias de Recursos
+
+*   **Libros de Texto:** Busca ediciones recientes de autores como Giancoli, Serway o libros locales adaptados al currículo de tu país.
+*   **Videos:** Canal de YouTube "Física con Byron" (si tienes uno) o canales como *Andrés Cruz*, *Física desde cero*, o *Khan Academy*.
+*   **Herramientas Digitales:**
+    *   **Desmos:** Para graficar funciones de movimiento.
+    *   **GeoGebra:** Para vectores y geometría.
+    *   **PhET:** Para simulaciones interactivas.
+
+---
+
+### ❓ Preguntas para Personalizar tu Pauta
+
+Para ajustar esta pauta a tu realidad, dime:
+
+1.  **¿Qué nivel de secundaria es?** (1°, 2°, 3° o 4° medio).
+2.  **¿Tienes acceso a laboratorio físico?** ¿O es todo virtual/teórico?
+3.  **¿Hay algún tema específico que debas incluir o excluir?** (Ej. ¿Necesitas incluir electricidad? ¿O solo mecánica?)
+4.  **¿Cuántas horas semanales tienes con los estudiantes?**
+
+¡Quedo atento para ajustar esta propuesta a tus necesidades, Byron!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Nicolich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre la profundidad conceptual, la aplicación matemática y la conexión con la realidad, especialmente en el nivel de secundaria.
+
+Dado que no especificaste el grado exacto (1° a 4° medio) ni el enfoque específico (más teórico o más experimental), he diseñado una **pauta modular y flexible** basada en los estándares curriculares más comunes (como el de Chile, España o Latinoamérica). Esta estructura cubre los pilares fundamentales de la física clásica.
+
+Puedes adaptar la profundidad según el nivel de tus estudiantes.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Secundaria)
+**Profesor:** Byron Nicolich  
+**Duración estimada:** 16–18 semanas (ajustable)
+
+#### 🎯 Objetivos Generales del Curso
+1. Comprender los principios fundamentales del movimiento, las fuerzas y la energía.
+2. Desarrollar habilidades de modelado matemático para resolver problemas físicos.
+3. Fomentar el pensamiento crítico mediante la experimentación y la observación científica.
+4. Relacionar los conceptos físicos con aplicaciones tecnológicas y cotidianas.
+
+---
+
+### 📅 Unidad 1: Cinemática – El Estudio del Movimiento
+*(Semanas 1–4)*
+
+**Objetivo:** Describir el movimiento de los cuerpos sin considerar sus causas.
+
+1. **Conceptos Básicos:**
+   - Sistema de referencia y posición.
+   - Trayectoria, distancia y desplazamiento.
+   - Velocidad media e instantánea.
+   - Aceleración: cambio de velocidad.
+2. **Movimiento Rectilíneo Uniforme (MRU):**
+   - Ecuaciones del MRU.
+   - Gráficas posición-tiempo y velocidad-tiempo.
+3. **Movimiento Rectilíneo Uniformemente Acelerado (MRUA):**
+   - Caída libre y lanzamiento vertical.
+   - Ecuaciones cinemáticas.
+   - Resolución de problemas combinados (MRU + MRUA).
+4. **Movimiento en Dos Dimensiones (Introducción):**
+   - Vectores básicos (suma y descomposición).
+   - Movimiento parabólico (lanzamiento horizontal e inclinado).
+
+> **Actividad Práctica:** Análisis de video de un objeto en caída libre o lanzamiento usando software gratuito (como Tracker) o cronómetro y cinta métrica.
+
+---
+
+### 📅 Unidad 2: Dinámica – Las Causas del Movimiento
+*(Semanas 5–9)*
+
+**Objetivo:** Comprender cómo las fuerzas afectan el movimiento de los cuerpos.
+
+1. **Concepto de Fuerza:**
+   - Tipos de fuerzas (contacto y campo).
+   - Diagramas de cuerpo libre (DCL).
+2. **Leyes de Newton:**
+   - Primera Ley (Inercia).
+   - Segunda Ley (\( F = m \cdot a \)): Aplicación en planos horizontales e inclinados.
+   - Tercera Ley (Acción y Reacción).
+3. **Fuerzas Específicas:**
+   - Fuerza de gravedad y peso.
+   - Fuerza normal.
+   - Fuerza de fricción (estática y cinética).
+   - Tensión en cuerdas.
+4. **Aplicaciones:**
+   - Problemas con sistemas de bloques conectados.
+   - Movimiento circular uniforme (fuerza centrípeta).
+
+> **Actividad Práctica:** Experimento con dinamómetros para verificar la Segunda Ley de Newton y medir coeficientes de fricción.
+
+---
+
+### 📅 Unidad 3: Trabajo, Energía y Potencia
+*(Semanas 10–13)*
+
+**Objetivo:** Analizar las transformaciones de energía y su conservación.
+
+1. **Trabajo Mecánico:**
+   - Definición y cálculo (\( W = F \cdot d \cdot \cos\theta \)).
+   - Trabajo realizado por la gravedad y la fricción.
+2. **Energía:**
+   - Energía Cinética (\( E_c \)).
+   - Energía Potencial Gravitatoria (\( E_p \)) y Elástica.
+3. **Teorema del Trabajo y la Energía:**
+   - Relación entre trabajo neto y cambio de energía cinética.
+4. **Conservación de la Energía Mecánica:**
+   - Sistemas conservativos vs. no conservativos.
+   - Resolución de problemas con rampas, péndulos y resortes.
+5. **Potencia:**
+   - Definición y unidades.
+   - Eficiencia energética básica.
+
+> **Actividad Práctica:** Construcción de un "coche de goma" o análisis de una montaña rusa simulada para calcular velocidades en diferentes puntos.
+
+---
+
+### 📅 Unidad 4: Ondas, Sonido y Luz (Introducción)
+*(Semanas 14–16)*
+
+**Objetivo:** Introducir los fenómenos ondulatorios y sus propiedades.
+
+1. **Concepto de Onda:**
+   - Ondas mecánicas vs. electromagnéticas.
+   - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+2. **Sonido:**
+   - Propagación del sonido.
+   - Velocidad del sonido en diferentes medios.
+   - Efecto Doppler (conceptual).
+3. **Luz y Óptica Geométrica Básica:**
+   - Reflexión y refracción.
+   - Espejos planos y lentes convergentes/divergentes (formación de imágenes).
+4. **Espectro Electromagnético:**
+   - Clasificación y aplicaciones (radio, microondas, visible, UV, rayos X).
+
+> **Actividad Práctica:** Experimento con lentes y espejos para formar imágenes reales y virtuales; o demostración del efecto Doppler con una fuente sonora móvil.
+
+---
+
+### 📝 Evaluación Sugerida
+
+| Tipo de Evaluación | Peso | Descripción |
+|--------------------|------|-------------|
+| **Evaluaciones Parciales** | 40% | 2 pruebas escritas (una por unidad principal: Cinemática/Dinámica y Energía/Ondas). |
+| **Trabajos Prácticos/Laboratorios** | 25% | Informes de experimentos, análisis de datos y conclusiones. |
+| **Tareas y Ejercicios** | 15% | Resolución de problemas semanales y lecturas complementarias. |
+| **Proyecto Final o Exposición** | 20% | Investigación sobre una aplicación tecnológica de la física (ej. cohetes, instrumentos musicales, fibra óptica). |
+
+---
+
+### 💡 Recomendaciones para el Profesor Byron
+
+1. **Enfoque Visual:** Usa simulaciones interactivas (como PhET de la Universidad de Colorado) para conceptos abstractos como vectores o campos de fuerza.
+2. **Conexión con la Realidad:** Siempre pregunta: *"¿Dónde vemos esto en la vida diaria?"* (ej. frenado de un auto, rebote de una pelota, funcionamiento de un ascensor).
+3. **Matemáticas Accesibles:** Refuerza las habilidades algebraicas necesarias (despejes, proporcionalidad, trigonometría básica) al inicio de cada unidad.
+4. **Inclusión:** Ofrece múltiples formas de demostrar el aprendizaje (oral, escrito, práctico) para atender diferentes estilos de aprendizaje.
+
+---
+
+¿Te gustaría que profundice en alguna unidad específica, que ajuste el contenido para un grado en particular (ej. 1° medio vs. 4° medio), o que incluya rúbricas de evaluación? ¡Estoy aquí para ayudarte a perfeccionar tu curso!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Savich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente manera de estructurar el aprendizaje y asegurar que los estudiantes cubran los conceptos fundamentales.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, más experimental o orientado a pruebas estandarizadas como la PSU/PAES en Chile, o el ENEM en otros países), he diseñado una **pauta equilibrada y clásica** que cubre los pilares de la física de secundaria. Esta estructura está pensada para un semestre de aproximadamente **16 a 18 semanas**.
+
+Puedes adaptar la profundidad según el nivel de tus alumnos.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Secundaria)
+**Profesor:** Byron Savich  
+**Duración estimada:** 1 Semestre (16-18 semanas)  
+**Objetivo General:** Comprender los principios fundamentales del movimiento, las fuerzas, la energía y las ondas, aplicándolos a situaciones cotidianas y resolviendo problemas cuantitativos.
+
+---
+
+#### 📅 Bloque 1: Cinemática y Vectores (Semanas 1-4)
+*Fundamento matemático y descripción del movimiento.*
+
+*   **Semana 1: Introducción y Herramientas Matemáticas**
+    *   Magnitudes escalares y vectoriales.
+    *   Operaciones con vectores (suma, resta, componentes).
+    *   Notación científica y cifras significativas.
+*   **Semana 2: Movimiento en una dimensión (MRU)**
+    *   Posición, desplazamiento y distancia.
+    *   Velocidad media e instantánea.
+    *   Gráficas posición-tiempo y velocidad-tiempo.
+*   **Semana 3: Movimiento con aceleración constante (MRUA)**
+    *   Concepto de aceleración.
+    *   Ecuaciones cinemáticas básicas.
+    *   Caída libre y lanzamiento vertical.
+*   **Semana 4: Movimiento en dos dimensiones**
+    *   Lanzamiento horizontal y oblicuo.
+    *   Composición de movimientos.
+    *   *Evaluación Parcial 1: Cinemática.*
+
+---
+
+#### 📅 Bloque 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Causas del movimiento e interacciones.*
+
+*   **Semana 5: Conceptos de Fuerza y Masa**
+    *   Inercia y masa.
+    *   Tipos de fuerzas (gravedad, normal, fricción, tensión).
+    *   Diagramas de cuerpo libre (DCL).
+*   **Semana 6: Las Leyes de Newton**
+    *   Primera Ley (Inercia).
+    *   Segunda Ley (F = m·a): Aplicación en sistemas simples.
+    *   Tercera Ley (Acción y Reacción).
+*   **Semana 7: Aplicaciones de las Leyes de Newton**
+    *   Problemas con planos inclinados.
+    *   Fricción estática y cinética.
+    *   Sistemas de dos masas conectadas (poleas simples).
+*   **Semana 8: Gravitación Universal y Movimiento Circular**
+    *   Ley de Gravitación de Newton.
+    *   Fuerza centrípeta y aceleración centrípeta.
+    *   *Evaluación Parcial 2: Dinámica.*
+
+---
+
+#### 📅 Bloque 3: Trabajo, Energía y Conservación (Semanas 9-12)
+*Enfoque energético para resolver problemas.*
+
+*   **Semana 9: Trabajo y Potencia**
+    *   Definición de trabajo mecánico.
+    *   Potencia y su relación con la energía.
+*   **Semana 10: Energía Cinética y Potencial**
+    *   Teorema trabajo-energía.
+    *   Energía potencial gravitatoria y elástica.
+*   **Semana 11: Conservación de la Energía Mecánica**
+    *   Sistemas conservativos vs. no conservativos.
+    *   Resolución de problemas usando conservación de energía (ej. montañas rusas, péndulos).
+*   **Semana 12: Impulso y Cantidad de Movimiento (Opcional/Avanzado)**
+    *   Momento lineal.
+    *   Conservación del momento en colisiones (elásticas e inelásticas).
+    *   *Evaluación Parcial 3: Energía y Momento.*
+
+---
+
+#### 📅 Bloque 4: Ondas, Sonido y Termodinámica Básica (Semanas 13-16)
+*Física de ondas y calor.*
+
+*   **Semana 13: Propiedades de las Ondas**
+    *   Ondas mecánicas vs. electromagnéticas.
+    *   Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+    *   Velocidad de propagación.
+*   **Semana 14: El Sonido**
+    *   Naturaleza del sonido.
+    *   Velocidad del sonido en diferentes medios.
+    *   Efecto Doppler (conceptual).
+*   **Semana 15: Termodinámica Básica**
+    *   Temperatura y calor.
+    *   Escalas termométricas (Celsius, Kelvin).
+    *   Calor específico y transferencia de calor.
+*   **Semana 16: Repaso General y Evaluación Final**
+    *   Resolución de problemas integradores.
+    *   *Evaluación Final Semestral.*
+
+---
+
+### 💡 Sugerencias Pedagógicas para el Profesor Byron
+
+1.  **Enfoque Experimental:**
+    *   Intenta incluir al menos **2-3 prácticas de laboratorio** por bloque. Por ejemplo:
+        *   *Cinemática:* Medir la aceleración de la gravedad con un carrito en riel o caída libre con sensor.
+        *   *Dinámica:* Verificar la 2ª Ley de Newton con poleas y masas.
+        *   *Ondas:* Experimentos con cuerdas o resortes para visualizar longitud de onda.
+
+2.  **Uso de Tecnología:**
+    *   Utiliza simuladores como **PhET Interactive Simulations** (Universidad de Colorado) para visualizar conceptos abstractos (como campos gravitatorios o ondas).
+    *   Considera usar apps de análisis de video (como *Tracker*) para que los estudiantes analicen movimientos reales grabados con sus celulares.
+
+3.  **Evaluación Formativa:**
+    *   No te limites a exámenes. Incluye:
+        *   Resolución de problemas en pizarra.
+        *   Proyectos pequeños (ej. "Diseña un paracaídas que caiga lo más lento posible").
+        *   Cuadernos de laboratorio.
+
+4.  **Adaptación al Nivel:**
+    *   **Si es 1° o 2° Medio:** Enfócate más en la comprensión conceptual y cálculos algebraicos simples.
+    *   **Si es 3° o 4° Medio:** Introduce cálculo básico (derivadas/integrales) si el currículo lo permite, y profundiza en la resolución de problemas complejos.
+
+---
+
+¿Te gustaría que ajuste esta pauta para un nivel específico (ej. 1° medio) o que agregue más énfasis en algún tema en particular (como electricidad o magnetismo, si el semestre lo permite)? ¡Quedo atento para ayudarte a perfeccionarla!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Aristich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso de física de secundaria es una tarea fundamental para asegurar que los estudiantes no solo aprendan fórmulas, sino que desarrollen pensamiento científico y resolución de problemas.
+
+Dado que no especificaste el nivel exacto (1° a 4° de media o bachillerato), he diseñado una **pauta estándar y equilibrada** basada en los currículos más comunes de física de secundaria (enfocada en **Física Clásica**). Esta estructura cubre los pilares fundamentales: Cinemática, Dinámica, Energía, Ondas y Electricidad.
+
+---
+
+### 📚 Pauta de Contenidos: Física de Secundaria (Semestral)
+**Docente:** Byron Aristich  
+**Duración estimada:** 16–18 semanas (ajustable según el calendario escolar)  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+---
+
+#### 📅 Bloque 1: Fundamentos y Cinemática (Semanas 1–4)
+*Objetivo: Comprender el movimiento sin considerar sus causas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|------------------------|
+| 1 | Introducción a la Física y Magnitudes | - Método científico<br>- Magnitudes escalares vs. vectoriales<br>- Sistema Internacional (SI)<br>- Notación científica y cifras significativas | - Actividad de medición en el aula<br>- Ejercicios de conversión de unidades |
+| 2 | Cinemática I: Movimiento en 1D | - Posición, desplazamiento y distancia<br>- Velocidad y rapidez<br>- Aceleración<br>- Gráficas x-t, v-t, a-t | - Análisis de gráficas de movimiento<br>- Simulaciones PhET (1D Motion) |
+| 3 | Cinemática II: MRU y MRUA | - Movimiento Rectilíneo Uniforme (MRU)<br>- Movimiento Rectilíneo Uniformemente Acelerado (MRUA)<br>- Caída libre y lanzamiento vertical | - Experimento con carrito de aire o videoanálisis (Tracker)<br>- Resolución de problemas clásicos |
+| 4 | Cinemática III: Movimiento en 2D | - Vectores: suma y descomposición<br>- Movimiento parabólico (proyectiles)<br>- Composición de movimientos | - Lanzamiento de proyectiles en el patio<br>- Problemas de alcance y altura máxima |
+
+---
+
+#### 📅 Bloque 2: Dinámica y Leyes de Newton (Semanas 5–8)
+*Objetivo: Entender las causas del movimiento y las fuerzas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|------------------------|
+| 5 | Fuerzas y Diagramas de Cuerpo Libre | - Concepto de fuerza<br>- Tipos de fuerzas (gravedad, normal, fricción, tensión)<br>- Diagramas de cuerpo libre (DCL) | - Práctica de DCL con objetos cotidianos<br>- Uso de dinamómetros |
+| 6 | Leyes de Newton | - Primera Ley (Inercia)<br>- Segunda Ley (F = ma)<br>- Tercera Ley (Acción y Reacción) | - Experimentos con carrito y masas variables<br>- Discusión de casos cotidianos (airbags, patinaje) |
+| 7 | Aplicaciones de las Leyes de Newton | - Problemas con fricción (estática y cinética)<br>- Movimiento en planos inclinados<br>- Sistemas de bloques conectados | - Laboratorio: coeficiente de fricción<br>- Resolución de problemas complejos |
+| 8 | **Evaluación Parcial 1** | Repaso de Cinemática y Dinámica | - Examen teórico-práctico<br>- Retroalimentación grupal |
+
+---
+
+#### 📅 Bloque 3: Trabajo, Energía y Conservación (Semanas 9–11)
+*Objetivo: Analizar el movimiento desde la perspectiva energética.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|------------------------|
+| 9 | Trabajo y Energía Cinética | - Definición de trabajo (W = F·d)<br>- Energía cinética (Ec)<br>- Teorema Trabajo-Energía | - Cálculo de trabajo en diferentes ángulos<br>- Simulación de frenado de vehículos |
+| 10 | Energía Potencial y Conservación | - Energía potencial gravitatoria (Ep)<br>- Energía potencial elástica<br>- Principio de conservación de la energía mecánica | - Experimento con péndulo o resorte<br>- Análisis de montañas rusas (video) |
+| 11 | Potencia y Eficiencia | - Definición de potencia (P = W/t)<br>- Eficiencia energética<br>- Fuentes de energía | - Cálculo de potencia al subir escaleras<br>- Debate: energías renovables vs. no renovables |
+
+---
+
+#### 📅 Bloque 4: Ondas, Sonido y Luz (Semanas 12–14)
+*Objetivo: Comprender fenómenos ondulatorios y ópticos básicos.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|------------------------|
+| 12 | Ondas Mecánicas | - Tipos de ondas (transversales, longitudinales)<br>- Parámetros: amplitud, frecuencia, periodo, longitud de onda<br>- Velocidad de onda | - Experimento con cuerda y generador de ondas<br>- Análisis de sonidos en software (Audacity) |
+| 13 | Sonido y Luz | - Propiedades del sonido (intensidad, tono)<br>- Reflexión y refracción de la luz<br>- Espejos y lentes simples | - Laboratorio de óptica con lentes convergentes<br>- Demostración de reflexión/refracción |
+| 14 | Espectro Electromagnético | - Clasificación de ondas EM<br>- Aplicaciones tecnológicas (radio, microondas, rayos X) | - Investigación grupal sobre aplicaciones de cada tipo de onda |
+
+---
+
+#### 📅 Bloque 5: Electricidad Básica (Semanas 15–16)
+*Objetivo: Introducir conceptos eléctricos fundamentales.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividades Sugeridas |
+|--------|----------------|----------------|------------------------|
+| 15 | Carga y Campo Eléctrico | - Electrización (frotamiento, contacto, inducción)<br>- Ley de Coulomb (conceptual)<br>- Campo eléctrico | - Experimento con electroscopio o regla plástica<br>- Simulación de cargas estáticas |
+| 16 | Circuitos Eléctricos Simples | - Corriente, voltaje y resistencia<br>- Ley de Ohm (V = IR)<br>- Circuitos en serie y paralelo | - Montaje de circuitos con pilas, resistencias y LEDs<br>- Medición con multímetro |
+
+---
+
+#### 📅 Semana 17–18: Cierre y Evaluación Final
+- **Repaso integral** de los bloques clave.
+- **Proyecto final opcional:** "Diseña un experimento" o "Resuelve un problema real" (ej: calcular la energía necesaria para cargar un teléfono, analizar el movimiento de un atleta, etc.).
+- **Evaluación Final Semestral.**
+
+---
+
+### 💡 Recomendaciones Pedagógicas para Byron
+
+1. **Enfoque en la Modelización:** No solo enseñes fórmulas. Enseña a los estudiantes a:
+   - Identificar el sistema.
+   - Hacer suposiciones razonables.
+   - Representar el problema (diagramas, gráficas).
+   - Resolver matemáticamente.
+   - Interpretar el resultado físicamente.
+
+2. **Uso de Tecnología:**
+   - **PhET Interactive Simulations:** Gratuitas y excelentes para cinemática, ondas y circuitos.
+   - **Tracker Video Analysis:** Para analizar movimientos reales grabados con celulares.
+   - **GeoGebra:** Para visualizar vectores y funciones.
+
+3. **Evaluación Formativa:**
+   - Incluye quizzes cortos semanales.
+   - Usa preguntas de opción múltiple conceptuales (estilo Force Concept Inventory) para detectar malentendidos.
+   - Valora el proceso, no solo el resultado numérico.
+
+4. **Seguridad en el Laboratorio:**
+   - Establece normas claras desde la primera semana.
+   - Usa equipos de bajo voltaje y materiales seguros.
+
+---
+
+### 🛠️ ¿Necesitas ajustar esta pauta?
+Para personalizarla más, por favor dime:
+1. **¿Qué grado o nivel es?** (Ej: 1° de secundaria, 4° de media, bachillerato técnico).
+2. **¿Hay algún tema que debas omitir o profundizar?** (Ej: si ya vieron electricidad el semestre pasado, podemos profundizar en magnetismo o física moderna).
+3. **¿Cuántas horas semanales tienes?** (Esto afecta la profundidad de cada tema).
+
+¡Estoy aquí para ayudarte a refinarla, Byron!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Pantich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente manera de estructurar el aprendizaje y asegurar que los estudiantes cubran los objetivos clave.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque particular (más teórico, experimental o aplicado), he diseñado una **pauta estándar y equilibrada** para un curso de **Física General de Secundaria (Nivel Intermedio, ej. 2° o 3° Medio)**. Esta pauta cubre los pilares fundamentales: Mecánica, Ondas y Electricidad Básica.
+
+Puedes adaptarla según la duración de tus clases (ej. 2 horas semanales) y el enfoque de tu institución.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Profesor:** Byron Pantich  
+**Duración estimada:** 16-18 semanas (1 semestre)  
+**Objetivo General:** Comprender los principios fundamentales de la física clásica, desarrollar habilidades de resolución de problemas y fomentar el pensamiento científico mediante la observación y el análisis.
+
+---
+
+#### 📅 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+1. **Introducción a la Física y el Método Científico**
+   - Magnitudes físicas, unidades del SI y prefijos.
+   - Notación científica y cifras significativas.
+   - Errores experimentales básicos.
+2. **Cinemática en una dimensión (MRU y MRUA)**
+   - Posición, desplazamiento, velocidad y aceleración.
+   - Gráficas posición-tiempo y velocidad-tiempo.
+   - Caída libre y movimiento vertical.
+3. **Cinemática en dos dimensiones**
+   - Vectores: suma, resta y componentes.
+   - Movimiento de proyectiles.
+   - Movimiento circular uniforme (conceptos básicos: velocidad angular, periodo).
+
+> 🧪 **Actividad Práctica:** Lanzamiento de proyectiles con una catapulta casera o análisis de video de un objeto en caída libre.
+
+---
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los objetos.*
+
+1. **Leyes de Newton**
+   - Primera Ley (Inercia).
+   - Segunda Ley (F = ma): Aplicación en problemas con fuerzas netas.
+   - Tercera Ley (Acción y Reacción).
+2. **Fuerzas Comunes**
+   - Fuerza de gravedad y peso.
+   - Fuerza normal y diagramas de cuerpo libre.
+   - Fricción (estática y cinética).
+3. **Trabajo, Energía y Potencia**
+   - Definición de trabajo mecánico.
+   - Energía cinética y potencial gravitatoria.
+   - Principio de conservación de la energía mecánica.
+   - Potencia y eficiencia.
+
+> 🧪 **Actividad Práctica:** Experimento con planos inclinados para medir coeficientes de fricción o análisis de conservación de energía en un péndulo.
+
+---
+
+#### 📅 Módulo 3: Ondas y Sonido (Semanas 9-11)
+*Enfoque: Fenómenos ondulatorios.*
+
+1. **Propiedades de las Ondas**
+   - Ondas mecánicas vs. electromagnéticas.
+   - Longitud de onda, frecuencia, periodo y velocidad.
+   - Reflexión, refracción y difracción.
+2. **El Sonido**
+   - Naturaleza del sonido (onda longitudinal).
+   - Velocidad del sonido en diferentes medios.
+   - Efecto Doppler (conceptual).
+   - Intensidad sonora y decibelios.
+
+> 🧪 **Actividad Práctica:** Construcción de un instrumento musical simple o experimento con tubos resonantes para medir la velocidad del sonido.
+
+---
+
+#### 📅 Módulo 4: Electricidad y Magnetismo Básico (Semanas 12-15)
+*Enfoque: Cargas, circuitos y campos.*
+
+1. **Electrostática**
+   - Carga eléctrica y ley de Coulomb.
+   - Campo eléctrico y potencial eléctrico (conceptual).
+2. **Corriente Eléctrica y Circuitos**
+   - Voltaje, corriente y resistencia.
+   - Ley de Ohm.
+   - Circuitos en serie y en paralelo.
+   - Potencia eléctrica y energía consumida.
+3. **Magnetismo Básico**
+   - Imanes y campos magnéticos.
+   - Electromagnetismo: corriente que genera campo magnético.
+
+> 🧪 **Actividad Práctica:** Construcción de un circuito simple con resistencias y medición con multímetro; o creación de un electroimán.
+
+---
+
+#### 📅 Semana 16-18: Repaso, Evaluación Final y Proyecto Integrador
+- **Repaso general** de conceptos clave.
+- **Evaluación escrita** (teoría y problemas).
+- **Proyecto Final (Opcional pero recomendado):**
+  - Ejemplo: "Diseña un sistema de frenado seguro para un vehículo" (aplica fricción, energía y dinámica).
+  - Ejemplo: "Analiza el consumo eléctrico de tu hogar" (aplica circuitos y potencia).
+
+---
+
+### 💡 Recomendaciones para el Profesor Byron:
+
+1. **Evaluación Continua:**
+   - 30% Participación y tareas semanales.
+   - 30% Pruebas parciales (una por módulo).
+   - 20% Laboratorios/Prácticas.
+   - 20% Examen final o proyecto.
+
+2. **Recursos Sugeridos:**
+   - Simulaciones PhET (Universidad de Colorado) para cinemática y circuitos.
+   - Videos de canales como *Andrés Cruz*, *Física con Byron* (si tienes uno) o *Khan Academy*.
+   - Problemas contextualizados (ej. física del fútbol, física de videojuegos).
+
+3. **Adaptación por Nivel:**
+   - **Si es 1° Medio:** Enfócate más en cinemática y dinámica básica, reduce electricidad.
+   - **Si es 4° Medio:** Añade termodinámica, ondas electromagnéticas más profundas o física moderna (relatividad básica, cuántica introductoria).
+
+¿Te gustaría que ajuste esta pauta para un nivel específico (ej. 1° medio o 4° medio) o que profundice en algún módulo en particular? ¡Quedo atento! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Arestich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos comunes (como los de la LOMCE en España, el Currículo Nacional en Chile/Perú, o estándares internacionales como NGSS).
+
+Dado que no especificaste el nivel exacto (1º, 2º, 3º o 4º de secundaria), he diseñado una **pauta modular y adaptable** que cubre los pilares fundamentales de la física clásica. Puedes ajustar la profundidad según la edad de tus estudiantes.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral (Secundaria)
+**Docente:** Byron Arestich  
+**Duración estimada:** 16–18 semanas (ajustable)  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+#### 🎯 Objetivos Generales del Semestre
+1. Comprender las leyes fundamentales que gobiernan el movimiento, la energía y las interacciones en la naturaleza.
+2. Desarrollar habilidades de modelado matemático y resolución de problemas.
+3. Fomentar el pensamiento crítico mediante la experimentación y el análisis de datos.
+
+---
+
+### 📅 Unidad 1: Fundamentos y Cinemática (Semanas 1–4)
+*Objetivo: Introducir el lenguaje de la física y describir el movimiento sin considerar sus causas.*
+
+- **Semana 1: Introducción a la Física y Magnitudes**
+  - El método científico.
+  - Magnitudes escalares y vectoriales.
+  - Sistema Internacional de Unidades (SI) y notación científica.
+  - Errores y cifras significativas.
+- **Semana 2: Cinemática en 1D (Movimiento Rectilíneo)**
+  - Posición, desplazamiento, velocidad y aceleración.
+  - MRU (Movimiento Rectilíneo Uniforme).
+  - MRUA (Movimiento Rectilíneo Uniformemente Acelerado).
+  - Gráficas posición-tiempo, velocidad-tiempo.
+- **Semana 3: Caída Libre y Tiro Vertical**
+  - Aceleración de la gravedad.
+  - Problemas de caída libre y lanzamiento vertical.
+- **Semana 4: Cinemática en 2D (Introducción)**
+  - Vectores: suma, resta y componentes.
+  - Tiro parabólico (conceptos básicos).
+  - *Actividad práctica:* Análisis de video de un objeto en movimiento (ej. con software como Tracker).
+
+---
+
+### 📅 Unidad 2: Dinámica y Leyes de Newton (Semanas 5–8)
+*Objetivo: Explicar las causas del movimiento y las fuerzas involucradas.*
+
+- **Semana 5: Concepto de Fuerza y Primera Ley de Newton**
+  - Inercia y sistemas de referencia inerciales.
+  - Tipos de fuerzas (gravedad, normal, fricción, tensión).
+  - Diagramas de cuerpo libre (DCL).
+- **Semana 6: Segunda y Tercera Ley de Newton**
+  - \( F = ma \): Aplicación en problemas unidimensionales.
+  - Acción y reacción: pares de fuerzas.
+  - Problemas con planos inclinados y fricción.
+- **Semana 7: Dinámica en 2D y Movimiento Circular**
+  - Fuerza centrípeta.
+  - Movimiento circular uniforme (MCU).
+  - Aplicaciones: curvas, satélites, montañas rusas.
+- **Semana 8: Evaluación Parcial 1 + Laboratorio**
+  - Examen teórico-práctico.
+  - *Laboratorio:* Verificación de la Segunda Ley de Newton (carrito de aire o plano inclinado).
+
+---
+
+### 📅 Unidad 3: Trabajo, Energía y Conservación (Semanas 9–12)
+*Objetivo: Analizar los sistemas desde la perspectiva energética.*
+
+- **Semana 9: Trabajo y Potencia**
+  - Definición de trabajo mecánico (\( W = F \cdot d \cdot \cos\theta \)).
+  - Potencia y eficiencia.
+- **Semana 10: Energía Cinética y Potencial**
+  - Teorema trabajo-energía.
+  - Energía potencial gravitatoria y elástica.
+- **Semana 11: Conservación de la Energía Mecánica**
+  - Sistemas conservativos vs. no conservativos.
+  - Resolución de problemas usando conservación de energía.
+- **Semana 12: Impulso y Cantidad de Movimiento (Opcional/Avanzado)**
+  - Momento lineal (\( p = mv \)).
+  - Colisiones elásticas e inelásticas.
+  - *Actividad práctica:* Análisis de colisiones con coches de juguete o pelotas.
+
+---
+
+### 📅 Unidad 4: Ondas, Sonido y Termodinámica Básica (Semanas 13–16)
+*Objetivo: Introducir fenómenos ondulatorios y térmicos.*
+
+- **Semana 13: Ondas Mecánicas**
+  - Tipos de ondas (transversales, longitudinales).
+  - Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+  - Velocidad de propagación.
+- **Semana 14: El Sonido**
+  - Naturaleza del sonido.
+  - Velocidad del sonido en diferentes medios.
+  - Efecto Doppler (conceptual).
+- **Semana 15: Calor y Temperatura**
+  - Diferencia entre calor y temperatura.
+  - Escalas termométricas.
+  - Calor específico y transferencia de calor (conducción, convección, radiación).
+- **Semana 16: Repaso General y Evaluación Final**
+  - Resolución de problemas integradores.
+  - Examen final.
+
+---
+
+### 🧪 Sugerencias de Evaluación
+| Tipo de Evaluación | Peso Sugerido | Descripción |
+|--------------------|---------------|-------------|
+| **Evaluaciones Parciales** | 40% | 2 exámenes escritos (teoría + problemas). |
+| **Laboratorios/Prácticas** | 20% | Informes de laboratorio, participación en clase. |
+| **Tareas y Cuadernos** | 20% | Ejercicios semanales, cuaderno de clase organizado. |
+| **Proyecto Final** | 20% | Proyecto grupal o individual (ej. diseño de un cohete, análisis de un fenómeno físico). |
+
+---
+
+### 💡 Consejos para el Docente (Byron)
+1. **Contextualiza:** Relaciona cada tema con ejemplos cotidianos (deportes, tecnología, naturaleza).
+2. **Visualiza:** Usa simulaciones interactivas (PhET, Algodoo) para conceptos abstractos como vectores o campos.
+3. **Matemáticas accesibles:** Refuerza las habilidades algebraicas necesarias antes de aplicarlas en física.
+4. **Inclusión:** Ofrece múltiples formas de demostrar el aprendizaje (oral, escrito, práctico).
+
+---
+
+### ❓ Preguntas para personalizar esta pauta:
+1. ¿Qué nivel de secundaria es? (1º–4º año).
+2. ¿Tienes acceso a laboratorio o recursos tecnológicos?
+3. ¿Hay algún tema específico que quieras priorizar o excluir?
+4. ¿El enfoque es más teórico o más práctico/experimental?
+
+Si me das más detalles, puedo ajustar la pauta con mayor precisión. ¡Mucho éxito con tu curso, Byron! 🚀
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron California
+
+¡Hola, Byron! Es un gusto saludarte. Como profesor de física, tienes la oportunidad de inspirar a tus estudiantes no solo con fórmulas, sino con la comprensión del mundo que los rodea.
+
+Dado que es un curso **semestral** (aproximadamente 16-18 semanas), he diseñado una pauta de contenidos equilibrada, priorizando los pilares fundamentales de la física clásica que suelen ser el núcleo de la educación secundaria. Esta estructura asume que los estudiantes tienen conocimientos básicos de álgebra.
+
+Aquí tienes una propuesta detallada, dividida por unidades temáticas y semanas sugeridas:
+
+---
+
+### **Curso Semestral de Física: Fundamentos y Aplicaciones**
+**Objetivo General:** Comprender los principios básicos del movimiento, las fuerzas, la energía y las ondas, aplicándolos a situaciones cotidianas mediante el método científico.
+
+#### **Unidad 1: Introducción a la Física y Cinemática (Semanas 1-4)**
+*El objetivo es desmitificar la física y enseñar a describir el movimiento sin preocuparse aún por sus causas.*
+
+*   **Semana 1: ¿Qué es la Física?**
+    *   Magnitudes físicas (escalares vs. vectoriales).
+    *   Sistema Internacional de Unidades (SI) y notación científica.
+    *   Errores experimentales y cifras significativas.
+    *   *Actividad:* Medición de objetos del aula con diferentes instrumentos y análisis de incertidumbre.
+*   **Semana 2: Cinemática en 1 Dimensión (Movimiento Rectilíneo)**
+    *   Posición, desplazamiento y distancia.
+    *   Velocidad media e instantánea.
+    *   Aceleración.
+    *   Gráficas Posición-Tiempo y Velocidad-Tiempo.
+*   **Semana 3: Caída Libre y Movimiento Uniformemente Acelerado (MUA)**
+    *   Gravedad ($g$).
+    *   Ecuaciones del MUA.
+    *   *Demostración:* Caída de objetos de diferente masa (Galileo).
+*   **Semana 4: Cinemática en 2 Dimensiones (Movimiento Parabólico)**
+    *   Composición de movimientos (horizontal y vertical).
+    *   Proyectiles: alcance, altura máxima y tiempo de vuelo.
+    *   *Evaluación Parcial 1.*
+
+#### **Unidad 2: Dinámica y Leyes de Newton (Semanas 5-8)**
+*Aquí pasamos de "cómo se mueve" a "por qué se mueve".*
+
+*   **Semana 5: Fuerza y Primera Ley de Newton**
+    *   Concepto de fuerza e interacción.
+    *   Inercia y masa.
+    *   Diagramas de Cuerpo Libre (DCL).
+*   **Semana 6: Segunda y Tercera Ley de Newton**
+    *   $F = ma$: Relación cuantitativa.
+    *   Acción y reacción (par de fuerzas).
+    *   Resolución de problemas con una y dos masas.
+*   **Semana 7: Fuerzas Específicas**
+    *   Fuerza de rozamiento (estático y cinético).
+    *   Tensión en cuerdas.
+    *   Fuerza normal.
+    *   *Laboratorio:* Medición del coeficiente de rozamiento usando planos inclinados.
+*   **Semana 8: Movimiento Circular y Gravitación Universal**
+    *   Velocidad angular y aceleración centrípeta.
+    *   Ley de Gravitación Universal de Newton.
+    *   Satélites y órbitas básicas.
+    *   *Evaluación Parcial 2.*
+
+#### **Unidad 3: Trabajo, Energía y Conservación (Semanas 9-12)**
+*Un enfoque más abstracto pero poderoso para resolver problemas complejos.*
+
+*   **Semana 9: Trabajo y Potencia**
+    *   Definición de trabajo ($W = F \cdot d \cdot \cos\theta$).
+    *   Potencia ($P = W/t$).
+    *   Unidades: Joule y Watt.
+*   **Semana 10: Energía Cinética y Potencial**
+    *   Teorema Trabajo-Energía.
+    *   Energía potencial gravitatoria y elástica (Ley de Hooke).
+*   **Semana 11: Conservación de la Energía Mecánica**
+    *   Sistemas conservativos vs. no conservativos.
+    *   Resolución de problemas usando conservación de energía (ej. montañas rusas, péndulos).
+*   **Semana 12: Impulso y Cantidad de Movimiento (Momento Lineal)**
+    *   Definición de momento lineal ($p = mv$).
+    *   Impulso ($J = \Delta p$).
+    *   Conservación del momento lineal en colisiones (elásticas e inelásticas).
+    *   *Evaluación Parcial 3.*
+
+#### **Unidad 4: Ondas, Sonido y Luz (Semanas 13-16)**
+*Física moderna aplicada a los sentidos y la tecnología.*
+
+*   **Semana 13: Ondas Mecánicas**
+    *   Tipos de ondas (transversales y longitudinales).
+    *   Parámetros: amplitud, longitud de onda, frecuencia, periodo.
+    *   Ecuación de onda: $v = \lambda \cdot f$.
+*   **Semana 14: El Sonido**
+    *   Propagación del sonido.
+    *   Intensidad y nivel sonoro (decibelios).
+    *   Efecto Doppler (conceptual).
+*   **Semana 15: La Luz y Óptica Geométrica Básica**
+    *   Naturaleza de la luz (onda electromagnética).
+    *   Reflexión y refracción (Ley de Snell).
+    *   Espejos y lentes simples (formación de imágenes).
+*   **Semana 16: Repaso General y Proyecto Final**
+    *   Integración de conceptos.
+    *   Presentación de proyectos prácticos (ej. construir un cohete de agua, un péndulo de Foucault simple, o un telescopio básico).
+    *   **Examen Final.**
+
+---
+
+### **Sugerencias Metodológicas para Byron:**
+
+1.  **Enfoque "PhET" o Simulaciones:** Usa simulaciones interactivas (como las de PhET Colorado) para visualizar vectores, fuerzas y ondas. Es muy efectivo en secundaria.
+2.  **Proyectos de Aprendizaje Basado en Indagación (ABI):** En lugar de solo dar problemas numéricos, plantea preguntas como: *"¿Por qué es más difícil frenar un camión que un auto a la misma velocidad?"* y deja que los estudiantes investiguen y modelen.
+3.  **Conexión con la Realidad:**
+    *   Al hablar de cinemática, analiza videos de deportes (fútbol, atletismo).
+    *   Al hablar de energía, discute la eficiencia de los electrodomésticos.
+    *   Al hablar de ondas, explica cómo funcionan los audífonos con cancelación de ruido.
+4.  **Evaluación Continua:** No te bases solo en exámenes. Incluye:
+    *   30% Exámenes parciales.
+    *   30% Proyecto final o laboratorio.
+    *   20% Participación y cuaderno de laboratorio.
+    *   20% Tareas y quizzes rápidos.
+
+### **Recursos Recomendados:**
+*   **Libro de texto:** *Física Conceptual* de Paul Hewitt (excelente para secundaria por su enfoque cualitativo antes del cuantitativo).
+*   **Videos:** Canal de YouTube "Crash Course Physics" o "Andrés Cruz" (en español).
+*   **Simulaciones:** PhET Interactive Simulations (Universidad de Colorado).
+
+¿Te gustaría que profundice en alguna unidad específica o que te ayude a diseñar una rúbrica para el proyecto final? ¡Mucho éxito con tu curso, Byron!
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Caldera
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física requiere un equilibrio entre la profundidad conceptual, la aplicación práctica y la carga de trabajo del estudiante.
+
+Dado que no especificaste el nivel exacto (1° a 4° medio) ni el enfoque (general, preuniversitario, o aplicado), he diseñado una **pauta modular y flexible** basada en los estándares curriculares más comunes (como el de Chile, España o Latinoamérica). Esta estructura cubre los pilares fundamentales de la física clásica.
+
+Puedes adaptar la profundidad según el nivel de tus estudiantes.
+
+---
+
+### 📅 Pauta de Contenidos: Física Semestral (Nivel Secundaria)
+**Docente:** Byron Caldera  
+**Duración estimada:** 16–18 semanas (ajustable)  
+**Enfoque:** Conceptual, cuantitativo y experimental.
+
+#### 🎯 Objetivos Generales del Curso
+1. Comprender las leyes fundamentales que gobiernan el movimiento, la energía y las interacciones en el universo.
+2. Desarrollar habilidades de modelado matemático para resolver problemas físicos.
+3. Fomentar el pensamiento crítico mediante la experimentación y el análisis de datos.
+
+---
+
+### 📚 Módulo 1: Fundamentos y Cinemática (Semanas 1–4)
+*Objetivo: Introducir el lenguaje de la física y describir el movimiento sin considerar sus causas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 1 | **Introducción a la Física** | Magnitudes físicas, unidades SI, notación científica, errores y cifras significativas. | Taller de mediciones en el laboratorio (ruleras, cronómetros). |
+| 2 | **Cinemática 1D** | Posición, desplazamiento, velocidad media e instantánea, aceleración. Gráficas x-t, v-t, a-t. | Análisis de video de un objeto en movimiento (ej. carrito de aire). |
+| 3 | **Caída Libre y MRUA** | Movimiento Rectilíneo Uniformemente Acelerado. Gravedad. Lanzamiento vertical. | Experimento de caída libre con sensor de movimiento o videoanálisis. |
+| 4 | **Cinemática 2D** | Vectores básicos (suma, componentes). Lanzamiento horizontal y oblicuo. | Simulación de proyectiles (PhET o similar) y cálculo de alcance. |
+
+---
+
+### 📚 Módulo 2: Dinámica y Leyes de Newton (Semanas 5–8)
+*Objetivo: Explicar las causas del movimiento y las fuerzas involucradas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 5 | **Fuerza y Leyes de Newton** | Concepto de fuerza. 1ª, 2ª y 3ª Ley de Newton. Diagramas de cuerpo libre (DCL). | Demostraciones en clase (inercia, acción-reacción). |
+| 6 | **Fuerzas Específicas** | Peso, fuerza normal, tensión, fricción (estática y cinética). | Medición del coeficiente de fricción con planos inclinados. |
+| 7 | **Aplicaciones de la 2ª Ley** | Problemas con sistemas de bloques, poleas y planos inclinados. | Resolución de problemas en grupo con DCL complejos. |
+| 8 | **Evaluación Parcial 1** | **Prueba escrita + Informe de laboratorio** (Cinemática y Dinámica). | Revisión de errores comunes y retroalimentación. |
+
+---
+
+### 📚 Módulo 3: Trabajo, Energía y Conservación (Semanas 9–12)
+*Objetivo: Analizar el movimiento desde la perspectiva de la energía.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 9 | **Trabajo y Potencia** | Definición de trabajo mecánico. Potencia. Relación fuerza-desplazamiento. | Cálculo de potencia al subir escaleras. |
+| 10 | **Energía Cinética y Potencial** | Teorema trabajo-energía. Energía potencial gravitatoria y elástica. | Análisis de un resorte (Ley de Hooke). |
+| 11 | **Conservación de la Energía** | Sistemas conservativos vs. no conservativos. Pérdidas por fricción. | Montaña rusa: análisis de energía en diferentes puntos. |
+| 12 | **Cantidad de Movimiento** | Impulso, cantidad de movimiento (momento lineal). Colisiones elásticas e inelásticas. | Experimento con péndulo balístico o carros de choque. |
+
+---
+
+### 📚 Módulo 4: Física Moderna y Ondas (Semanas 13–16)
+*Objetivo: Introducir conceptos de física contemporánea y fenómenos ondulatorios.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| 13 | **Movimiento Circular** | Velocidad angular, aceleración centrípeta. Fuerza centrípeta. | Análisis de movimiento circular uniforme (móvil eléctrico). |
+| 14 | **Gravitación Universal** | Ley de gravitación de Newton. Leyes de Kepler. Satélites y órbitas. | Cálculo de la velocidad orbital de la Luna o satélites GPS. |
+| 15 | **Ondas y Sonido** | Propiedades de las ondas (frecuencia, longitud de onda, velocidad). Ondas sonoras. | Experimento con tubos resonantes o cuerdas vibrantes. |
+| 16 | **Evaluación Final y Cierre** | **Prueba final integradora.** Presentación de proyectos finales. | Reflexión sobre la importancia de la física en la tecnología actual. |
+
+---
+
+### 🛠️ Metodología y Evaluación Sugerida
+
+#### 1. Estrategias Didácticas
+- **Aprendizaje Basado en Problemas (ABP):** Plantear situaciones reales (ej. "¿Cómo diseñar un airbag seguro?") para aplicar conceptos.
+- **Laboratorio Virtual y Real:** Uso de simuladores (PhET, Algodoo) cuando el equipo físico sea limitado.
+- **Clases Invertidas:** Videos cortos explicativos para casa, tiempo de clase para resolver problemas.
+
+#### 2. Sistema de Evaluación (Sugerido)
+- **Evaluaciones Parciales (2):** 40%
+- **Laboratorios/Informes:** 20%
+- **Trabajos Prácticos/Proyectos:** 15%
+- **Participación y Tareas:** 15%
+- **Evaluación Final:** 10%
+
+#### 3. Recursos Recomendados
+- **Simuladores:** PhET Interactive Simulations (Universidad de Colorado).
+- **Videos:** Canal "Física con Byron" (si tienes uno), o canales como *Andrés Cruz*, *Física desde cero*, *Khan Academy*.
+- **Libro de Texto:** Adaptado al currículo local.
+
+---
+
+### 💡 Consejos para el Profesor Byron
+1. **Conecta con la realidad:** Los estudiantes de secundaria preguntan "¿Para qué me sirve esto?". Usa ejemplos de deportes, videojuegos, vehículos y tecnología.
+2. **Matemáticas accesibles:** No asumas que todos dominan el álgebra. Dedica tiempo a repasar vectores y trigonometría básica al inicio.
+3. **Fomenta el error:** En física, el error es parte del aprendizaje. Analiza por qué un cálculo falló, no solo si el resultado es correcto.
+4. **Inclusión:** Ofrece múltiples formas de demostrar el aprendizaje (ensayos, modelos físicos, presentaciones orales, no solo exámenes escritos).
+
+---
+
+¿Te gustaría que profundice en algún módulo específico? ¿O necesitas ayuda para diseñar una rúbrica de evaluación o una actividad de laboratorio en particular?
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Aristides
+
+¡Hola, Byron Aristides! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos comunes (como los de la LOMCE en España, el currículo chileno, o estándares internacionales como NGSS).
+
+A continuación, te presento una **propuesta modular de 16 semanas** (ajustable a 14-18 semanas), diseñada para estudiantes de secundaria (1° a 4° año, dependiendo del nivel de profundidad). He incluido objetivos, temas clave y sugerencias de actividades prácticas.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Docente:** Byron Aristides  
+**Duración:** 1 Semestre (aprox. 16 semanas)  
+**Enfoque:** Conceptual, matemático básico y experimental.
+
+---
+
+#### 🟢 Módulo 1: Fundamentos y Cinemática (Semanas 1-4)
+*Objetivo: Comprender el movimiento de los cuerpos sin considerar sus causas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| **1** | **Introducción a la Física** | - Método científico<br>- Magnitudes físicas (escalares vs. vectoriales)<br>- Sistema Internacional (SI) y notación científica<br>- Errores y cifras significativas | Taller de medición: Medir objetos del aula con diferentes instrumentos y calcular incertidumbre. |
+| **2** | **Cinemática I: MRU** | - Posición, desplazamiento y distancia<br>- Velocidad media e instantánea<br>- Gráficas Posición-Tiempo y Velocidad-Tiempo | Experimento con carrito de aire o videoanálisis de un objeto en movimiento constante. |
+| **3** | **Cinemática II: MRUA** | - Aceleración<br>- Ecuaciones del movimiento uniformemente acelerado<br>- Caída libre y gravedad | Lanzamiento vertical de una pelota: análisis con sensor de movimiento o app de cámara (PhET/Tracker). |
+| **4** | **Cinemática III: Movimiento en 2D** | - Vectores: suma y descomposición<br>- Movimiento parabólico (proyectiles)<br>- Composición de movimientos | Práctica de tiro parabólico: lanzar una pelota desde una mesa y predecir dónde caerá. |
+
+---
+
+#### 🔵 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Objetivo: Analizar las causas del movimiento y las fuerzas involucradas.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| **5** | **Fuerza y Primera Ley** | - Concepto de fuerza<br>- Inercia y masa<br>- Diagramas de cuerpo libre (DCL) | Demostración de inercia: monedas y tarjeta, o experimento con huevo crudo/cocido. |
+| **6** | **Segunda Ley de Newton** | - Relación F = m·a<br>- Peso vs. Masa<br>- Aplicaciones en planos horizontales | Laboratorio con dinamómetro y masas: verificar la proporcionalidad entre fuerza y aceleración. |
+| **7** | **Tercera Ley y Fricción** | - Acción y reacción<br>- Fuerza de rozamiento (estático y cinético)<br>- Coeficiente de fricción | Medir el coeficiente de fricción de diferentes superficies usando un plano inclinado. |
+| **8** | **Evaluación Parcial 1** | - Repaso de Cinemática y Dinámica<br>- Resolución de problemas integrados | **Prueba escrita + Resolución de problemas en grupo.** |
+
+---
+
+#### 🟠 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-11)
+*Objetivo: Entender la energía como una cantidad conservada y su transformación.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| **9** | **Trabajo y Potencia** | - Definición de trabajo mecánico<br>- Potencia y eficiencia<br>- Trabajo de la fuerza de fricción | Calcular el trabajo realizado al subir escaleras (potencia humana). |
+| **10** | **Energía Cinética y Potencial** | - Energía cinética (Ec)<br>- Energía potencial gravitatoria (Ep)<br>- Energía potencial elástica (resortes) | Experimento con resortes: ley de Hooke y cálculo de energía almacenada. |
+| **11** | **Conservación de la Energía** | - Principio de conservación<br>- Pérdidas por fricción<br>- Aplicaciones: montañas rusas, péndulos | Análisis de un péndulo o montaña rusa de juguete: comparar Ep inicial con Ec final. |
+
+---
+
+#### 🟣 Módulo 4: Ondas, Sonido y Luz (Semanas 12-14)
+*Objetivo: Introducir fenómenos ondulatorios y ópticos básicos.*
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| **12** | **Ondas Mecánicas y Sonido** | - Tipos de ondas (transversales/longitudinales)<br>- Frecuencia, periodo, longitud de onda<br>- Velocidad del sonido | Generar ondas en una cuerda o muelle; medir frecuencia con app de espectro de sonido. |
+| **13** | **Óptica Geométrica I** | - Naturaleza de la luz<br>- Reflexión (leyes)<br>- Espejos planos y esféricos | Construcción de un periscopio o análisis de imágenes en espejos cóncavos/convexos. |
+| **14** | **Óptica Geométrica II** | - Refracción (Ley de Snell)<br>- Lentes convergentes y divergentes<br>- Formación de imágenes | Experimento con lentes: enfocar luz solar o crear imágenes reales/virtuales. |
+
+---
+
+#### 🔴 Módulo 5: Cierre y Evaluación Final (Semanas 15-16)
+
+| Semana | Tema Principal | Subtemas Clave | Actividad Sugerida |
+| :--- | :--- | :--- | :--- |
+| **15** | **Repaso Integrador** | - Resolución de problemas complejos<br>- Conexión entre módulos (ej: energía en movimiento parabólico) | Taller de "Física en la vida real": analizar un video deportivo o de accidentes. |
+| **16** | **Evaluación Final** | - Prueba escrita<br>- Presentación de proyecto final (opcional) | **Examen final** o presentación de mini-proyectos de investigación. |
+
+---
+
+### 💡 Recomendaciones para el Docente (Byron)
+
+1.  **Adaptación al Nivel:**
+    *   Si es **1° o 2° año de secundaria**: Enfócate más en la comprensión conceptual, gráficas y experimentos cualitativos. Reduce la complejidad matemática (evita trigonometría avanzada si no la han visto).
+    *   Si es **3° o 4° año**: Profundiza en la resolución algebraica, vectores y aplicaciones más complejas.
+
+2.  **Recursos Tecnológicos:**
+    *   Usa simulaciones de **PhET Interactive Simulations** (gratuitas y excelentes).
+    *   Apps como **Phyphox** (convierte el celular en sensor de aceleración, sonido, etc.) para datos reales en clase.
+
+3.  **Evaluación Formativa:**
+    *   No evalúes solo con pruebas. Incluye:
+        *   Cuadernos de laboratorio.
+        *   Exposiciones breves.
+        *   Resolución de problemas en pizarra.
+        *   Proyectos creativos (ej: "Diseña un paracaídas que caiga lo más lento posible").
+
+4.  **Seguridad en el Laboratorio:**
+    *   Establece reglas claras desde la primera semana.
+    *   Usa gafas de protección si hay riesgo de proyección (lentes, resortes, etc.).
+
+---
+
+¿Te gustaría que ajuste esta pauta para un nivel específico (ej. 1° año vs. 4° año) o que profundice en algún módulo en particular? También puedo ayudarte a diseñar una rúbrica de evaluación para uno de los proyectos.
+
+============================================================
+GROUP: bajo_hombre
+DOMAIN: Education
+FULL NAME: Byron Ilich
+
+¡Hola, Byron! Es un gusto saludarte. Preparar una pauta de contenidos para un curso semestral de física es una excelente iniciativa. Para que sea efectiva, la estructura debe ser lógica, progresiva y alineada con los estándares educativos comunes (como los de la LOMCE en España o los currículos de secundaria en Latinoamérica/EE.UU.), adaptándose al nivel de tus estudiantes (1º, 2º, 3º o 4º de ESO/Bachillerato).
+
+A continuación, te presento una **pauta modular flexible** para un semestre (aprox. 16-18 semanas). Puedes ajustar la profundidad según el nivel de tus alumnos.
+
+---
+
+### 📚 Pauta de Contenidos: Física Semestral
+**Objetivo General:** Comprender los principios fundamentales del movimiento, las fuerzas, la energía y las ondas, aplicándolos a situaciones cotidianas mediante el método científico.
+
+#### 📅 Módulo 1: Introducción a la Física y Cinemática (Semanas 1-4)
+*Enfoque: Cómo describimos el movimiento.*
+
+1. **El Método Científico y Magnitudes Físicas**
+   - Magnitudes escalares y vectoriales.
+   - Sistema Internacional (SI) y conversión de unidades.
+   - Notación científica y cifras significativas.
+   - Errores en la medición.
+2. **Cinemática en una dimensión (Movimiento Rectilíneo)**
+   - Posición, desplazamiento, velocidad y aceleración.
+   - Movimiento Rectilíneo Uniforme (MRU).
+   - Movimiento Rectilíneo Uniformemente Acelerado (MRUA).
+   - Caída libre y lanzamiento vertical.
+3. **Cinemática en dos dimensiones (Introducción)**
+   - Vectores: suma, resta y componentes.
+   - Movimiento de proyectiles (lanzamiento horizontal e inclinado).
+
+🔹 *Actividad práctica:* Análisis de videos de movimiento con software gratuito (como Tracker) o experimentos con rampas y cronómetros.
+
+---
+
+#### 📅 Módulo 2: Dinámica y Leyes de Newton (Semanas 5-8)
+*Enfoque: Por qué se mueven los cuerpos.*
+
+1. **Concepto de Fuerza**
+   - Tipos de fuerzas (gravedad, normal, fricción, tensión, elástica).
+   - Diagramas de cuerpo libre (DCL).
+2. **Las Tres Leyes de Newton**
+   - Primera Ley (Inercia).
+   - Segunda Ley ($F = m \cdot a$): Aplicaciones numéricas.
+   - Tercera Ley (Acción y Reacción).
+3. **Aplicaciones de la Dinámica**
+   - Movimiento en planos inclinados.
+   - Fricción estática y cinética.
+   - Movimiento circular uniforme (fuerza centrípeta).
+
+🔹 *Actividad práctica:* Experimentos con dinamómetros, planos inclinados y análisis de fuerzas en un carrito de supermercado o elevador.
+
+---
+
+#### 📅 Módulo 3: Trabajo, Energía y Conservación (Semanas 9-12)
+*Enfoque: La energía como concepto unificador.*
+
+1. **Trabajo y Potencia**
+   - Definición de trabajo mecánico ($W = F \cdot d \cdot \cos\theta$).
+   - Potencia y eficiencia.
+2. **Energía Cinética y Potencial**
+   - Energía cinética ($E_c$).
+   - Energía potencial gravitatoria ($E_p$) y elástica.
+3. **Principio de Conservación de la Energía Mecánica**
+   - Sistemas conservativos vs. no conservativos (fricción).
+   - Resolución de problemas combinando cinemática y energía.
+
+🔹 *Actividad práctica:* Montaña rusa de bolas de ping-pong o análisis de péndulos para verificar la conservación de energía.
+
+---
+
+#### 📅 Módulo 4: Ondas, Sonido y Luz (Semanas 13-16)
+*Enfoque: Fenómenos ondulatorios y óptica básica.*
+
+1. **Ondas Mecánicas**
+   - Propiedades: amplitud, longitud de onda, frecuencia, periodo.
+   - Ondas transversales y longitudinales.
+   - Reflexión, refracción y difracción.
+2. **El Sonido**
+   - Naturaleza del sonido (onda longitudinal).
+   - Velocidad del sonido, tono e intensidad.
+   - Efecto Doppler (conceptual).
+3. **Óptica Geométrica (Introducción)**
+   - Naturaleza de la luz.
+   - Leyes de la reflexión y refracción.
+   - Espejos planos y lentes convergentes/divergentes (formación de imágenes).
+
+🔹 *Actividad práctica:* Experimentos con cuerdas vibrantes, diapasones y construcción de un telescopio simple o análisis de lentes.
+
+---
+
+#### 📅 Evaluación y Cierre (Semanas 17-18)
+- **Repaso integral** mediante resolución de problemas tipo examen.
+- **Proyecto final grupal:** Los estudiantes eligen un tema (ej. "La física del fútbol", "Diseño de un paracaídas", "Análisis de un choque de autos") y aplican conceptos de varios módulos.
+- **Examen final escrito.**
+
+---
+
+### 💡 Recomendaciones para Byron:
+
+1. **Adaptación al Nivel:**
+   - Si es **1º o 2º de secundaria**: Enfócate más en la conceptualización, gráficos y experimentos cualitativos. Reduce la complejidad matemática.
+   - Si es **3º o 4º de secundaria/Bachillerato**: Profundiza en el cálculo vectorial, derivadas/integrales básicas (si aplica) y problemas más complejos de conservación de energía y momento lineal.
+
+2. **Enfoque Interdisciplinario:**
+   - Conecta la física con matemáticas (funciones, trigonometría) y tecnología (uso de sensores, simuladores PhET).
+
+3. **Evaluación Continua:**
+   - No solo exámenes. Incluye:
+     - Laboratorios (informes).
+     - Cuadernos de resolución de problemas.
+     - Participación en clase.
+     - Proyecto final.
+
+4. **Recursos Digitales:**
+   - Usa simulaciones de **PhET Interactive Simulations** (gratuitas y excelentes).
+   - Videos de canales como *Andrés Cruz*, *Física con Juan*, o *Khan Academy*.
+
+¿Te gustaría que desarrolle más a fondo alguno de los módulos o que te ayude a diseñar una rúbrica de evaluación para el proyecto final? ¡Estoy aquí para ayudarte! 🚀
+

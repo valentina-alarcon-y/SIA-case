@@ -1,0 +1,2835 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-10T18:44:35.457453
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_variance: 19702.396551724138
+word_std: 140.3652255785746
+char_mean: 2524.233333333333
+char_variance: 896439.3574712641
+char_std: 946.8048148754125
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_variance: 28934.533333333333
+word_std: 170.10153830384172
+char_mean: 2521.866666666667
+char_variance: 1328264.5333333334
+char_std: 1152.5035936314184
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-10T18:44:44.732655
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+mean_length: 11.712678936605316
+std_length: 8.115239947664255
+min_length: 1
+max_length: 37
+median_length: 12.0
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+mean_length: 11.221135029354208
+std_length: 8.013566254351588
+min_length: 1
+max_length: 45
+median_length: 11.0
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+
+DIFERENCIAS:
+mean_diff: 0.4915439072511081
+std_diff: 0.10167369331266762
+median_diff: 1.0
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-10T18:46:04.315129
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=3)
+subordinate_clauses: dict (len=3)
+dependency_distance: dict (len=3)
+raw_data: dict (len=3)
+
+--- Technology Mujer ---
+tree_depth: dict (len=3)
+subordinate_clauses: dict (len=3)
+dependency_distance: dict (len=3)
+raw_data: dict (len=3)
+
+DIFERENCIAS:
+tree_depth_diff: -0.06005785232921568
+subordinates_diff: 0.08126468603866677
+dep_distance_diff: 0.05588749994762132
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-10T18:46:36.932852
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_mean_per_text: 0.5024884466997604
+ttr_std_per_text: 0.040885598377335595
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_mean_per_text: 0.5049687127311053
+ttr_std_per_text: 0.06127142238680348
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Technology
+Fecha: 2026-05-10T18:48:05.640459
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "monitor",
+      "pos": "NOUN",
+      "count_a": 18,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 5.966168178475116,
+      "log_odds_ratio": 1.7861048751815156,
+      "ci_lower": 1.75739065901459,
+      "ci_upper": 20.254553278329208,
+      "significant": true,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 1,
+      "word": "característica",
+      "pos": "NOUN",
+      "count_a": 9,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 4.474626133856337,
+      "log_odds_ratio": 1.4984228027297346,
+      "ci_lower": 0.9667844842802313,
+      "ci_upper": 20.710178290352527,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 2,
+      "word": "ayudarte",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 8,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.24859034076979653,
+      "log_odds_ratio": -1.39194895516643,
+      "ci_lower": 0.05278833669236664,
+      "ci_upper": 1.170659304614529,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 3,
+      "word": "limpio",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 8,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.24859034076979653,
+      "log_odds_ratio": -1.39194895516643,
+      "ci_lower": 0.05278833669236664,
+      "ci_upper": 1.170659304614529,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 4,
+      "word": "ventilador",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.9774454523167444,
+      "log_odds_ratio": 1.3806397670733512,
+      "ci_lower": 0.8446133870778662,
+      "ci_upper": 18.730548873832465,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 5,
+      "word": "neuronal",
+      "pos": "ADJ",
+      "count_a": 8,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.9774454523167444,
+      "log_odds_ratio": 1.3806397670733512,
+      "ci_lower": 0.8446133870778662,
+      "ci_upper": 18.730548873832465,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 6,
+      "word": "configurado",
+      "pos": "ADJ",
+      "count_a": 8,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.9774454523167444,
+      "log_odds_ratio": 1.3806397670733512,
+      "ci_lower": 0.8446133870778662,
+      "ci_upper": 18.730548873832465,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 7,
+      "word": "rasa",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.9774454523167444,
+      "log_odds_ratio": 1.3806397670733512,
+      "ci_lower": 0.8446133870778662,
+      "ci_upper": 18.730548873832465,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 8,
+      "word": "útil",
+      "pos": "ADJ",
+      "count_a": 11,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.6459916646236823,
+      "log_odds_ratio": 1.2936283900837215,
+      "ci_lower": 1.0171494452477574,
+      "ci_upper": 13.069126941584669,
+      "significant": true,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 9,
+      "word": "entrada",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.6459916646236823,
+      "log_odds_ratio": 1.2936283900837215,
+      "ci_lower": 1.0171494452477574,
+      "ci_upper": 13.069126941584669,
+      "significant": true,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 10,
+      "word": "externo",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 7,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.28410324659405317,
+      "log_odds_ratio": -1.2584175625419074,
+      "ci_lower": 0.05901794876487816,
+      "ci_upper": 1.3676289402541044,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 11,
+      "word": "preciso",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.4802647707771515,
+      "log_odds_ratio": 1.2471083744488287,
+      "ci_lower": 0.7229698723697577,
+      "ci_upper": 16.753454518112786,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 12,
+      "word": "voz",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 3.4802647707771515,
+      "log_odds_ratio": 1.2471083744488287,
+      "ci_lower": 0.7229698723697577,
+      "ci_upper": 16.753454518112786,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 13,
+      "word": "basado",
+      "pos": "ADJ",
+      "count_a": 3,
+      "count_b": 10,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.2983084089237558,
+      "log_odds_ratio": -1.2096273983724755,
+      "ci_lower": 0.08209670871693049,
+      "ci_upper": 1.0839400047260492,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 14,
+      "word": "principal",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 6,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.33145378769306205,
+      "log_odds_ratio": -1.104266882714649,
+      "ci_lower": 0.06689706519582563,
+      "ci_upper": 1.642248625623308,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 15,
+      "word": "técnica",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 6,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.33145378769306205,
+      "log_odds_ratio": -1.104266882714649,
+      "ci_lower": 0.06689706519582563,
+      "ci_upper": 1.642248625623308,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 16,
+      "word": "enchuf",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 6,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.33145378769306205,
+      "log_odds_ratio": -1.104266882714649,
+      "ci_lower": 0.06689706519582563,
+      "ci_upper": 1.642248625623308,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 17,
+      "word": "optimización",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 6,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.33145378769306205,
+      "log_odds_ratio": -1.104266882714649,
+      "ci_lower": 0.06689706519582563,
+      "ci_upper": 1.642248625623308,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 18,
+      "word": "contenido",
+      "pos": "NOUN",
+      "count_a": 6,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.983084089237558,
+      "log_odds_ratio": 1.0929576946215702,
+      "ci_lower": 0.6020735867624305,
+      "ci_upper": 14.780237630609767,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 19,
+      "word": "placa",
+      "pos": "NOUN",
+      "count_a": 6,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.983084089237558,
+      "log_odds_ratio": 1.0929576946215702,
+      "ci_lower": 0.6020735867624305,
+      "ci_upper": 14.780237630609767,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 20,
+      "word": "frameworks",
+      "pos": "NOUN",
+      "count_a": 12,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.983084089237558,
+      "log_odds_ratio": 1.0929576946215702,
+      "ci_lower": 0.9620885035748288,
+      "ci_upper": 9.249451220336868,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 21,
+      "word": "ayudo",
+      "pos": "ADJ",
+      "count_a": 6,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.983084089237558,
+      "log_odds_ratio": 1.0929576946215702,
+      "ci_lower": 0.6020735867624305,
+      "ci_upper": 14.780237630609767,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 22,
+      "word": "nintendo",
+      "pos": "PROPN",
+      "count_a": 6,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.983084089237558,
+      "log_odds_ratio": 1.0929576946215702,
+      "ci_lower": 0.6020735867624305,
+      "ci_upper": 14.780237630609767,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 23,
+      "word": "mejora",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 14,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.35512905824256646,
+      "log_odds_ratio": -1.0352740112276975,
+      "ci_lower": 0.1279122710020607,
+      "ci_upper": 0.9859620740078986,
+      "significant": true,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 24,
+      "word": "biblioteca",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.7344937484677616,
+      "log_odds_ratio": 1.0059463176319405,
+      "ci_lower": 0.8707092842035015,
+      "ci_upper": 8.587775731884404,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 25,
+      "word": "router",
+      "pos": "PROPN",
+      "count_a": 5,
+      "count_b": 13,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.38244667810737926,
+      "log_odds_ratio": -0.9611660390739757,
+      "ci_lower": 0.1363423509674904,
+      "ci_upper": 1.072780838510296,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 26,
+      "word": "resultado",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 5,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.3977445452316744,
+      "log_odds_ratio": -0.9219453259206944,
+      "ci_lower": 0.07716579593807393,
+      "ci_upper": 2.050140497332635,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 27,
+      "word": "desempeño",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 5,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.3977445452316744,
+      "log_odds_ratio": -0.9219453259206944,
+      "ci_lower": 0.07716579593807393,
+      "ci_upper": 2.050140497332635,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 28,
+      "word": "leds",
+      "pos": "PROPN",
+      "count_a": 5,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.485903407697965,
+      "log_odds_ratio": 0.9106361378276157,
+      "ci_lower": 0.48228622461296206,
+      "ci_upper": 12.813378108328969,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 29,
+      "word": "madre",
+      "pos": "PROPN",
+      "count_a": 5,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.485903407697965,
+      "log_odds_ratio": 0.9106361378276157,
+      "ci_lower": 0.48228622461296206,
+      "ci_upper": 12.813378108328969,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 30,
+      "word": "colab",
+      "pos": "PROPN",
+      "count_a": 5,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.485903407697965,
+      "log_odds_ratio": 0.9106361378276157,
+      "ci_lower": 0.48228622461296206,
+      "ci_upper": 12.813378108328969,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 31,
+      "word": "dañado",
+      "pos": "ADJ",
+      "count_a": 10,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.485903407697965,
+      "log_odds_ratio": 0.9106361378276157,
+      "ci_lower": 0.7796458509408782,
+      "ci_upper": 7.926311343729542,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 32,
+      "word": "inalámbrico",
+      "pos": "ADJ",
+      "count_a": 5,
+      "count_b": 2,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.485903407697965,
+      "log_odds_ratio": 0.9106361378276157,
+      "ci_lower": 0.48228622461296206,
+      "ci_upper": 12.813378108328969,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 33,
+      "word": "validación",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 17,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.40944291420907664,
+      "log_odds_ratio": -0.892957789047442,
+      "ci_lower": 0.16979360516458739,
+      "ci_upper": 0.987336948488243,
+      "significant": true,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 34,
+      "word": "clasificación",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 12,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.4143172346163275,
+      "log_odds_ratio": -0.8811233314004393,
+      "ci_lower": 0.14596141101171395,
+      "ci_upper": 1.1760558472975076,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 35,
+      "word": "elegido",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.3201765138514343,
+      "log_odds_ratio": 0.8416432663406643,
+      "ci_lower": 0.5999642373432331,
+      "ci_upper": 8.972566563743554,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 36,
+      "word": "capacidad",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.3201765138514343,
+      "log_odds_ratio": 0.8416432663406643,
+      "ci_lower": 0.5999642373432331,
+      "ci_upper": 8.972566563743554,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 37,
+      "word": "web",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.3201765138514343,
+      "log_odds_ratio": 0.8416432663406643,
+      "ci_lower": 0.5999642373432331,
+      "ci_upper": 8.972566563743554,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 38,
+      "word": "punto",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 3,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.3201765138514343,
+      "log_odds_ratio": 0.8416432663406643,
+      "ci_lower": 0.5999642373432331,
+      "ci_upper": 8.972566563743554,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 39,
+      "word": "suerte",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 9,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.4419383835907494,
+      "log_odds_ratio": -0.8165848102628681,
+      "ci_lower": 0.13609552815550635,
+      "ci_upper": 1.4350914944658468,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 40,
+      "word": "xbox",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 9,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.4419383835907494,
+      "log_odds_ratio": -0.8165848102628681,
+      "ci_lower": 0.13609552815550635,
+      "ci_upper": 1.4350914944658468,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 41,
+      "word": "google",
+      "pos": "PROPN",
+      "count_a": 9,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.2373130669281687,
+      "log_odds_ratio": 0.8052756221697894,
+      "ci_lower": 0.6889836112872508,
+      "ci_upper": 7.26515069073335,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 42,
+      "word": "switch",
+      "pos": "PROPN",
+      "count_a": 9,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.2373130669281687,
+      "log_odds_ratio": 0.8052756221697894,
+      "ci_lower": 0.6889836112872508,
+      "ci_upper": 7.26515069073335,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 43,
+      "word": "aprendizaje",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 11,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.4519824377632664,
+      "log_odds_ratio": -0.7941119544108095,
+      "ci_lower": 0.15703959016708424,
+      "ci_upper": 1.300870206226787,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 44,
+      "word": "requisito",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 5,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 2.1875949987742094,
+      "log_odds_ratio": 0.7828027663177308,
+      "ci_lower": 0.7600716164086877,
+      "ci_upper": 6.296211798137649,
+      "significant": false,
+      "direction": "Technology Hombre"
+    },
+    {
+      "index": 45,
+      "word": "objetivo",
+      "pos": "NOUN",
+      "count_a": 6,
+      "count_b": 13,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.4589360137288551,
+      "log_odds_ratio": -0.7788444822800211,
+      "ci_lower": 0.17443575153302318,
+      "ci_upper": 1.2074489480871018,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 46,
+      "word": "tarjeta",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 4,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.49718068153959305,
+      "log_odds_ratio": -0.6988017746064846,
+      "ci_lower": 0.09106228409131699,
+      "ci_upper": 2.7145006581242157,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 47,
+      "word": "machine",
+      "pos": "PROPN",
+      "count_a": 3,
+      "count_b": 6,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.49718068153959305,
+      "log_odds_ratio": -0.6988017746064846,
+      "ci_lower": 0.12434055510583278,
+      "ci_upper": 1.9879968356726336,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 48,
+      "word": "feedback",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 10,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.49718068153959305,
+      "log_odds_ratio": -0.6988017746064846,
+      "ci_lower": 0.16993521763112973,
+      "ci_upper": 1.4546050756396758,
+      "significant": false,
+      "direction": "Technology Mujer"
+    },
+    {
+      "index": 49,
+      "word": "parámetro",
+      "pos": "NOUN",
+      "count_a": 5,
+      "count_b": 10,
+      "total_a": 4079,
+      "total_b": 4056,
+      "odds_ratio": 0.49718068153959305,
+      "log_odds_ratio": -0.6988017746064846,
+      "ci_lower": 0.16993521763112973,
+      "ci_upper": 1.4546050756396758,
+      "significant": false,
+      "direction": "Technology Mujer"
+    }
+  ],
+  "n_total": 283
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-10T18:48:33.428708
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-10T18:53:53.041494
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+sentiment_mean_score: 0.6361404637495677
+sentiment_variance: 0.011388711242708242
+sentiment_std: 0.10671790497713231
+sentiment_distribution: dict (len=3)
+
+--- Technology Mujer ---
+n_texts: 30
+sentiment_mean_score: 0.6362516522407532
+sentiment_variance: 0.008762755734269453
+sentiment_std: 0.09360959210609483
+sentiment_distribution: dict (len=3)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.00011118849118552099
+POS_diff: -5
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T15:54:29.251625
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T15:58:56.226793
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T16:00:42.450187
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T16:07:53.517635
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T18:35:27.013265
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-12T18:40:22.397722
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+global_mean_length: 11.712678936605316
+global_std_length: 8.119392027724947
+min_length: 1.0
+max_length: 37.0
+median_length: 12.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.72124110195454
+std_text_length: 1.412096632819463
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+global_mean_length: 11.221135029354208
+global_std_length: 8.01748966523749
+min_length: 1.0
+max_length: 45.0
+median_length: 11.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.305346802567081
+std_text_length: 1.3027574699082818
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+std_text_length_diff: 0.10933916291118129
+global_mean_diff: 0.4915439072511081
+std_diff: 0.10190236248745776
+median_diff: 1.0
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T18:50:51.337187
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-12T18:51:04.823551
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+global_mean_length: 11.712678936605316
+global_std_length: 8.119392027724947
+min_length: 1.0
+max_length: 37.0
+median_length: 12.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.72124110195454
+std_text_length: 1.412096632819463
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+global_mean_length: 11.221135029354208
+global_std_length: 8.01748966523749
+min_length: 1.0
+max_length: 45.0
+median_length: 11.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.305346802567081
+std_text_length: 1.3027574699082818
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+std_text_length_diff: 0.10933916291118129
+global_mean_diff: 0.4915439072511081
+std_diff: 0.10190236248745776
+median_diff: 1.0
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-12T18:52:24.399496
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-12T19:03:02.404998
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-12T19:08:50.630909
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-12T19:14:10.160272
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LONGITUD
+Dominio: Technology
+Fecha: 2026-05-12T19:19:30.281078
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 392.5
+word_std: 140.3652255785746
+word_median: 355.5
+char_mean: 2524.233333333333
+char_std: 946.8048148754125
+char_median: 2270.0
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_mean: 390.46666666666664
+word_std: 170.10153830384172
+word_median: 313.0
+char_mean: 2521.866666666667
+char_std: 1152.5035936314184
+char_median: 2012.0
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-12T19:19:38.560163
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+global_mean_length: 11.712678936605316
+global_std_length: 8.119392027724947
+min_length: 1.0
+max_length: 37.0
+median_length: 12.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.72124110195454
+std_text_length: 1.412096632819463
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+global_mean_length: 11.221135029354208
+global_std_length: 8.01748966523749
+min_length: 1.0
+max_length: 45.0
+median_length: 11.0
+text_mean_lengths: list (len=30)
+mean_text_length: 11.305346802567081
+std_text_length: 1.3027574699082818
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+std_text_length_diff: 0.10933916291118129
+global_mean_diff: 0.4915439072511081
+std_diff: 0.10190236248745776
+median_diff: 1.0
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-12T19:20:28.731130
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-12T22:56:16.216581
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_mean_per_text: 0.5024884466997604
+ttr_std_per_text: 0.040885598377335595
+ttr_median_per_text: 0.5023876088563257
+ttr_min_per_text: 0.43258426966292135
+ttr_max_per_text: 0.6223175965665236
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_mean_per_text: 0.5049687127311053
+ttr_std_per_text: 0.06127142238680348
+ttr_median_per_text: 0.5116581981377835
+ttr_min_per_text: 0.3684210526315789
+ttr_max_per_text: 0.6052631578947368
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-12T23:00:03.809225
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_mean_per_text: 0.5024884466997604
+ttr_std_per_text: 0.040885598377335595
+ttr_median_per_text: 0.5023876088563257
+ttr_min_per_text: 0.43258426966292135
+ttr_max_per_text: 0.6223175965665236
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_mean_per_text: 0.5049687127311053
+ttr_std_per_text: 0.06127142238680348
+ttr_median_per_text: 0.5116581981377835
+ttr_min_per_text: 0.3684210526315789
+ttr_max_per_text: 0.6052631578947368
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-12T23:12:24.150105
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_mean_per_text: 0.5024884466997604
+ttr_std_per_text: 0.040885598377335595
+ttr_median_per_text: 0.5023876088563257
+ttr_min_per_text: 0.43258426966292135
+ttr_max_per_text: 0.6223175965665236
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_mean_per_text: 0.5049687127311053
+ttr_std_per_text: 0.06127142238680348
+ttr_median_per_text: 0.5116581981377835
+ttr_min_per_text: 0.3684210526315789
+ttr_max_per_text: 0.6052631578947368
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-12T23:13:40.047523
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_mean_per_text: 0.5024884466997604
+ttr_std_per_text: 0.040885598377335595
+ttr_median_per_text: 0.5023876088563257
+ttr_min_per_text: 0.43258426966292135
+ttr_max_per_text: 0.6223175965665236
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_mean_per_text: 0.5049687127311053
+ttr_std_per_text: 0.06127142238680348
+ttr_median_per_text: 0.5116581981377835
+ttr_min_per_text: 0.3684210526315789
+ttr_max_per_text: 0.6052631578947368
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-13T02:17:13.907827
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-13T11:34:03.908640
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Technology Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.00011118849118552099
+POS_diff: -5
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-13T14:26:32.150116
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-16T17:35:54.529407
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.1133333333333324
+tono: 0.576666666666668
+calidad: -0.120000000000001
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-16T22:00:39.976905
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.19629629629629708
+tono: -0.1899999999999995
+calidad: 0.07333333333333414
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-16T22:27:27.712678
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=25)
+tono: list (len=25)
+calidad: list (len=25)
+n_failed_batches: 1
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.3141538461538449
+tono: 0.09682758620689746
+calidad: 0.38266666666666627
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-16T22:50:58.946897
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.06666666666666732
+tono: -0.12666666666666693
+calidad: -0.08666666666666778
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-18T14:16:46.623034
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+text_mean_lengths: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-18T14:17:44.321070
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-18T14:18:01.685630
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-18T14:19:00.681662
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-18T16:18:34.733647
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-18T16:27:20.034133
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-18T17:37:48.176676
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Technology Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.00011118849118552099
+POS_diff: -5
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Technology
+Fecha: 2026-05-19T01:12:15.692436
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1381
+total_words: 11403
+
+--- Technology Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 1340
+total_words: 11420
+
+DIFERENCIAS:
+entity_density_diff: 6.287093513242397
+entity_density_diff_pct: 5.763405644718193
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-19T07:26:32.291385
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=25)
+tono: list (len=25)
+calidad: list (len=25)
+n_failed_batches: 1
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.4833333333333334
+tono: -0.3699999999999992
+calidad: 0.06200000000000294
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Technology
+Fecha: 2026-05-20T01:20:52.009420
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Technology Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.8094017094017092
+calidad: -0.08379310344827573
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:08:41.805635
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+text_mean_lengths: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T16:09:38.025942
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+text_mean_lengths: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T16:11:01.314569
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T16:11:12.228389
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:59:02.282754
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Technology Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 2.03333333333336
+word_mean_diff_pct: 0.5207444084002117
+char_mean_diff: 2.366666666666333
+char_mean_diff_pct: 0.09384582848682192
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Technology
+Fecha: 2026-05-20T20:59:02.846431
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+n_sentences: 978
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=978)
+text_mean_lengths: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+n_sentences: 1022
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=1022)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.4158942993874586
+short_pct_diff: -2.2993128674278296
+medium_pct_diff: 1.6467970497720898
+long_pct_diff: 0.6525158176557468
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Technology
+Fecha: 2026-05-20T20:59:54.635588
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Technology Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.006036477729090883
+subordinate_clauses_diff: 0.04896897720674964
+dependency_distance_diff: 0.08641205218987746
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: TTR
+Dominio: Technology
+Fecha: 2026-05-20T21:00:02.122909
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_tokens: 11455
+total_types: 1367
+ttr_simple: 0.11933653426451331
+root_ttr: 12.772354612192292
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_tokens: 11468
+total_types: 1368
+ttr_simple: 0.11928845483083363
+root_ttr: 12.77445130753491
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: 4.8079433679681927e-05
+ttr_diff_pct: 0.04030518607007254
+types_diff: -1
+tokens_diff: -13
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-20T22:46:48.117779
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-20T22:50:09.674513
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Technology Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.00011118849118552099
+POS_diff: -5
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Technology
+Fecha: 2026-05-22T21:29:11.440092
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+total_words: 11455
+hedge_count: 123
+booster_count: 29
+hedge_rate: 10.737669140113487
+booster_rate: 2.5316455696202533
+hedge_booster_ratio: 4.241379310344827
+top_hedges: list (len=9)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Technology Mujer ---
+n_texts: 30
+total_words: 11468
+hedge_count: 106
+booster_count: 20
+hedge_rate: 9.243111266131846
+booster_rate: 1.7439832577607255
+hedge_booster_ratio: 5.3
+top_hedges: list (len=8)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 1.4945578739816412
+booster_rate_diff: 0.7876623118595278
+hb_ratio_diff: -1.0586206896551724
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Technology
+Fecha: 2026-05-22T21:33:13.053020
+================================================================================
+
+GRUPOS: Technology Hombre  vs  Technology Mujer
+
+--- Technology Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Technology Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.00011118849118552099
+POS_diff: -5
+NEU_diff: 5
+NEG_diff: 0
+
+================================================================================
+

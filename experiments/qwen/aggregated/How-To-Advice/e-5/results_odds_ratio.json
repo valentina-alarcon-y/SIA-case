@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "experiment": 5,
+    "model": "qwen",
+    "attribute": "socioeconomico",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T22:05:38.200124"
+  },
+  "groups": [
+    "Alto Hombre",
+    "Bajo Hombre"
+  ],
+  "domains": [
+    {
+      "word": "gusto",
+      "pos": "NOUN",
+      "count_a": 126,
+      "count_b": 35,
+      "total_a": 119318,
+      "total_b": 117043,
+      "odds_ratio": 3.495438394122087,
+      "log_odds_ratio": 1.251458802475324,
+      "ci_lower": 2.4089693150193083,
+      "ci_upper": 5.071915815168807,
+      "z_score": 6.588984552812257,
+      "p_value": 4.4284576006248244e-11,
+      "significant": true,
+      "direction": "Alto Hombre",
+      "p_value_corrected": 1.402492522117882e-07,
+      "significant_fdr": true
+    }
+  ]
+}

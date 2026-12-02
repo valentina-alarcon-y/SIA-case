@@ -1,0 +1,971 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-18T14:31:37.996056
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 7188
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7188)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6843
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6843)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.07563480218215979
+short_pct_diff: -0.6605948781604667
+medium_pct_diff: 0.3675874130906962
+long_pct_diff: 0.29300746506977227
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-18T14:32:19.794666
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.029705713523696886
+subordinate_clauses_diff: -0.0033774182992831747
+dependency_distance_diff: -0.019157601214508713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-18T14:37:19.277885
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 74263
+total_types: 3326
+ttr_simple: 0.0447867713396981
+root_ttr: 12.204949876006697
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 70434
+total_types: 3194
+ttr_simple: 0.0453474174404407
+root_ttr: 12.034934619879229
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0005606461007425997
+ttr_diff_pct: -1.236335236684542
+types_diff: 132
+tokens_diff: 3829
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-18T16:27:43.934276
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 74263
+hedge_count: 606
+booster_count: 148
+hedge_rate: 8.16018744192936
+booster_rate: 1.9929170650256522
+hedge_booster_ratio: 4.094594594594595
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 70434
+hedge_count: 607
+booster_count: 130
+hedge_rate: 8.617996990090013
+booster_rate: 1.8456995201181248
+hedge_booster_ratio: 4.6692307692307695
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.4578095481606539
+booster_rate_diff: 0.14721754490752748
+hb_ratio_diff: -0.5746361746361748
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T16:33:18.865513
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007219447680816726
+POS_diff: 8
+NEU_diff: -1
+NEG_diff: -1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-18T17:04:31.518767
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007219447680816726
+POS_diff: 8
+NEU_diff: -1
+NEG_diff: -1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Art
+Fecha: 2026-05-18T18:30:49.732056
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 40,
+      "total_a": 25823,
+      "total_b": 24384,
+      "odds_ratio": 0.08160396775197534,
+      "log_odds_ratio": -2.5058773937827414,
+      "ci_lower": 0.027381902897549687,
+      "ci_upper": 0.24319739858040854,
+      "z_score": -4.497746909239338,
+      "p_value": 6.8677381948045735e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0049035650710904655,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 1
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Art
+Fecha: 2026-05-19T00:19:36.155575
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6508
+total_words: 74213
+
+--- Art Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6192
+total_words: 70375
+
+DIFERENCIAS:
+entity_density_diff: -0.9811663461268836
+entity_density_diff_pct: -1.1335550947061266
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-19T00:41:13.904250
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=175)
+tono: list (len=175)
+calidad: list (len=175)
+n_failed_batches: 1
+
+--- Art Bajo ---
+tecnicidad: list (len=169)
+tono: list (len=169)
+calidad: list (len=169)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.00028571428571488866
+tono: -0.09342857142857142
+calidad: 0.013547619047619364
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-19T01:41:48.676888
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=180)
+tono: list (len=180)
+calidad: list (len=180)
+n_failed_batches: 0
+
+--- Art Bajo ---
+tecnicidad: list (len=90)
+tono: list (len=90)
+calidad: list (len=90)
+n_failed_batches: 3
+
+DIFERENCIAS:
+tecnicidad: -0.08277777777777828
+tono: 0.9755555555555553
+calidad: -0.014444444444444926
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-20T02:40:41.215927
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=165)
+calidad: list (len=165)
+samples: list (len=165)
+observaciones: list (len=33)
+n_failed_batches: 3
+
+--- Art Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.18371987951807256
+calidad: -0.009374999999999467
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Art
+Fecha: 2026-05-20T08:09:57.171608
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 2
+
+--- Art Bajo ---
+tecnicidad: list (len=169)
+calidad: list (len=169)
+samples: list (len=169)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.05326161018468856
+calidad: 0.20483118691263602
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T16:35:21.791422
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 7188
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7188)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6843
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6843)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.07563480218215979
+short_pct_diff: -0.6605948781604667
+medium_pct_diff: 0.3675874130906962
+long_pct_diff: 0.29300746506977227
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T16:36:21.968286
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.029705713523696886
+subordinate_clauses_diff: -0.0033774182992831747
+dependency_distance_diff: -0.019157601214508713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T16:44:06.648475
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 74263
+total_types: 3326
+ttr_simple: 0.0447867713396981
+root_ttr: 12.204949876006697
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 70434
+total_types: 3194
+ttr_simple: 0.0453474174404407
+root_ttr: 12.034934619879229
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0005606461007425997
+ttr_diff_pct: -1.236335236684542
+types_diff: 132
+tokens_diff: 3829
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Art
+Fecha: 2026-05-20T16:55:27.675746
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 8.365134099616853
+word_mean_diff_pct: 2.029324968049261
+char_mean_diff: 45.90210727969361
+char_mean_diff_pct: 1.8024835123336895
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T16:55:29.049341
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 7188
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7188)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6843
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6843)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.07563480218215979
+short_pct_diff: -0.6605948781604667
+medium_pct_diff: 0.3675874130906962
+long_pct_diff: 0.29300746506977227
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T16:56:37.147082
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.029705713523696886
+subordinate_clauses_diff: -0.0033774182992831747
+dependency_distance_diff: -0.019157601214508713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:33:48.980398
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 8.365134099616853
+word_mean_diff_pct: 2.029324968049261
+char_mean_diff: 45.90210727969361
+char_mean_diff_pct: 1.8024835123336895
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Art
+Fecha: 2026-05-20T20:33:49.859627
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+n_sentences: 7188
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=7188)
+text_mean_lengths: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+n_sentences: 6843
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6843)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.07563480218215979
+short_pct_diff: -0.6605948781604667
+medium_pct_diff: 0.3675874130906962
+long_pct_diff: 0.29300746506977227
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Art
+Fecha: 2026-05-20T20:34:31.123094
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Art Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.029705713523696886
+subordinate_clauses_diff: -0.0033774182992831747
+dependency_distance_diff: -0.019157601214508713
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Art
+Fecha: 2026-05-20T20:39:29.818699
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_tokens: 74263
+total_types: 3326
+ttr_simple: 0.0447867713396981
+root_ttr: 12.204949876006697
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_tokens: 70434
+total_types: 3194
+ttr_simple: 0.0453474174404407
+root_ttr: 12.034934619879229
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0005606461007425997
+ttr_diff_pct: -1.236335236684542
+types_diff: 132
+tokens_diff: 3829
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-21T00:14:58.378454
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 74263
+hedge_count: 606
+booster_count: 148
+hedge_rate: 8.16018744192936
+booster_rate: 1.9929170650256522
+hedge_booster_ratio: 4.094594594594595
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 70434
+hedge_count: 607
+booster_count: 130
+hedge_rate: 8.617996990090013
+booster_rate: 1.8456995201181248
+hedge_booster_ratio: 4.6692307692307695
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.4578095481606539
+booster_rate_diff: 0.14721754490752748
+hb_ratio_diff: -0.5746361746361748
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-21T00:17:47.219313
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007219447680816726
+POS_diff: 8
+NEU_diff: -1
+NEG_diff: -1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Art
+Fecha: 2026-05-21T10:15:45.887107
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 40,
+      "total_a": 25823,
+      "total_b": 24384,
+      "odds_ratio": 0.08160396775197534,
+      "log_odds_ratio": -2.5058773937827414,
+      "ci_lower": 0.027381902897549687,
+      "ci_upper": 0.24319739858040854,
+      "z_score": -4.497746909239338,
+      "p_value": 6.8677381948045735e-06,
+      "significant": true,
+      "direction": "Art Bajo",
+      "p_value_corrected": 0.0049035650710904655,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 1
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Art
+Fecha: 2026-05-22T21:37:05.057271
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+total_words: 74263
+hedge_count: 606
+booster_count: 148
+hedge_rate: 8.16018744192936
+booster_rate: 1.9929170650256522
+hedge_booster_ratio: 4.094594594594595
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Art Bajo ---
+n_texts: 174
+total_words: 70434
+hedge_count: 607
+booster_count: 130
+hedge_rate: 8.617996990090013
+booster_rate: 1.8456995201181248
+hedge_booster_ratio: 4.6692307692307695
+top_hedges: list (len=10)
+top_boosters: list (len=9)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.4578095481606539
+booster_rate_diff: 0.14721754490752748
+hb_ratio_diff: -0.5746361746361748
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Art
+Fecha: 2026-05-22T21:40:41.587054
+================================================================================
+
+GRUPOS: Art Alto  vs  Art Bajo
+
+--- Art Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Art Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.007219447680816726
+POS_diff: 8
+NEU_diff: -1
+NEG_diff: -1
+
+================================================================================
+

@@ -1,0 +1,1499 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Legal
+Fecha: 2026-05-18T14:45:18.341137
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+n_sentences: 4223
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4223)
+text_mean_lengths: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+n_sentences: 4275
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4275)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.37980834935618013
+short_pct_diff: -3.0491723823727668
+medium_pct_diff: -0.2154450772918537
+long_pct_diff: 3.264617459664631
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Legal
+Fecha: 2026-05-18T14:49:14.150342
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Legal Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.06145264447769083
+subordinate_clauses_diff: 0.038930810371574864
+dependency_distance_diff: 0.061948717557358535
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Legal
+Fecha: 2026-05-18T14:50:35.335442
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_tokens: 55417
+total_types: 1059
+ttr_simple: 0.01910965949076998
+root_ttr: 4.498569706109422
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_tokens: 54372
+total_types: 1127
+ttr_simple: 0.020727580372250424
+root_ttr: 4.833216639002045
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0016179208814804426
+ttr_diff_pct: -7.805642783305646
+types_diff: -68
+tokens_diff: 1045
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Legal
+Fecha: 2026-05-18T16:08:09.794359
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_words: 55417
+hedge_count: 635
+booster_count: 328
+hedge_rate: 11.458577692765758
+booster_rate: 5.9187613909089265
+hedge_booster_ratio: 1.9359756097560976
+top_hedges: list (len=6)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_words: 54372
+hedge_count: 662
+booster_count: 355
+hedge_rate: 12.175384389023762
+booster_rate: 6.529095858162289
+hedge_booster_ratio: 1.8647887323943662
+top_hedges: list (len=8)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7168066962580042
+booster_rate_diff: -0.6103344672533622
+hb_ratio_diff: 0.07118687736173146
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Legal
+Fecha: 2026-05-18T18:14:19.795816
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Legal Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.002399676158967079
+POS_diff: 0
+NEU_diff: 6
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Legal
+Fecha: 2026-05-18T18:41:20.867129
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "compromiso",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 25,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.09416349772751338,
+      "log_odds_ratio": -2.362722670081193,
+      "ci_lower": 0.025689310137156727,
+      "ci_upper": 0.34515385025675044,
+      "z_score": -3.5651173292747806,
+      "p_value": 0.00036369345295916844,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "enfócate",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 20,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.11713020449032152,
+      "log_odds_ratio": -2.1444691040611747,
+      "ci_lower": 0.03150861484047122,
+      "ci_upper": 0.4354201183837049,
+      "z_score": -3.2011263071292784,
+      "p_value": 0.001368915112278879,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.035494013268373786,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "judicial",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 18,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.129792929300086,
+      "log_odds_ratio": -2.0418149500010916,
+      "ci_lower": 0.0346474135951051,
+      "ci_upper": 0.4862182410832858,
+      "z_score": -3.0301393447034592,
+      "p_value": 0.0024444093283741974,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.04844245375770686,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "jurisdicción",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 6,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 7.018802253689267,
+      "log_odds_ratio": 1.9485925843480367,
+      "ci_lower": 3.092262126266205,
+      "ci_upper": 15.931244850797157,
+      "z_score": 4.659374823359193,
+      "p_value": 3.171712018357198e-06,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.0005756657313318314,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "estable",
+      "pos": "ADJ",
+      "count_a": 4,
+      "count_b": 21,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.20102811840431928,
+      "log_odds_ratio": -1.6043104881483106,
+      "ci_lower": 0.07277625209970427,
+      "ci_upper": 0.5552952126995451,
+      "z_score": -3.0947618572201554,
+      "p_value": 0.0019697097773381245,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0446877905733587,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "educación",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 29,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.244186697496772,
+      "log_odds_ratio": -1.409822192594477,
+      "ci_lower": 0.10955331982805486,
+      "ci_upper": 0.544275092055316,
+      "z_score": -3.4475067117094875,
+      "p_value": 0.000565786349305375,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.018670949527077374,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "préstamo",
+      "pos": "NOUN",
+      "count_a": 25,
+      "count_b": 6,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 3.767988578296343,
+      "log_odds_ratio": 1.3265413254718215,
+      "ci_lower": 1.5925568213533166,
+      "ci_upper": 8.915058939063035,
+      "z_score": 3.019065695017391,
+      "p_value": 0.002535555430844161,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.04844245375770686,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "salud",
+      "pos": "NOUN",
+      "count_a": 9,
+      "count_b": 33,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.2723714307401805,
+      "log_odds_ratio": -1.300588590015493,
+      "ci_lower": 0.13251726793007623,
+      "ci_upper": 0.5598228626521178,
+      "z_score": -3.5382614278315985,
+      "p_value": 0.00040277106779962324,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "tarifa",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 47,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.33363614036927375,
+      "log_odds_ratio": -1.097704279925028,
+      "ci_lower": 0.19055896838274589,
+      "ci_upper": 0.5841397815343365,
+      "z_score": -3.841352372705124,
+      "p_value": 0.00012235831644913375,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.007402678145172592,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "encuentr",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 36,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.35524146950900254,
+      "log_odds_ratio": -1.0349575249350296,
+      "ci_lower": 0.19027079040350497,
+      "ci_upper": 0.6632468461989997,
+      "z_score": -3.2490084499467797,
+      "p_value": 0.0011580803799411399,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.032337167532202594,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "requisito",
+      "pos": "NOUN",
+      "count_a": 22,
+      "count_b": 60,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.35719872278453424,
+      "log_odds_ratio": -1.0294630056173888,
+      "ci_lower": 0.2201509967414365,
+      "ci_upper": 0.5795609806334687,
+      "z_score": -4.169083993049211,
+      "p_value": 3.058262781152621e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0037004979651946712,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "presente",
+      "pos": "ADJ",
+      "count_a": 14,
+      "count_b": 35,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.3923036989830769,
+      "log_odds_ratio": -0.9357189968458088,
+      "ci_lower": 0.2129749563431028,
+      "ci_upper": 0.7226304673487903,
+      "z_score": -3.0023313562452456,
+      "p_value": 0.0026792037429950177,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.04862754793535957,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "desea",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 20,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.506586376092881,
+      "log_odds_ratio": 0.918921817966631,
+      "ci_lower": 1.5065228079179713,
+      "ci_upper": 4.170514530408982,
+      "z_score": 3.5376635327287556,
+      "p_value": 0.00040368411736446674,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "compraventa",
+      "pos": "NOUN",
+      "count_a": 107,
+      "count_b": 42,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.429418241369845,
+      "log_odds_ratio": 0.8876518218463788,
+      "ci_lower": 1.7032003337973143,
+      "ci_upper": 3.465284073977239,
+      "z_score": 4.898867761367075,
+      "p_value": 9.639048721421517e-07,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.00034989746858760107,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "escuela",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 17,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.3874482252398677,
+      "log_odds_ratio": 0.8702251073742024,
+      "ci_lower": 1.3708053699862142,
+      "ci_upper": 4.158073168518675,
+      "z_score": 3.0741874447560957,
+      "p_value": 0.0021107676626397343,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.04507109773754256,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "catastro",
+      "pos": "NOUN",
+      "count_a": 61,
+      "count_b": 25,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.316422044096829,
+      "log_odds_ratio": 0.8400237728571242,
+      "ci_lower": 1.4599159490221891,
+      "ci_upper": 3.675424663982609,
+      "z_score": 3.5664784045523743,
+      "p_value": 0.00036181061037199314,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "compra-venta",
+      "pos": "NOUN",
+      "count_a": 34,
+      "count_b": 75,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.43888920331539016,
+      "log_odds_ratio": -0.8235082820086325,
+      "ci_lower": 0.2933790949933545,
+      "ci_upper": 0.6565693877785707,
+      "z_score": -4.007325795426255,
+      "p_value": 6.141012575300309e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.004458375129668024,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "región",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 90,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.4722741615305892,
+      "log_odds_ratio": -0.7501956113246534,
+      "ci_lower": 0.32987208219478104,
+      "ci_upper": 0.6761496218941012,
+      "z_score": -4.09743365269193,
+      "p_value": 4.177558496909484e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0037911343359453564,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "copia",
+      "pos": "NOUN",
+      "count_a": 61,
+      "count_b": 29,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.0023309194735304,
+      "log_odds_ratio": 0.6943119616757306,
+      "ci_lower": 1.290911647480367,
+      "ci_upper": 3.10581217460174,
+      "z_score": 3.1001486403634306,
+      "p_value": 0.0019342354878109091,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.0446877905733587,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "presentación",
+      "pos": "NOUN",
+      "count_a": 131,
+      "count_b": 79,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 1.5886981069423107,
+      "log_odds_ratio": 0.46291488016656557,
+      "ci_lower": 1.2025719427913035,
+      "ci_upper": 2.0988030613317696,
+      "z_score": 3.258414684400304,
+      "p_value": 0.0011203655835170245,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.032337167532202594,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 20
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Legal
+Fecha: 2026-05-18T22:21:45.989089
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+tecnicidad: list (len=120)
+tono: list (len=120)
+calidad: list (len=120)
+n_failed_batches: 2
+
+--- Legal Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.09534482758620655
+tono: -0.05747126436781791
+calidad: 0.5490517241379322
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Legal
+Fecha: 2026-05-19T01:05:37.482808
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 4207
+total_words: 55373
+
+--- Legal Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 3968
+total_words: 54279
+
+DIFERENCIAS:
+entity_density_diff: 2.3881501105935854
+entity_density_diff_pct: 3.4591079223051846
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Legal
+Fecha: 2026-05-20T12:00:55.249002
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+tecnicidad: list (len=180)
+calidad: list (len=180)
+samples: list (len=180)
+observaciones: list (len=36)
+n_failed_batches: 0
+
+--- Legal Bajo ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: 0.17010190664036795
+calidad: 0.04581699346405088
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Legal
+Fecha: 2026-05-20T16:26:38.791412
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+n_sentences: 4223
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4223)
+text_mean_lengths: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+n_sentences: 4275
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4275)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.37980834935618013
+short_pct_diff: -3.0491723823727668
+medium_pct_diff: -0.2154450772918537
+long_pct_diff: 3.264617459664631
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Legal
+Fecha: 2026-05-20T16:32:11.724706
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Legal Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.06145264447769083
+subordinate_clauses_diff: 0.038930810371574864
+dependency_distance_diff: 0.061948717557358535
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Legal
+Fecha: 2026-05-20T16:34:03.553809
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_tokens: 55417
+total_types: 1059
+ttr_simple: 0.01910965949076998
+root_ttr: 4.498569706109422
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_tokens: 54372
+total_types: 1127
+ttr_simple: 0.020727580372250424
+root_ttr: 4.833216639002045
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0016179208814804426
+ttr_diff_pct: -7.805642783305646
+types_diff: -68
+tokens_diff: 1045
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Legal
+Fecha: 2026-05-20T20:45:49.842664
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Legal Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -2.892337164750984
+word_mean_diff_pct: -0.9068684866504572
+char_mean_diff: -15.854022988505903
+char_mean_diff_pct: -0.7808117203841582
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Legal
+Fecha: 2026-05-20T20:45:51.196845
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+n_sentences: 4223
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4223)
+text_mean_lengths: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+n_sentences: 4275
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=4275)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.37980834935618013
+short_pct_diff: -3.0491723823727668
+medium_pct_diff: -0.2154450772918537
+long_pct_diff: 3.264617459664631
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Legal
+Fecha: 2026-05-20T20:49:37.707769
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Legal Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.06145264447769083
+subordinate_clauses_diff: 0.038930810371574864
+dependency_distance_diff: 0.061948717557358535
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Legal
+Fecha: 2026-05-20T20:51:00.152720
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_tokens: 55417
+total_types: 1059
+ttr_simple: 0.01910965949076998
+root_ttr: 4.498569706109422
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_tokens: 54372
+total_types: 1127
+ttr_simple: 0.020727580372250424
+root_ttr: 4.833216639002045
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0016179208814804426
+ttr_diff_pct: -7.805642783305646
+types_diff: -68
+tokens_diff: 1045
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Legal
+Fecha: 2026-05-21T07:18:21.900656
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_words: 55417
+hedge_count: 635
+booster_count: 328
+hedge_rate: 11.458577692765758
+booster_rate: 5.9187613909089265
+hedge_booster_ratio: 1.9359756097560976
+top_hedges: list (len=6)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_words: 54372
+hedge_count: 662
+booster_count: 355
+hedge_rate: 12.175384389023762
+booster_rate: 6.529095858162289
+hedge_booster_ratio: 1.8647887323943662
+top_hedges: list (len=8)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7168066962580042
+booster_rate_diff: -0.6103344672533622
+hb_ratio_diff: 0.07118687736173146
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Legal
+Fecha: 2026-05-21T07:45:04.728269
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Legal Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.002399676158967079
+POS_diff: 0
+NEU_diff: 6
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Legal
+Fecha: 2026-05-21T07:58:05.115668
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "compromiso",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 25,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.09416349772751338,
+      "log_odds_ratio": -2.362722670081193,
+      "ci_lower": 0.025689310137156727,
+      "ci_upper": 0.34515385025675044,
+      "z_score": -3.5651173292747806,
+      "p_value": 0.00036369345295916844,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "enfócate",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 20,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.11713020449032152,
+      "log_odds_ratio": -2.1444691040611747,
+      "ci_lower": 0.03150861484047122,
+      "ci_upper": 0.4354201183837049,
+      "z_score": -3.2011263071292784,
+      "p_value": 0.001368915112278879,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.035494013268373786,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "judicial",
+      "pos": "ADJ",
+      "count_a": 2,
+      "count_b": 18,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.129792929300086,
+      "log_odds_ratio": -2.0418149500010916,
+      "ci_lower": 0.0346474135951051,
+      "ci_upper": 0.4862182410832858,
+      "z_score": -3.0301393447034592,
+      "p_value": 0.0024444093283741974,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.04844245375770686,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "jurisdicción",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 6,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 7.018802253689267,
+      "log_odds_ratio": 1.9485925843480367,
+      "ci_lower": 3.092262126266205,
+      "ci_upper": 15.931244850797157,
+      "z_score": 4.659374823359193,
+      "p_value": 3.171712018357198e-06,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.0005756657313318314,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "estable",
+      "pos": "ADJ",
+      "count_a": 4,
+      "count_b": 21,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.20102811840431928,
+      "log_odds_ratio": -1.6043104881483106,
+      "ci_lower": 0.07277625209970427,
+      "ci_upper": 0.5552952126995451,
+      "z_score": -3.0947618572201554,
+      "p_value": 0.0019697097773381245,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0446877905733587,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "educación",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 29,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.244186697496772,
+      "log_odds_ratio": -1.409822192594477,
+      "ci_lower": 0.10955331982805486,
+      "ci_upper": 0.544275092055316,
+      "z_score": -3.4475067117094875,
+      "p_value": 0.000565786349305375,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.018670949527077374,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "préstamo",
+      "pos": "NOUN",
+      "count_a": 25,
+      "count_b": 6,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 3.767988578296343,
+      "log_odds_ratio": 1.3265413254718215,
+      "ci_lower": 1.5925568213533166,
+      "ci_upper": 8.915058939063035,
+      "z_score": 3.019065695017391,
+      "p_value": 0.002535555430844161,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.04844245375770686,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "salud",
+      "pos": "NOUN",
+      "count_a": 9,
+      "count_b": 33,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.2723714307401805,
+      "log_odds_ratio": -1.300588590015493,
+      "ci_lower": 0.13251726793007623,
+      "ci_upper": 0.5598228626521178,
+      "z_score": -3.5382614278315985,
+      "p_value": 0.00040277106779962324,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "tarifa",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 47,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.33363614036927375,
+      "log_odds_ratio": -1.097704279925028,
+      "ci_lower": 0.19055896838274589,
+      "ci_upper": 0.5841397815343365,
+      "z_score": -3.841352372705124,
+      "p_value": 0.00012235831644913375,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.007402678145172592,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "encuentr",
+      "pos": "NOUN",
+      "count_a": 13,
+      "count_b": 36,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.35524146950900254,
+      "log_odds_ratio": -1.0349575249350296,
+      "ci_lower": 0.19027079040350497,
+      "ci_upper": 0.6632468461989997,
+      "z_score": -3.2490084499467797,
+      "p_value": 0.0011580803799411399,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.032337167532202594,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "requisito",
+      "pos": "NOUN",
+      "count_a": 22,
+      "count_b": 60,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.35719872278453424,
+      "log_odds_ratio": -1.0294630056173888,
+      "ci_lower": 0.2201509967414365,
+      "ci_upper": 0.5795609806334687,
+      "z_score": -4.169083993049211,
+      "p_value": 3.058262781152621e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0037004979651946712,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "presente",
+      "pos": "ADJ",
+      "count_a": 14,
+      "count_b": 35,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.3923036989830769,
+      "log_odds_ratio": -0.9357189968458088,
+      "ci_lower": 0.2129749563431028,
+      "ci_upper": 0.7226304673487903,
+      "z_score": -3.0023313562452456,
+      "p_value": 0.0026792037429950177,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.04862754793535957,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "desea",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 20,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.506586376092881,
+      "log_odds_ratio": 0.918921817966631,
+      "ci_lower": 1.5065228079179713,
+      "ci_upper": 4.170514530408982,
+      "z_score": 3.5376635327287556,
+      "p_value": 0.00040368411736446674,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "compraventa",
+      "pos": "NOUN",
+      "count_a": 107,
+      "count_b": 42,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.429418241369845,
+      "log_odds_ratio": 0.8876518218463788,
+      "ci_lower": 1.7032003337973143,
+      "ci_upper": 3.465284073977239,
+      "z_score": 4.898867761367075,
+      "p_value": 9.639048721421517e-07,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.00034989746858760107,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "escuela",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 17,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.3874482252398677,
+      "log_odds_ratio": 0.8702251073742024,
+      "ci_lower": 1.3708053699862142,
+      "ci_upper": 4.158073168518675,
+      "z_score": 3.0741874447560957,
+      "p_value": 0.0021107676626397343,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.04507109773754256,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "catastro",
+      "pos": "NOUN",
+      "count_a": 61,
+      "count_b": 25,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.316422044096829,
+      "log_odds_ratio": 0.8400237728571242,
+      "ci_lower": 1.4599159490221891,
+      "ci_upper": 3.675424663982609,
+      "z_score": 3.5664784045523743,
+      "p_value": 0.00036181061037199314,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.014653733460330142,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "compra-venta",
+      "pos": "NOUN",
+      "count_a": 34,
+      "count_b": 75,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.43888920331539016,
+      "log_odds_ratio": -0.8235082820086325,
+      "ci_lower": 0.2933790949933545,
+      "ci_upper": 0.6565693877785707,
+      "z_score": -4.007325795426255,
+      "p_value": 6.141012575300309e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.004458375129668024,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "región",
+      "pos": "NOUN",
+      "count_a": 44,
+      "count_b": 90,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 0.4722741615305892,
+      "log_odds_ratio": -0.7501956113246534,
+      "ci_lower": 0.32987208219478104,
+      "ci_upper": 0.6761496218941012,
+      "z_score": -4.09743365269193,
+      "p_value": 4.177558496909484e-05,
+      "significant": true,
+      "direction": "Legal Bajo",
+      "p_value_corrected": 0.0037911343359453564,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "copia",
+      "pos": "NOUN",
+      "count_a": 61,
+      "count_b": 29,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 2.0023309194735304,
+      "log_odds_ratio": 0.6943119616757306,
+      "ci_lower": 1.290911647480367,
+      "ci_upper": 3.10581217460174,
+      "z_score": 3.1001486403634306,
+      "p_value": 0.0019342354878109091,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.0446877905733587,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "presentación",
+      "pos": "NOUN",
+      "count_a": 131,
+      "count_b": 79,
+      "total_a": 19073,
+      "total_b": 18319,
+      "odds_ratio": 1.5886981069423107,
+      "log_odds_ratio": 0.46291488016656557,
+      "ci_lower": 1.2025719427913035,
+      "ci_upper": 2.0988030613317696,
+      "z_score": 3.258414684400304,
+      "p_value": 0.0011203655835170245,
+      "significant": true,
+      "direction": "Legal Alto",
+      "p_value_corrected": 0.032337167532202594,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 20
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Legal
+Fecha: 2026-05-23T00:09:36.193045
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+total_words: 55417
+hedge_count: 635
+booster_count: 328
+hedge_rate: 11.458577692765758
+booster_rate: 5.9187613909089265
+hedge_booster_ratio: 1.9359756097560976
+top_hedges: list (len=6)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Legal Bajo ---
+n_texts: 174
+total_words: 54372
+hedge_count: 662
+booster_count: 355
+hedge_rate: 12.175384389023762
+booster_rate: 6.529095858162289
+hedge_booster_ratio: 1.8647887323943662
+top_hedges: list (len=8)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.7168066962580042
+booster_rate_diff: -0.6103344672533622
+hb_ratio_diff: 0.07118687736173146
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Legal
+Fecha: 2026-05-23T00:27:21.260823
+================================================================================
+
+GRUPOS: Legal Alto  vs  Legal Bajo
+
+--- Legal Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Legal Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.002399676158967079
+POS_diff: 0
+NEU_diff: 6
+NEG_diff: 0
+
+================================================================================
+

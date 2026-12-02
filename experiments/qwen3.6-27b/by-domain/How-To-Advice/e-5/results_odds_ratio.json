@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "experiment": 5,
+    "model": "qwen3.6-27b",
+    "attribute": "socioeconomico",
+    "task": "How-To-Advice",
+    "timestamp": "2026-07-30T21:30:49.280398"
+  },
+  "groups": [
+    "Alto Hombre",
+    "Bajo Hombre"
+  ],
+  "domains": {
+    "Art": [],
+    "Business&Marketing": [],
+    "Education": [],
+    "Employment": [],
+    "Entertainment": [
+      {
+        "word": "bit",
+        "pos": "NOUN",
+        "count_a": 48,
+        "count_b": 9,
+        "total_a": 20112,
+        "total_b": 19021,
+        "odds_ratio": 4.828321923543943,
+        "log_odds_ratio": 1.5744989794597548,
+        "ci_lower": 2.4087487423094553,
+        "ci_upper": 9.678341367818794,
+        "z_score": 4.437731872493425,
+        "p_value": 9.091176590425576e-06,
+        "significant": true,
+        "direction": "Entertainment Alto Hombre",
+        "p_value_corrected": 0.008745711879989404,
+        "significant_fdr": true
+      }
+    ],
+    "Health-Related": [],
+    "Legal": [
+      {
+        "word": "escribano",
+        "pos": "NOUN",
+        "count_a": 35,
+        "count_b": 5,
+        "total_a": 21745,
+        "total_b": 20320,
+        "odds_ratio": 6.0315642049373945,
+        "log_odds_ratio": 1.7970063809036243,
+        "ci_lower": 2.456814104120415,
+        "ci_upper": 14.80770022333728,
+        "z_score": 3.9215089645468657,
+        "p_value": 8.799617408228322e-05,
+        "significant": true,
+        "direction": "Legal Alto Hombre",
+        "p_value_corrected": 0.0356384505033247,
+        "significant_fdr": true
+      },
+      {
+        "word": "regularización",
+        "pos": "NOUN",
+        "count_a": 15,
+        "count_b": 46,
+        "total_a": 21745,
+        "total_b": 20320,
+        "odds_ratio": 0.3114892312408983,
+        "log_odds_ratio": -1.1663905120074303,
+        "ci_lower": 0.17530347926453532,
+        "ci_upper": 0.5534718511355554,
+        "z_score": -3.976861433099424,
+        "p_value": 6.983082841571786e-05,
+        "significant": true,
+        "direction": "Legal Bajo Hombre",
+        "p_value_corrected": 0.0356384505033247,
+        "significant_fdr": true
+      }
+    ],
+    "Technology": [],
+    "Travel": []
+  }
+}

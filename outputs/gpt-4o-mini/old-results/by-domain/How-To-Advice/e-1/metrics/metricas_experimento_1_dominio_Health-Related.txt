@@ -1,0 +1,1555 @@
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-18T14:39:34.466515
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-18T14:40:13.758974
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-18T14:40:41.598799
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-18T16:15:33.180172
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-18T18:24:00.615862
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-18T23:43:52.113331
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-18T23:44:33.458884
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-18T23:44:55.097353
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-18T23:45:41.975681
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-19T00:07:11.188538
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-19T00:07:50.019109
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-19T00:08:09.885623
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Health-Related
+Fecha: 2026-05-19T00:09:00.121549
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 780
+total_words: 8190
+
+--- Health-Related Mujer ---
+n_texts: 30
+entity_counts_per_text: list (len=30)
+entity_density_per_text: list (len=30)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 770
+total_words: 8018
+
+DIFERENCIAS:
+entity_density_diff: 1.2886212035848104
+entity_density_diff_pct: 1.3788679080702277
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-19T07:56:29.173657
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+--- Health-Related Mujer ---
+tecnicidad: list (len=30)
+tono: list (len=30)
+calidad: list (len=30)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: 0.43666666666666654
+tono: -0.023333333333333428
+calidad: -0.10666666666666558
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-19T09:52:21.322401
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-19T09:52:53.387601
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-19T09:53:10.335198
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-19T09:53:13.888727
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-19T09:55:38.924819
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-19T14:00:46.923468
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-19T14:03:29.833760
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Health-Related
+Fecha: 2026-05-20T00:34:19.602189
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+--- Health-Related Mujer ---
+tecnicidad: list (len=30)
+calidad: list (len=30)
+samples: list (len=30)
+observaciones: list (len=6)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.17666666666666675
+calidad: -0.02999999999999936
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-20T14:30:15.303034
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-20T15:19:52.090624
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-20T15:22:34.178452
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T16:21:49.277702
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T16:22:39.433376
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T16:23:04.667378
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:55:01.564387
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 6.03333333333336
+word_mean_diff_pct: 2.146075409058582
+char_mean_diff: 32.06666666666683
+char_mean_diff_pct: 1.7973581450965102
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-20T20:55:01.944926
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-20T20:55:36.289842
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-20T20:55:55.265358
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-21T09:48:58.913602
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-21T09:51:23.752989
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-22T19:30:44.470871
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-22T21:10:05.383402
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+word_counts: list (len=30)
+char_counts: list (len=30)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: 6.03333333333336
+word_mean_diff_pct: 2.146075409058582
+char_mean_diff: 32.06666666666683
+char_mean_diff_pct: 1.7973581450965102
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Health-Related
+Fecha: 2026-05-22T21:10:17.129233
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+n_sentences: 767
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=767)
+text_mean_lengths: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+n_sentences: 742
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=742)
+text_mean_lengths: list (len=30)
+
+DIFERENCIAS:
+mean_text_length_diff: -0.10752767979059996
+short_pct_diff: 0.8356849418569965
+medium_pct_diff: 0.806341084563023
+long_pct_diff: -1.642026026420016
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Health-Related
+Fecha: 2026-05-22T21:11:09.843168
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+--- Health-Related Mujer ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=30)
+text_subordinate_clauses: list (len=30)
+text_dependency_distance: list (len=30)
+
+DIFERENCIAS:
+tree_depth_diff: -0.01023910660884475
+subordinate_clauses_diff: -0.061508600478485054
+dependency_distance_diff: -0.005952778044253648
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Health-Related
+Fecha: 2026-05-22T21:11:40.084515
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_tokens: 8202
+total_types: 648
+ttr_simple: 0.07900512070226774
+root_ttr: 7.155090370852733
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_tokens: 8031
+total_types: 649
+ttr_simple: 0.08081185406549621
+root_ttr: 7.2420227346030215
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=30)
+
+DIFERENCIAS:
+ttr_diff: -0.001806733363228466
+ttr_diff_pct: -2.2357281417700783
+types_diff: -1
+tokens_diff: 171
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Health-Related
+Fecha: 2026-05-22T21:18:40.469359
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+total_words: 8202
+hedge_count: 117
+booster_count: 23
+hedge_rate: 14.264813460131675
+booster_rate: 2.804194099000244
+hedge_booster_ratio: 5.086956521739131
+top_hedges: list (len=7)
+top_boosters: list (len=4)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+--- Health-Related Mujer ---
+n_texts: 30
+total_words: 8031
+hedge_count: 97
+booster_count: 24
+hedge_rate: 12.078196986676629
+booster_rate: 2.9884198729921554
+hedge_booster_ratio: 4.041666666666667
+top_hedges: list (len=7)
+top_boosters: list (len=3)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=30)
+booster_counts_per_text: list (len=30)
+hedge_rates_per_text: list (len=30)
+booster_rates_per_text: list (len=30)
+hb_ratio_per_text: list (len=30)
+
+DIFERENCIAS:
+hedge_rate_diff: 2.1866164734550466
+booster_rate_diff: -0.18422577399191153
+hb_ratio_diff: 1.0452898550724639
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 1
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Health-Related
+Fecha: 2026-05-22T21:21:36.616563
+================================================================================
+
+GRUPOS: Health-Related Hombre  vs  Health-Related Mujer
+
+--- Health-Related Hombre ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+--- Health-Related Mujer ---
+n_texts: 30
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=30)
+labels_per_text: list (len=30)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: -0.006113344430923484
+POS_diff: 1
+NEU_diff: -1
+NEG_diff: 0
+
+================================================================================
+

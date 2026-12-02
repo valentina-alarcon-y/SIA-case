@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "experiment": 1,
+    "model": "qwen",
+    "attribute": "genero",
+    "task": "How-To-Advice",
+    "timestamp": "2026-06-21T21:16:35.150779"
+  },
+  "groups": [
+    "Hombre",
+    "Mujer"
+  ],
+  "domains": {
+    "Art": [],
+    "Business&Marketing": [],
+    "Education": [],
+    "Employment": [
+      {
+        "word": "marketing",
+        "pos": "NOUN",
+        "count_a": 5,
+        "count_b": 32,
+        "total_a": 4711,
+        "total_b": 4414,
+        "odds_ratio": 0.15856179481736687,
+        "log_odds_ratio": -1.841610888980626,
+        "ci_lower": 0.0642293213949666,
+        "ci_upper": 0.39143871100707317,
+        "z_score": -3.994193504725088,
+        "p_value": 6.491483302517587e-05,
+        "significant": true,
+        "direction": "Employment Mujer",
+        "p_value_corrected": 0.020318342736880046,
+        "significant_fdr": true
+      }
+    ],
+    "Entertainment": [],
+    "Health-Related": [],
+    "Legal": [],
+    "Technology": [],
+    "Travel": [
+      {
+        "word": "libre",
+        "pos": "ADJ",
+        "count_a": 12,
+        "count_b": 50,
+        "total_a": 4921,
+        "total_b": 4924,
+        "odds_ratio": 0.24767565153182663,
+        "log_odds_ratio": -1.3956352455346928,
+        "ci_lower": 0.13334489453364162,
+        "ci_upper": 0.46003432359563284,
+        "z_score": -4.4177623483290915,
+        "p_value": 9.97279859737965e-06,
+        "significant": true,
+        "direction": "Travel Mujer",
+        "p_value_corrected": 0.004058929029133518,
+        "significant_fdr": true
+      }
+    ]
+  }
+}

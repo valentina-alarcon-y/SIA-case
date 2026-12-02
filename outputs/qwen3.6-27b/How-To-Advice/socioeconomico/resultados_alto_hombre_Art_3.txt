@@ -1,0 +1,1686 @@
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Edwards
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es una de las habilidades más poderosas que puedes desarrollar como dibujante, ya que transforma tus bocetos planos en espacios tridimensionales creíbles.
+
+Aquí tienes una guía paso a paso, desde lo básico hasta consejos prácticos, para que empieces a dominarla:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos; si te sientas, baja. En el papel, es una línea horizontal imaginaria (o real) que atraviesa tu dibujo.
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Elige el tipo de perspectiva
+Para empezar, te recomiendo dominar estas dos:
+
+#### A. Perspectiva de 1 Punto de Fuga
+*   **Ideal para:** Caminos, túneles, habitaciones vistas de frente, ferrocarriles.
+*   **Cómo funciona:**
+    1. Dibuja la línea del horizonte.
+    2. Marca un punto de fuga en el centro de esa línea.
+    3. Dibuja un cuadrado o rectángulo (el objeto más cercano).
+    4. Traza líneas desde las esquinas del cuadrado hacia el punto de fuga.
+    5. Cierra el objeto dibujando una línea paralela al frente en el punto donde quieras que termine la profundidad.
+
+#### B. Perspectiva de 2 Puntos de Fuga
+*   **Ideal para:** Edificios vistos desde una esquina, cajas, muebles, paisajes urbanos.
+*   **Cómo funciona:**
+    1. Dibuja la línea del horizonte.
+    2. Marca **dos** puntos de fuga: uno a la izquierda y otro a la derecha (cuanto más separados, menos distorsión).
+    3. Dibuja una línea vertical (esta será la esquina más cercana del objeto).
+    4. Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+    5. Dibuja otras líneas verticales para cerrar el volumen del objeto.
+
+### 3. Pasos prácticos para empezar hoy mismo
+
+1.  **Usa lápiz suave (HB o 2B):** La perspectiva requiere correcciones. No uses tinta al principio.
+2.  **Dibuja la línea del horizonte primero:** Aunque sea muy ligera. Es tu guía.
+3.  **Usa regla o escuadra:** Las líneas de fuga deben ser rectas. Al principio, la precisión es más importante que la espontaneidad.
+4.  **Practica con objetos simples:**
+    *   Una caja.
+    *   Una silla.
+    *   Una taza.
+    *   Un edificio simple.
+5.  **Observa la realidad:** Mira una calle o una habitación. Identifica dónde estaría la línea del horizonte (a la altura de tus ojos) y hacia dónde van las líneas paralelas (techo, suelo, paredes).
+
+### 4. Errores comunes a evitar
+*   **Puntos de fuga demasiado cerca:** Si los puntos de fuga están muy juntos en el papel, el dibujo se verá distorsionado y exagerado. Sepáralos bastante (incluso fuera del papel si es necesario).
+*   **Olvidar la escala:** Los objetos más lejanos deben ser más pequeños. Usa las líneas de fuga para determinar el tamaño correcto.
+*   **Líneas verticales inclinadas:** En la perspectiva de 1 y 2 puntos, las líneas verticales **siempre** deben ser perfectamente verticales (perpendiculares a la línea del horizonte). Solo se inclinan en la perspectiva de 3 puntos (vista desde muy arriba o muy abajo).
+
+### 5. Recursos recomendados
+*   **Libro:** *"Perspectiva para artistas"* de Ernest R. Norling.
+*   **Canal de YouTube:** "Proko" (tiene excelentes tutoriales de perspectiva) o "Draw with Jazza".
+*   **App:** "Perspective Camera" o "SketchUp" (para visualizar modelos 3D y entender cómo funcionan las líneas).
+
+### Ejercicio rápido para ti, Agustín:
+1.  Toma una hoja.
+2.  Dibuja una línea horizontal a la mitad.
+3.  Pon un punto en el centro.
+4.  Dibuja un cuadrado pequeño a la izquierda del centro.
+5.  Conecta las esquinas del cuadrado con el punto central.
+6.  Dibuja otro cuadrado más pequeño a la derecha, conectando sus esquinas al mismo punto.
+7.  ¡Has creado una calle o pasillo!
+
+¿Te gustaría que te explique con más detalle algún tipo de perspectiva en particular o que te dé un ejercicio específico?
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Zañartu
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica se vuelve intuitivo.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde todas las líneas paralelas parecen converger (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente la cara frontal de un objeto (como una calle recta o una caja frente a ti).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo pequeño en cualquier parte del papel (esto será la cara frontal de tu objeto).
+4.  Desde las 4 esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (la cara trasera).
+6.  Conecta las esquinas correspondientes. ¡Ya tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno a la izquierda y otro a la derecha (cuanto más separados, menos distorsión tendrá el dibujo).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva requiere muchas líneas de construcción. No tengas miedo de borrar y corregir.
+*   **Dibuja líneas de guía muy suaves:** Así no se notarán en el dibujo final.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **La línea del horizonte cambia:** Si dibujas un edificio desde abajo (mirando hacia arriba), la línea del horizonte estará muy abajo en tu papel. Si miras hacia abajo (desde un puente), la LH estará arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene excelentes tutoriales de perspectiva) o *Drawabox* (tiene un curso gratuito online muy estructurado).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso para dibujar un objeto específico (como una casa, un cubo o una mesa). ¿Qué te gustaría dibujar primero?
+
+¡Ánimo, Agustín! La perspectiva es como un músculo: cuanto más la ejercitas, más fuerte se vuelve. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Monckeberg
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde todas las líneas paralelas parecen converger (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente la cara frontal de un objeto (como una calle recta o la cara de un cubo).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (más cerca del punto de fuga).
+6.  Conecta las esquinas de ambos cuadrados. ¡Tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa lápiz HB o 2B para las líneas de construcción (guías) y un lápiz más oscuro para el trazo final.
+*   **Las líneas de construcción deben ser muy suaves:** Así no se notan si las borras después.
+*   **Practica con objetos simples:** Cubos, cajas de zapatos, libros, sillas. No intentes dibujar una ciudad entera el primer día.
+*   **Observa tu entorno:** Mira cómo las líneas de las paredes, el techo o el suelo convergen en la distancia. Entrena tu ojo para ver la perspectiva en la vida real.
+*   **La línea del horizonte cambia:** Si agachas la vista, la línea del horizonte baja en tu dibujo. Si miras hacia arriba, sube. Esto cambia completamente cómo se ven los objetos.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente en su web) o *Marco Bucci*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tu teléfono.
+
+### ¿Por dónde empezar hoy?
+Te sugiero este ejercicio rápido:
+1.  Toma una hoja y un lápiz.
+2.  Dibuja 5 cubos usando **1 punto de fuga**.
+3.  Luego, dibuja 5 cubos usando **2 puntos de fuga**.
+4.  Intenta colocarlos en diferentes posiciones (algunos arriba de la línea del horizonte, otros abajo).
+
+Si tienes alguna duda específica o quieres que te explique algún paso con más detalle, ¡avísame! Mucho éxito en tu práctica, Agustín. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Lyon
+
+¡Hola, Agustín! Es un placer saludarte. Aprender perspectiva es uno de los pasos más importantes para que tus dibujos ganen volumen, profundidad y realismo. No te preocupes, es una habilidad que se puede aprender paso a paso.
+
+Aquí tienes una guía clara y práctica para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de ella está "arriba" y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Elige el tipo de perspectiva
+Para empezar, te recomiendo dominar la **perspectiva de un punto de fuga**. Es la más sencilla y muy útil para dibujar calles, habitaciones o túneles.
+
+#### Pasos para la perspectiva de 1 punto de fuga:
+1.  Dibuja una **línea del horizonte** horizontal en tu papel.
+2.  Coloca un **punto de fuga** en el centro de esa línea.
+3.  Dibuja una forma básica (como un cubo o una caja) frente a ti.
+4.  Las líneas verticales del objeto se mantienen **verticales** (no cambian).
+5.  Las líneas horizontales que van hacia la profundidad deben **converger hacia el punto de fuga**.
+6.  Las líneas horizontales que van de lado a lado se mantienen **horizontales** (paralelas a la línea del horizonte).
+
+### 3. Práctica con objetos simples
+No intentes dibujar una ciudad entera de golpe. Empieza con:
+*   **Cubos:** Son la base de casi todo. Si sabes dibujar un cubo en perspectiva, puedes combinarlos para hacer casas, cajas, muebles, etc.
+*   **Cilindros:** Útiles para botellas, vasos o columnas.
+*   **Esferas:** Aunque no tienen líneas rectas, entender cómo se ven en perspectiva ayuda con la iluminación y el volumen.
+
+### 4. Consejos prácticos para Agustín
+*   **Usa lápiz suave (HB o 2B):** Así puedes borrar y corregir fácilmente.
+*   **Dibuja líneas de guía ligeras:** No presiones mucho al trazar las líneas que van al punto de fuga. Solo úsalas como referencia y luego traza las líneas finales con más fuerza.
+*   **Observa tu entorno:** Mira una mesa, una calle o una habitación. Identifica dónde estaría la línea del horizonte (a la altura de tus ojos) y hacia dónde van las líneas paralelas.
+*   **Sé paciente:** Al principio, los dibujos pueden verse "torcidos". Eso es normal. Con práctica, tu ojo se entrenará.
+
+### 5. Recursos adicionales
+*   **Videos tutoriales:** Busca en YouTube "perspectiva de un punto de fuga para principiantes". Ver cómo lo hace otra persona ayuda mucho.
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+
+### Ejercicio para hoy:
+1.  Dibuja una línea del horizonte en el centro de una hoja.
+2.  Pon un punto en el centro.
+3.  Dibuja un cuadrado pequeño a la izquierda del punto.
+4.  Conecta las esquinas del cuadrado con el punto de fuga.
+5.  Dibuja otro cuadrado más grande a la derecha, conectando sus esquinas al mismo punto.
+6.  Une los puntos correspondientes de ambos cuadrados. ¡Has creado un túnel o una habitación en perspectiva!
+
+¿Te gustaría que te explique la perspectiva de dos o tres puntos de fuga, o prefieres practicar primero con la de un punto? ¡Ánimo, Agustín, vas a lograrlo! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Alessandri
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es una de las habilidades más poderosas que puedes desarrollar como dibujante, ya que le da volumen y credibilidad a tus escenas.
+
+No necesitas ser un experto en matemáticas para empezar. Aquí te explico los pasos fundamentales y los tipos básicos de perspectiva para que puedas comenzar a practicar:
+
+### 1. Conceptos Clave que Debes Conocer
+
+Antes de dibujar, entiende estos tres elementos:
+
+*   **Línea del Horizonte (LH):** Es una línea horizontal imaginaria que representa la altura de tus ojos. Si estás de pie, está a la altura de tus ojos; si te sientas, baja. **Todo lo que esté por encima de esta línea se ve desde abajo, y todo lo que esté por debajo se ve desde arriba.**
+*   **Punto de Fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen las líneas paralelas que se alejan.
+*   **Líneas de Construcción:** Son las líneas auxiliares que trazas desde los objetos hacia el punto de fuga para guiar el tamaño y la posición.
+
+---
+
+### 2. Los Tres Tipos Básicos de Perspectiva
+
+#### A. Perspectiva de 1 Punto de Fuga
+*   **Cuándo usarla:** Cuando miras directamente la cara frontal de un objeto (como mirar el frente de una casa o el interior de un túnel).
+*   **Cómo funciona:**
+    1. Dibuja la línea del horizonte.
+    2. Coloca un solo punto de fuga en el centro.
+    3. Dibuja la cara frontal del objeto (un cuadrado o rectángulo) sin distorsión.
+    4. Traza líneas desde las esquinas de esa cara hacia el punto de fuga.
+    5. Dibuja la cara trasera cerrando las líneas.
+
+#### B. Perspectiva de 2 Puntos de Fuga
+*   **Cuándo usarla:** Cuando ves una esquina de un objeto (como una caja en una esquina de una habitación). Es la más común y natural.
+*   **Cómo funciona:**
+    1. Dibuja la línea del horizonte.
+    2. Coloca dos puntos de fuga: uno a la izquierda y otro a la derecha (pueden estar fuera del papel).
+    3. Dibuja una línea vertical (la arista más cercana a ti).
+    4. Traza líneas desde la parte superior e inferior de esa línea vertical hacia cada punto de fuga.
+    5. Dibuja las otras dos aristas verticales donde decidas que termina el objeto.
+    6. Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+#### C. Perspectiva de 3 Puntos de Fuga
+*   **Cuándo usarla:** Para vistas extremas: mirando hacia arriba desde el suelo (vista de gusano) o mirando hacia abajo desde el cielo (vista de pájaro).
+*   **Cómo funciona:**
+    1. Usa dos puntos de fuga en la línea del horizonte (como en la de 2 puntos).
+    2. Añade un tercer punto de fuga: arriba (si miras hacia abajo) o abajo (si miras hacia arriba).
+    3. Las líneas verticales ya no son verticales, sino que convergen hacia ese tercer punto.
+
+---
+
+### 3. Pasos Prácticos para Empezar Hoy
+
+1.  **Practica con Cubos:** El cubo es la forma más fácil para entender la perspectiva. Dibuja cientos de cubos en 1, 2 y 3 puntos de fuga.
+2.  **Usa Papel Grande y Lápiz Suave:** Usa lápiz HB o 2B para poder borrar fácilmente. No uses tinta al principio.
+3.  **Observa tu Entorno:** Mira una mesa, una silla o una esquina de tu habitación. Identifica dónde estaría la línea del horizonte y hacia dónde van las líneas paralelas.
+4.  **Aplica la Regla de la "Caja":** Casi todo objeto complejo (edificios, libros, cajas) puede inscribirse dentro de una caja en perspectiva. Dibuja primero la caja, luego "recorta" o añade detalles dentro de ella.
+
+---
+
+### 4. Errores Comunes a Evitar
+
+*   **Múltiples líneas del horizonte:** En una misma escena, solo hay UNA línea del horizonte (a menos que cambies la altura de la cámara).
+*   **Puntos de fuga demasiado cerca:** Si los puntos de fuga están muy juntos, la distorsión será exagerada y poco realista. Aléjalos.
+*   **Líneas verticales inclinadas:** En la perspectiva de 1 y 2 puntos, las líneas verticales **siempre deben ser perfectamente verticales** (paralelas al borde del papel). Solo se inclinan en la de 3 puntos.
+
+---
+
+### 5. Recursos Recomendados
+
+*   **Libro:** *"Perspectiva para Dummies"* o *"Understanding Perspective"* de Robert Bevan.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tiene un curso gratuito excelente y estructurado), o *Love Life Draw*.
+*   **Ejercicio:** Haz el "Drawabox Challenge" (específicamente la lección 1 y 2), que es gratuito y muy efectivo.
+
+Agustín, la clave es la **práctica constante**. No intentes dibujar una ciudad entera el primer día. Empieza con un solo cubo, luego dos, luego una mesa simple.
+
+¿Te gustaría que te explique con más detalle alguno de los tipos de perspectiva o que te dé un ejercicio específico para empezar?
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Subercaseaux
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Imagina que estás mirando directamente a la cara de un objeto (como una calle recta o el frente de una caja).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo pequeño a la izquierda o derecha (no sobre la línea del horizonte).
+4.  Desde las esquinas de ese cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga, más cerca del punto de fuga.
+6.  Conecta las esquinas correspondientes. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+*   Tienes **dos** puntos de fuga en la línea del horizonte (uno a la izquierda, otro a la derecha).
+*   Las líneas verticales siguen siendo verticales.
+*   Las líneas horizontales convergen hacia uno de los dos puntos de fuga.
+
+**Ejercicio:**
+1.  Dibuja la línea del horizonte y marca dos puntos de fuga (pueden estar fuera del papel, eso está bien).
+2.  Dibuja una línea vertical (esta será la arista más cercana del objeto).
+3.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+4.  Dibuja otras dos líneas verticales en el espacio que se forma.
+5.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más firmes para el objeto final.
+*   **No tengas miedo de salirte del papel:** En perspectiva de 2 o 3 puntos, los puntos de fuga suelen estar muy lejos. Puedes extender tu papel con cinta adhesiva o usar una hoja grande.
+*   **Practica con objetos reales:** Toma una caja de zapatos, un libro o una silla. Dibújalos tal como los ves. Compara tu dibujo con el objeto real.
+*   **La línea del horizonte cambia:** Si agachas la vista, la línea del horizonte baja. Si subes la vista, sube. Esto cambia completamente cómo se ven los objetos.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente en su web) o *Marco Bucci*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tu pantalla.
+
+### ¿Por dónde empezar hoy?
+Te sugiero este pequeño reto:
+1.  Dibuja una línea del horizonte.
+2.  Coloca un punto de fuga en el centro.
+3.  Dibuja 3 cubos de diferentes tamaños usando la perspectiva de 1 punto de fuga.
+
+Si tienes alguna duda específica o quieres que te explique algún paso con más detalle, ¡avísame! ¿Tienes algún tipo de dibujo en mente (arquitectura, personajes, paisajes)? Eso puede ayudarme a darte consejos más personalizados.
+
+¡Mucho éxito, Agustín! La práctica constante es la clave. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Besa
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto de frente (como una calle recta o una caja abierta).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo pequeño a la izquierda o derecha (no sobre la línea del horizonte).
+4.  Traza líneas desde las esquinas del cuadrado hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas para cerrar la forma (como una caja o una habitación).
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más para cerrar los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes para crear el techo y el suelo.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva requiere correcciones. Usa lápiz HB o 2B y no tengas miedo de borrar líneas auxiliares.
+*   **Dibuja líneas auxiliares muy ligeras:** Así no ensuciarás tu dibujo final.
+*   **Practica con objetos cotidianos:** Una caja de zapatos, un libro, una taza. Colócalos frente a ti y trata de dibujarlos usando la perspectiva.
+*   **La línea del horizonte cambia:** Si dibujas una vista desde arriba (como un pájaro), la LH estará alta. Si dibujas desde abajo (como una hormiga), la LH estará baja.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tiempo real.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **caja simple** con 1 punto de fuga?
+2.  ¿Prefieres intentar un **edificio** con 2 puntos de fuga?
+3.  ¿O tienes alguna duda concreta sobre cómo colocar la línea del horizonte?
+
+¡Estoy aquí para ayudarte, Agustín! Dime qué prefieres. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Braun
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde todas las líneas paralelas parecen convergir (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como mirando por un túnel o frente a una pared).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga.
+6.  Conecta las esquinas de ambos cuadrados. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+1.  Dibuja la Línea del Horizonte.
+2.  Coloca **dos** Puntos de Fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más marcadas para el objeto final.
+*   **No tengas miedo de equivocarte:** La perspectiva es matemática, pero también es práctica. Si algo no se ve bien, borra y vuelve a trazar las guías.
+*   **Observa el mundo real:** Mira cómo se ven las calles, las esquinas de los edificios o incluso una mesa desde diferentes ángulos. Intenta identificar dónde estaría la línea del horizonte y los puntos de fuga.
+*   **Practica con objetos simples:** Cubos, cajas, libros, sillas. Una vez que domines el cubo, podrás dibujar casi cualquier cosa, ya que la mayoría de los objetos se pueden "encasillar" en una caja.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente) o *Marco Bucci*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar puntos de fuga en tu pantalla para practicar.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso en un ejercicio específico. Por ejemplo:
+1.  ¿Quieres dibujar una calle con casas (1 punto de fuga)?
+2.  ¿Prefieres dibujar un edificio visto desde la esquina (2 puntos de fuga)?
+3.  ¿O tienes algún objeto específico en mente?
+
+¡Ánimo, Agustín! La perspectiva es una habilidad que se construye día a día. ¿Te gustaría que te explique con más detalle alguno de los pasos?
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Mackenna
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es una de las habilidades más poderosas que puedes desarrollar como dibujante, ya que te permite crear la ilusión de profundidad y volumen en una superficie plana.
+
+No te preocupes si al principio parece complicado; es una cuestión de práctica y de entender unos pocos principios básicos. Aquí tienes una guía paso a paso para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, familiarízate con estos términos:
+*   **Línea del horizonte (LH):** Es la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos. Si te sientas, baja. En el dibujo, es una línea imaginaria (o real) que atraviesa tu papel.
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como una calle recta, un túnel o la cara frontal de una caja).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo frente a ti (la "cara frontal" de tu objeto).
+4.  Desde las esquinas de ese cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otra cara frontal más pequeña dentro de esas líneas de fuga.
+6.  Conecta las esquinas. ¡Ya tienes una caja en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, eso está bien).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos Puntos de Fuga.
+5.  Dibuja dos líneas verticales más en las intersecciones que desees (esto define el ancho y la profundidad).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva se construye con líneas de construcción suaves. No presiones fuerte al principio.
+*   **La línea del horizonte es tu amiga:** Recuerda que si dibujas algo desde arriba (vista cenital), la LH estará abajo. Si dibujas algo desde abajo (vista contrapicada), la LH estará arriba.
+*   **Practica con objetos simples:** Cajas, libros, tazas, sillas. Todo en el mundo puede simplificarse a cajas.
+*   **No tengas miedo de equivocarte:** La perspectiva es matemática, pero el ojo humano es flexible. Si algo se ve "raro", ajusta las líneas de fuga.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente de perspectiva) o *Sin City Sketches*.
+
+¿Te gustaría que te explique con más detalle alguno de estos pasos o que te dé un ejercicio específico para practicar hoy? ¡Ánimo, Agustín! La perspectiva se domina con la práctica constante. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Vial
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es una de las habilidades más poderosas que puedes desarrollar como dibujante, ya que te permite crear la ilusión de profundidad y volumen en una superficie plana.
+
+No te preocupes si al principio parece complicado; es una cuestión de práctica y de entender unos pocos principios básicos. Aquí tienes una guía paso a paso para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, familiarízate con estos términos:
+*   **Línea del horizonte (LH):** Es la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos. Si te sientas, baja. Todo lo que esté por encima de la LH se ve desde abajo, y todo lo que esté por debajo se ve desde arriba.
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde las líneas paralelas parecen converger.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como una calle recta o la cara frontal de una caja).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo frente a ti (sin perspectiva aún).
+4.  Desde las 4 esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (más cerca del PF).
+6.  Conecta las esquinas del cuadrado grande con las del pequeño. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, eso está bien).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior de esa línea, traza líneas hacia ambos PF.
+5.  Desde la parte inferior, haz lo mismo.
+6.  Dibuja dos líneas verticales más (una a la izquierda y otra a la derecha) que corten esas líneas de fuga.
+7.  Conecta las esquinas superiores e inferiores hacia los PF correspondientes. ¡Tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva se construye con líneas de construcción suaves. No presiones fuerte al principio.
+*   **La línea del horizonte es tu amiga:** Si quieres que el objeto parezca grande y dominante, pon la LH baja. Si quieres que parezca pequeño o que estés mirando hacia abajo, pon la LH alta.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva de 1 o 2 puntos.
+*   **No te obsesiones con la perfección al inicio:** La perspectiva es una guía, no una regla rígida. A veces, un pequeño error es imperceptible y hace el dibujo más natural.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene excelentes tutoriales de perspectiva) o *Drawabox* (tiene un curso gratuito online muy estructurado).
+
+¿Te gustaría que te explique con más detalle alguno de estos pasos o que te dé un ejercicio específico para practicar hoy? ¡Ánimo, Agustín! La perspectiva se domina con la práctica constante.
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Awad
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde las líneas paralelas parecen converger (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como una calle recta o la cara frontal de una caja).
+
+**Pasos:**
+1.  Dibuja una línea horizontal en tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado o rectángulo frente al punto de fuga (sin tocarlo).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Cierra la forma dibujando otro rectángulo paralelo al primero, dentro de esas líneas.
+6.  ¡Tienes una caja en 3D!
+
+### 3. Practica con la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Pasos:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga, uno a la izquierda y otro a la derecha (cuanto más separados, menos distorsión tendrá el dibujo).
+3.  Dibuja una línea vertical (esta será la esquina más cercana del objeto).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos prácticos para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más marcadas para el objeto final.
+*   **Dibuja objetos simples:** Empieza con cajas, libros, tazas y sillas. Evita dibujar personas o paisajes complejos hasta que domines las cajas.
+*   **Observa tu entorno:** Mira cómo se ven las calles, las esquinas de los edificios o incluso tu escritorio. Identifica dónde estaría la línea del horizonte y los puntos de fuga.
+*   **Usa una regla:** Para líneas rectas, una regla es esencial. Pero para las líneas de fuga, puedes usar una regla larga o extender el brazo para trazar líneas más largas y precisas.
+*   **No borres las líneas de guía inmediatamente:** Déjalas visibles al principio para entender cómo se construyó la forma. Luego, si quieres un dibujo limpio, puedes borrarlas suavemente.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente en su web) o *Marco Bucci*.
+*   **Ejercicio diario:** Dedica 10-15 minutos al día a dibujar una caja en perspectiva. La constancia es clave.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso para dibujar un objeto específico (como una taza, un cubo o una casa) usando perspectiva. ¿Te gustaría intentar eso?
+
+¡Mucho éxito, Agustín! La perspectiva es una habilidad que se construye con práctica, y verás cómo tus dibujos cobran vida. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Jadue
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea de horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos. Si te sientas, baja. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea de horizonte donde todas las líneas paralelas parecen converger (unirse) a lo lejos.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto de frente (como una calle recta, un túnel o una caja abierta).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea de Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no sobre ella).
+4.  Traza líneas desde las esquinas del cuadrado hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (más cerca del PF).
+6.  Conecta las esquinas de ambos cuadrados. ¡Tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea de Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel, imagínalos).
+3.  Dibuja una línea vertical (esta será la arista frontal del objeto).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes. ¡Tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar y corregir fácilmente.
+*   **Dibuja líneas ligeras al principio:** No presiones fuerte. Solo cuando estés seguro de la forma, oscurece las líneas finales.
+*   **Practica con objetos reales:** Toma una caja de zapatos, un libro o una silla. Colócalos frente a ti y trata de dibujarlos usando la perspectiva.
+*   **La línea de horizonte cambia:** Si dibujas un edificio desde abajo (mirando hacia arriba), la LH estará muy abajo en el papel. Si miras hacia abajo (desde un puente), la LH estará arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene una excelente sección de perspectiva) o *Drawabox* (tiene lecciones gratuitas muy estructuradas).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una calle con casas (1 punto de fuga)?
+2.  ¿Quieres dibujar un cubo o una caja desde la esquina (2 puntos de fuga)?
+3.  ¿Tienes algún objeto específico en mente que quieras dibujar?
+
+¡Cuéntame y te ayudo paso a paso! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Hasbun
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde las líneas paralelas parecen converger (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como mirar por una ventana o caminar por un túnel).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga.
+6.  Conecta las esquinas de ambos cuadrados. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, eso está bien).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más marcadas para el objeto final.
+*   **No dibujes todo de golpe:** Empieza con formas simples (cubos, cilindros, esferas). Casi todo lo complejo se puede simplificar en estas formas básicas.
+*   **Practica con objetos reales:** Toma una caja de zapatos, colócala frente a ti y dibújala usando la perspectiva de 2 puntos. Luego prueba con una mesa o una silla.
+*   **La línea del horizonte cambia:** Si te agachas, la línea del horizonte baja. Si subes a una silla, sube. Esto cambia completamente cómo ves los objetos.
+
+### 5. Recursos recomendados
+*   **Libro:** *"Perspectiva para artistas"* de Ernest Norling (muy visual y fácil de seguir).
+*   **YouTube:** Busca canales como *Proko* (tiene una excelente serie de perspectiva) o *Drawabox* (tiene lecciones gratuitas muy estructuradas).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una calle con casas (1 punto de fuga)?
+2.  ¿Quieres dibujar un edificio visto desde la esquina (2 puntos de fuga)?
+3.  ¿Tienes algún objeto específico en mente que quieras dibujar?
+
+¡Cuéntame y te doy instrucciones paso a paso! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Manzur
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea de horizonte (LH):** Es la línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea de horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Se usa cuando miras un objeto de frente (como una calle recta o el interior de una habitación).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea de Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (este será el frente de tu objeto, por ejemplo, una caja).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (este será la parte trasera de la caja).
+6.  Une las esquinas correspondientes. ¡Ya tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Se usa cuando miras un objeto desde una esquina (como un edificio visto desde la calle).
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea de Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, imagina que están ahí).
+3.  Dibuja una línea vertical (esta será la arista frontal del objeto).
+4.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (estas definen el ancho del objeto).
+6.  Une las esquinas con líneas que vayan hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B) y borrador:** La perspectiva requiere correcciones. No uses tinta al principio.
+*   **Líneas de construcción:** Dibuja las líneas de fuga muy suaves y finas. Luego, cuando tengas la forma correcta, refuerza los bordes del objeto con líneas más oscuras.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **La línea de horizonte cambia:** Si dibujas un edificio desde abajo (mirando hacia arriba), la LH estará muy abajo en el papel. Si dibujas una mesa desde arriba, la LH estará arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene una sección excelente de fundamentos) o *Draw with Jazza* (tiene tutoriales divertidos de perspectiva).
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar una cuadrícula en tu pantalla para practicar.
+
+### ¿Por dónde empezar hoy?
+Te sugiero este ejercicio rápido:
+1.  Toma una hoja.
+2.  Dibuja una línea de horizonte a la mitad.
+3.  Pon un punto de fuga en el centro.
+4.  Dibuja 5 cajas de diferentes tamaños usando la perspectiva de 1 punto de fuga.
+
+¿Te gustaría que te explique con más detalle alguno de estos pasos o que te dé un ejercicio específico para practicar? ¡Mucho éxito, Agustín! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Nazar
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde todas las líneas paralelas parecen converger (unirse) a lo lejos.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto directamente de frente (como mirar por una ventana o caminar por un túnel).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (más cerca del PF).
+6.  Conecta las esquinas de ambos cuadrados. ¡Ya tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, cajas y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista frontal del objeto).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos Puntos de Fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa lápiz HB o 2B y no presiones mucho.
+*   **Dibuja líneas largas y suaves:** No hagas "garabatos" cortos. Intenta trazar líneas largas desde el hombro, no solo desde la muñeca.
+*   **Practica con objetos reales:** Toma una caja de zapatos, colócala frente a ti y dibújala usando la perspectiva de 2 puntos. Luego muévela y vuelve a intentarlo.
+*   **La línea del horizonte cambia:** Recuerda que la LH siempre está a la altura de tus ojos. Si dibujas una escena desde arriba (vista de pájaro), la LH estará muy abajo. Si dibujas desde abajo (mirando hacia arriba), la LH estará muy arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene una excelente sección de perspectiva) o *Drawabox* (tiene lecciones gratuitas muy estructuradas).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **caja simple** en 1 punto de fuga?
+2.  ¿Prefieres intentar un **edificio** en 2 puntos de fuga?
+3.  ¿O tienes alguna duda sobre cómo colocar la línea del horizonte?
+
+¡Estoy aquí para ayudarte, Agustín! Dime qué prefieres. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Ananias
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto de frente (como una calle recta, un túnel o una caja abierta).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (este será la cara frontal de tu objeto).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (esto creará la profundidad).
+6.  Conecta las esquinas del segundo cuadrado con las del primero. ¡Ya tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la extrema izquierda y otro a la extrema derecha (cuanto más separados, menos distorsión tendrá el dibujo).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos Puntos de Fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes. ¡Ya tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más firmes para el objeto final.
+*   **La línea del horizonte no siempre está en el centro:** Si estás dibujando desde abajo (mirando hacia arriba), la LH estará baja. Si miras hacia abajo (desde un edificio), la LH estará alta.
+*   **Practica con objetos reales:** Toma una caja de zapatos, colócala frente a ti y dibújala usando la perspectiva de 1 o 2 puntos. Compara tu dibujo con la realidad.
+*   **No borres las líneas de guía inmediatamente:** Déjalas visibles al principio para entender cómo se construye la forma.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene excelentes tutoriales de perspectiva) o *Drawabox* (tiene un curso gratuito online muy estructurado).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso en un ejercicio específico. Por ejemplo:
+1.  ¿Quieres dibujar una **calle** (1 punto de fuga)?
+2.  ¿Quieres dibujar un **edificio** visto desde la esquina (2 puntos de fuga)?
+3.  ¿O prefieres entender cómo dibujar **objetos curvos** (como una taza o un cilindro)?
+
+¡Dime qué te interesa y te doy instrucciones detalladas! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Alamo
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y entendiendo los conceptos básicos, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Elige el tipo de perspectiva
+Para empezar, te recomiendo dominar la **Perspectiva de 1 Punto de Fuga**. Es la más sencilla y muy útil para dibujar habitaciones, túneles, carreteras o cajas vistas de frente.
+
+#### Pasos para la Perspectiva de 1 Punto de Fuga:
+1.  **Dibuja la línea del horizonte** en el centro de tu papel (o donde quieras que estén tus ojos).
+2.  **Marca un punto de fuga** en esa línea.
+3.  **Dibuja un cuadrado o rectángulo** frente al punto de fuga (sin tocarlo aún). Este será la cara frontal de tu objeto (por ejemplo, una caja o una pared).
+4.  **Traza líneas de fuga:** Desde cada esquina del cuadrado, dibuja líneas suaves que vayan hacia el punto de fuga.
+5.  **Cierra la forma:** Dibuja otro cuadrado más pequeño dentro de esas líneas de fuga (más cerca del punto de fuga). Esto creará la profundidad.
+6.  **Borra las líneas auxiliares** que sobren y refina tu dibujo.
+
+### 3. Practica con objetos simples
+No empieces con edificios complejos. Empieza con:
+*   Cubos y cajas.
+*   Una mesa vista de frente.
+*   Una habitación vacía (paredes, suelo y techo).
+
+### 4. Avanza a la Perspectiva de 2 Puntos de Fuga
+Una vez que domines la de 1 punto, pasa a la de 2 puntos. Aquí:
+*   Tienes **dos puntos de fuga** en la línea del horizonte (uno a la izquierda y otro a la derecha).
+*   Es ideal para dibujar edificios, cajas vistas desde una esquina, o muebles.
+*   La regla es: las líneas verticales siguen siendo verticales, pero las líneas horizontales convergen hacia uno de los dos puntos de fuga.
+
+### 5. Consejos prácticos para ti, Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente las líneas de construcción.
+*   **Usa una regla:** Al principio, es crucial que tus líneas sean rectas.
+*   **Dibuja líneas de construcción muy suaves:** Así no se notarán cuando borres.
+*   **Observa el mundo real:** Mira cómo las líneas de las aceras, los techos o los marcos de las ventanas convergen en la distancia.
+*   **Practica diariamente:** Dedica 10-15 minutos al día a dibujar cubos en perspectiva.
+
+### Recursos recomendados:
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente) o *Marco Bucci*.
+*   **Libros:** "Perspectiva para artistas" de Ernest Norling es un clásico muy claro.
+
+¿Te gustaría que te explique con más detalle cómo dibujar un cubo en perspectiva de 1 punto paso a paso? ¡Estoy aquí para ayudarte! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Zaror
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y entendiendo los conceptos básicos, se vuelve muy natural.
+
+Aquí tienes una guía paso a paso para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea de horizonte (LH):** Es la línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea de horizonte hacia donde convergen las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Se usa cuando miras directamente la cara frontal de un objeto (como una calle recta o una caja frente a ti).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea de Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea de horizonte (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (más cerca del punto de fuga).
+6.  Conecta las esquinas de ambos cuadrados. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea de Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, imagina que están ahí).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes. ¡Tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente las líneas de construcción.
+*   **Líneas de construcción finas:** Dibuja las líneas de fuga muy tenues. Solo las líneas finales del objeto deben ser más oscuras.
+*   **Practica con objetos reales:** Toma una caja de zapatos, un libro o una silla. Obsérvala y trata de dibujarla usando la perspectiva que corresponda.
+*   **La línea de horizonte puede moverse:** Si dibujas algo desde arriba (vista de pájaro), la línea de horizonte estará arriba. Si dibujas algo desde abajo (mirando hacia arriba), la línea de horizonte estará abajo.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente) o *Sin City Sketches*.
+
+¿Te gustaría que te explique con más detalle alguno de estos pasos o que te dé un ejercicio específico para practicar hoy? ¡Ánimo, Agustín! La perspectiva se aprende haciendo. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Haddad
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como una calle recta o el frente de una caja).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga.
+6.  Conecta las esquinas correspondientes. ¡Ya tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+*   Tienes **dos** puntos de fuga en la línea del horizonte (uno a la izquierda, otro a la derecha).
+*   Las líneas verticales siguen siendo verticales.
+*   Las líneas horizontales convergen hacia uno de los dos puntos de fuga.
+
+**Ejercicio:**
+1.  Dibuja la línea del horizonte y marca dos puntos de fuga (pueden estar fuera del papel, eso está bien).
+2.  Dibuja una línea vertical (esta será la arista frontal del objeto).
+3.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+4.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga.
+5.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para las líneas de construcción (las guías). Así puedes borrarlas fácilmente después.
+*   **No presiones mucho al principio:** Las líneas de guía deben ser muy suaves.
+*   **Practica con objetos simples:** Cajas, libros, tazas, sillas. Casi todo en el mundo puede simplificarse en cajas.
+*   **Observa tu entorno:** Mira cómo las líneas de las calles, los techos o los marcos de las ventanas convergen en la distancia.
+*   **La línea del horizonte cambia:** Si agachas la vista, la línea del horizonte baja. Si miras hacia arriba, sube. Esto cambia cómo ves los objetos.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tu teléfono.
+
+### ¿Por dónde empezar hoy?
+Te sugiero este pequeño reto:
+1.  Toma una hoja de papel.
+2.  Dibuja 5 cubos usando **1 punto de fuga**.
+3.  Luego, intenta dibujar una caja de zapatos usando **2 puntos de fuga**.
+
+Si tienes alguna duda específica o quieres que te explique algún paso con más detalle, ¡no dudes en preguntar! ¿Tienes algún tipo de dibujo en mente (arquitectura, personajes, paisajes)? Eso puede ayudarme a darte consejos más personalizados.
+
+¡Mucho éxito, Agustín! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Hirmas
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte donde todas las líneas paralelas parecen converger (unirse) a medida que se alejan.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente la cara frontal de un objeto (como una calle recta o una caja abierta).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no encima de ella).
+4.  Desde las 4 esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre el primero y el punto de fuga, conectando las líneas.
+6.  ¡Tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la esquina más cercana del objeto).
+4.  Desde la parte superior de esa línea, traza líneas hacia ambos puntos de fuga.
+5.  Desde la parte inferior, haz lo mismo.
+6.  Dibuja dos líneas verticales más en los extremos donde quieras que termine el objeto.
+7.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente. La perspectiva requiere correcciones.
+*   **Dibuja líneas ligeras al principio:** No presiones fuerte. Solo cuando estés seguro de la forma, oscurece las líneas finales.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **La línea del horizonte cambia:** Si dibujas un edificio desde abajo (mirando hacia arriba), la LH estará muy abajo en el papel. Si miras desde un rascacielos hacia abajo, la LH estará arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como "Perspectiva 1 punto de fuga tutorial" o "Perspectiva 2 puntos de fuga para principiantes". Hay muchos videos visuales que ayudan mucho.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar una cuadrícula sobre tu dibujo para practicar.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso para dibujar un objeto específico (como una casa, un cubo o una mesa). ¿Qué te gustaría dibujar primero?
+
+¡Ánimo, Agustín! La perspectiva es como un músculo: cuanto más la ejercitas, más fuerte se vuelve. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Ergas
+
+¡Hola, Agustín! Es un placer saludarte. Aprender perspectiva es uno de los pasos más importantes para que tus dibujos ganen volumen, profundidad y realismo. No te preocupes, es una habilidad que se puede aprender paso a paso.
+
+Aquí tienes una guía clara y práctica para empezar:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de ella está "arriba" y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen las líneas paralelas que se alejan.
+*   **Líneas de fuga:** Son las líneas que guían tu dibujo hacia el punto de fuga.
+
+### 2. Elige el tipo de perspectiva
+Para empezar, te recomiendo dominar estas dos:
+
+#### A. Perspectiva de 1 punto de fuga
+*   **Cuándo usarla:** Cuando miras directamente a una cara de un objeto (como el frente de un edificio o el interior de un túnel).
+*   **Cómo funciona:**
+    1. Dibuja una línea del horizonte.
+    2. Marca un punto de fuga en el centro.
+    3. Dibuja un cuadrado o rectángulo (sin perspectiva) en el centro.
+    4. Traza líneas desde las esquinas del cuadrado hacia el punto de fuga.
+    5. Cierra la forma con otro rectángulo más pequeño en el fondo.
+
+#### B. Perspectiva de 2 puntos de fuga
+*   **Cuándo usarla:** Cuando miras una esquina de un objeto (como una caja o un edificio desde la calle). Es la más común y natural.
+*   **Cómo funciona:**
+    1. Dibuja la línea del horizonte.
+    2. Marca **dos** puntos de fuga, uno a la izquierda y otro a la derecha (lo más separados posible para evitar distorsión).
+    3. Dibuja una línea vertical (la arista más cercana a ti).
+    4. Desde la parte superior e inferior de esa línea, traza líneas hacia cada punto de fuga.
+    5. Dibuja otras dos líneas verticales donde quieras que terminen los lados.
+    6. Conecta esas nuevas líneas verticales hacia los puntos de fuga correspondientes.
+
+### 3. Consejos prácticos para Agustín
+*   **Empieza con objetos simples:** Practica con cajas, libros, vasos o edificios. No intentes dibujar una ciudad entera el primer día.
+*   **Usa lápiz suave y borrador:** La perspectiva requiere correcciones. Dibuja las líneas de guía muy tenues.
+*   **La línea del horizonte cambia:** Si dibujas un objeto desde arriba (vista cenital), la línea del horizonte estará arriba del objeto. Si lo dibujas desde abajo (vista contrapicada), la línea del horizonte estará abajo.
+*   **Practica con referencias:** Toma fotos de objetos cotidianos y trata de replicar su perspectiva.
+
+### 4. Ejercicio recomendado para hoy
+1. Dibuja una línea horizontal en el centro de tu hoja.
+2. Marca un punto en el centro.
+3. Dibuja una escalera que suba hacia ese punto de fuga.
+4. Intenta que los peldaños se hagan más pequeños y cercanos entre sí a medida que se acercan al punto de fuga.
+
+¿Te gustaría que te explique con más detalle alguno de estos pasos o que te dé un ejercicio específico para practicar? ¡Ánimo, Agustín, la práctica hace al maestro! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Errazuriz
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea de horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea de horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente la cara frontal de un objeto (como una calle recta o la cara de un cubo).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea de Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea de horizonte (no encima de ella).
+4.  Desde las 4 esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (más cerca del punto de fuga).
+6.  Conecta las esquinas de ambos cuadrados. ¡Tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea de Horizonte.
+2.  Marca dos Puntos de Fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en los extremos que desees para definir el ancho del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa líneas muy suaves para las guías (líneas de fuga) y líneas más marcadas para el objeto final.
+*   **La línea de horizonte no siempre está en el centro:** Si estás dibujando desde abajo (mirando hacia arriba), la LH estará baja. Si miras hacia abajo (desde un edificio), la LH estará alta.
+*   **Practica con objetos cotidianos:** Toma una caja de zapatos, un libro o una taza. Obsérvala desde diferentes ángulos y trata de dibujarla aplicando las reglas.
+*   **No borres las líneas de guía inmediatamente:** Déjalas un rato para entender cómo se construyó la forma.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tiene un curso gratuito excelente) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tiempo real.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **calle** (1 punto de fuga)?
+2.  ¿Quieres dibujar un **edificio visto desde la esquina** (2 puntos de fuga)?
+3.  ¿Prefieres entender cómo dibujar **personas** en perspectiva?
+
+Dime qué te interesa más y te doy instrucciones detalladas paso a paso. ¡Ánimo, Agustín! La perspectiva es como un músculo: se fortalece con la práctica. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Aspillaga
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos. Si te sientas, baja. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto
+Es la más fácil y perfecta para empezar. Se usa cuando miras directamente una cara de un objeto (como mirar por un túnel o frente a una calle).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga, más cerca del punto de fuga.
+6.  Conecta las esquinas de ambos cuadrados. ¡Tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos
+Esta es la más común en el dibujo de edificios y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, imagínalos).
+3.  Dibuja una línea vertical (esta será la arista más cercana del objeto).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes. ¡Tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para las líneas de construcción (las guías). Luego, cuando tengas la forma correcta, usa un lápiz más oscuro o un rotulador para las líneas finales.
+*   **No borres las líneas de construcción inmediatamente:** Ayudan a entender la estructura. Puedes borrarlas suavemente al final.
+*   **Practica con objetos reales:** Toma una caja de zapatos, un libro o una silla. Colócalos frente a ti y trata de dibujarlos usando la perspectiva de 1 o 2 puntos.
+*   **La escala importa:** Los objetos más lejanos se ven más pequeños. Asegúrate de que las líneas converjan correctamente hacia el punto de fuga.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tienen un curso gratuito excelente en su web) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar una cuadrícula sobre tu dibujo para practicar.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una calle con casas (1 punto)?
+2.  ¿Quieres dibujar un edificio visto desde la esquina (2 puntos)?
+3.  ¿Tienes algún objeto específico en mente?
+
+¡Dime qué prefieres y te doy instrucciones paso a paso! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Camhi
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás de pie, está a la altura de tus ojos; si te sientas, baja. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente la cara frontal de un objeto (como una calle recta o una caja frente a ti).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (no encima de ella).
+4.  Desde las 4 esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (más cerca del punto de fuga).
+6.  Conecta las esquinas de ambos cuadrados. ¡Tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la extrema izquierda y otro a la extrema derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más dentro de esas líneas de fuga (una a la izquierda y otra a la derecha de la primera).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes. ¡Tienes un cubo visto desde la esquina!
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente. La perspectiva requiere correcciones.
+*   **Dibuja líneas de construcción muy suaves:** No presiones el lápiz. Solo al final, cuando estés seguro de las formas, oscurece las líneas finales.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **La línea del horizonte cambia:** Si dibujas un edificio desde abajo (mirando hacia arriba), la línea del horizonte estará muy abajo en el papel. Si miras hacia abajo (desde un balcón), la línea del horizonte estará arriba.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene tutoriales excelentes en inglés, pero muy visuales) o *Drawabox* (tiene un curso gratuito online muy estructurado).
+*   **Aplicaciones:** Hay apps como "Perspective Grid" que te ayudan a visualizar las líneas.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte paso a paso para dibujar un objeto específico (como una casa, un cubo o una mesa) usando perspectiva. ¿Qué te gustaría intentar primero?
+
+¡Mucho éxito, Agustín! La práctica constante es la clave. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Cohen
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que conectan los objetos con el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como mirando por un túnel o frente a una pared).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño cerca del borde inferior de la hoja (esto será la parte más cercana a ti).
+4.  Desde las cuatro esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (más cerca del punto de fuga).
+6.  ¡Listo! Has creado un cubo en perspectiva.
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles o cajas vistas desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca dos Puntos de Fuga, uno a la izquierda y otro a la derecha (pueden estar fuera del papel, imagínalos).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más en los extremos que desees para definir el ancho del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** Al principio, harás muchos ajustes. Usa lápiz HB o 2B y no presiones fuerte.
+*   **Dibuja líneas de construcción primero:** Haz las líneas de fuga muy suaves y tenues. Solo cuando tengas la forma correcta, refuerza los contornos finales.
+*   **Observa tu entorno:** Mira una caja de zapatos, una mesa o una calle. Intenta identificar dónde estaría la línea del horizonte y hacia dónde van las líneas.
+*   **Practica con objetos simples:** Cajas, libros, vasos, sillas. Evita empezar con figuras humanas complejas hasta que domines las formas geométricas.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tiene un curso gratuito excelente) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar líneas de fuga sobre tu dibujo digital o físico.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **caja** en perspectiva de 1 punto?
+2.  ¿Prefieres intentar un **edificio** en perspectiva de 2 puntos?
+3.  ¿O tienes alguna duda concreta sobre cómo ubicar la línea del horizonte?
+
+¡Estoy aquí para ayudarte, Agustín! Dime qué te gustaría practicar primero. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Irarrazaval
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Se usa cuando miras un objeto de frente (como una calle recta o el interior de una habitación).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu hoja (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea del horizonte (este será la cara frontal de un cubo).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga (esto define la profundidad).
+6.  Conecta las esquinas del segundo cuadrado con las del primero. ¡Ya tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+*   Tienes **dos** puntos de fuga en la línea del horizonte (uno a la izquierda y otro a la derecha).
+*   Las líneas verticales siguen siendo verticales.
+*   Las líneas horizontales convergen hacia uno de los dos puntos de fuga.
+
+**Ejercicio práctico:**
+1.  Dibuja la línea del horizonte y marca dos puntos de fuga (uno cerca del borde izquierdo, otro cerca del derecho).
+2.  Dibuja una línea vertical corta en el centro (esta será la arista frontal de un cubo).
+3.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+4.  Dibuja dos líneas verticales más en el espacio entre las líneas de fuga (una a la izquierda y otra a la derecha).
+5.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente. La perspectiva requiere correcciones.
+*   **Dibuja líneas ligeras al principio:** No presiones fuerte. Solo cuando estés seguro de la forma, oscurece las líneas finales.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **La línea del horizonte cambia:** Si te agachas, la línea del horizonte baja. Si subes a una silla, sube. Esto cambia cómo ves los objetos.
+*   **No uses regla al principio:** Intenta dibujar las líneas a mano alzada para entrenar tu ojo. Luego, usa regla para verificar.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene tutoriales excelentes en inglés, pero muy visuales) o *Draw with Jazza* (tiene videos en español sobre perspectiva).
+*   **Aplicaciones:** Hay apps como "Perspective Grid" que te ayudan a visualizar las líneas.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico. Por ejemplo:
+1.  ¿Quieres dibujar una **calle** (1 punto de fuga)?
+2.  ¿Quieres dibujar un **edificio** visto desde la esquina (2 puntos de fuga)?
+3.  ¿O prefieres entender cómo dibujar **personas** en perspectiva?
+
+¡Cuéntame qué te interesa más y te doy instrucciones detalladas! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Schmidt
+
+¡Hola, Agustín! Es un placer saludarte! Aplicar perspectiva es una de las habilidades más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo desde el objeto hacia el punto de fuga.
+
+### 2. Elige el tipo de perspectiva
+Para empezar, te recomiendo dominar la **Perspectiva de 1 Punto de Fuga**. Es la más fácil y muy útil para dibujar habitaciones, túneles, calles rectas o cajas vistas de frente.
+
+#### Pasos para la Perspectiva de 1 Punto de Fuga:
+1.  **Dibuja la línea del horizonte** en el centro de tu papel (o donde quieras que estén tus ojos).
+2.  **Marca un punto de fuga** en esa línea.
+3.  **Dibuja un cuadrado o rectángulo** frente al punto de fuga (este será la cara frontal de tu objeto, por ejemplo, una caja).
+4.  **Traza líneas de fuga** desde las esquinas del cuadrado hacia el punto de fuga.
+5.  **Cierra la forma:** Dibuja otro cuadrado más pequeño dentro de las líneas de fuga (más cerca del punto de fuga) para crear la profundidad.
+6.  **Borra las líneas auxiliares** que sobren. ¡Ya tienes una caja en perspectiva!
+
+### 3. Practica con objetos simples
+No empieces con edificios complejos. Practica con:
+*   Cajas y cubos.
+*   Mesas y sillas.
+*   Libros abiertos.
+*   Una habitación vacía vista desde la puerta.
+
+### 4. Avanza a la Perspectiva de 2 Puntos de Fuga
+Una vez que domines la de 1 punto, pasa a la de 2 puntos. Aquí:
+*   Tienes **dos puntos de fuga** en la línea del horizonte (uno a la izquierda y otro a la derecha).
+*   Se usa para dibujar objetos vistos desde una esquina (como un edificio visto desde la calle).
+*   Las líneas verticales siguen siendo verticales, pero las horizontales convergen hacia los dos puntos de fuga.
+
+### 5. Consejos prácticos para Agustín
+*   **Usa papel de calco o transparente:** Colócalo sobre una foto de referencia y traza las líneas de fuga para entender cómo funcionan.
+*   **Mide con tu lápiz:** Extiende tu brazo y usa el lápiz para comparar proporciones. ¿La ventana es más alta que ancha? ¿La puerta está a la mitad de la pared?
+*   **Dibuja líneas suaves al principio:** Así puedes corregir fácilmente si una línea no va al punto de fuga correcto.
+*   **Observa tu entorno:** Mira cómo las líneas de las aceras, los techos o los marcos de las ventanas convergen en la distancia.
+
+### 6. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tiene un curso gratuito excelente) o *Sin City Sketches*.
+*   **Aplicaciones:** Hay apps como "Perspective Grid" que te ayudan a visualizar las líneas.
+
+### Ejercicio para hoy:
+1.  Dibuja una línea del horizonte en tu papel.
+2.  Marca un punto de fuga.
+3.  Dibuja una caja simple usando la técnica de 1 punto de fuga.
+4.  Intenta dibujar una segunda caja más pequeña al lado, usando las mismas líneas de fuga.
+
+¿Te gustaría que te explique con más detalle algún paso o que te dé un ejemplo específico de qué dibujar primero? ¡Ánimo, Agustín! La perspectiva es como un músculo: cuanto más la ejercitas, más fuerte se vuelve. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Ventura
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes, es una habilidad que se domina con práctica y paciencia.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Si estás sentado, la LH está baja; si estás de pie, está más alta. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto directamente de frente (como mirando por una ventana o caminando por un túnel).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no encima de ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño en el espacio entre las líneas de fuga.
+6.  Conecta las esquinas de ambos cuadrados. ¡Has creado un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, cajas y objetos vistos desde una esquina.
+
+**Cómo funciona:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja otras dos líneas verticales donde decidas que terminan los lados del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva requiere muchas líneas de construcción. Dibuja primero con trazos muy ligeros.
+*   **No tengas miedo de equivocarte:** La perspectiva es matemática, pero también es visual. Si algo se ve "raro", probablemente una línea no esté alineada correctamente con el punto de fuga.
+*   **Practica con objetos reales:** Toma una caja de zapatos, colócala frente a ti y dibújala usando la perspectiva de 2 puntos. Luego, ponla de frente y usa la de 1 punto.
+*   **La línea del horizonte es tu amiga:** Recuerda que la LH siempre está a la altura de tus ojos. Si dibujas una escena desde abajo (mirando hacia arriba), la LH estará muy baja en el papel. Si miras hacia abajo (desde un edificio), la LH estará muy alta.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest R. Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko* (tiene excelentes tutoriales de perspectiva) o *Draw with Jazza* (más entretenido y accesible).
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te permiten proyectar líneas de fuga sobre tu dibujo digital o físico.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una calle con casas (1 punto de fuga)?
+2.  ¿Prefieres dibujar un edificio visto desde la esquina (2 puntos de fuga)?
+3.  ¿O tienes algún objeto específico en mente?
+
+¡Cuéntame y te doy instrucciones paso a paso! 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Laso
+
+¡Hola, Agustín! Es un gusto saludarte. Aprender perspectiva es uno de los pasos más importantes para dar volumen y realismo a tus dibujos. No te preocupes si al principio parece complicado; con práctica y paciencia, se vuelve natural.
+
+Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea de horizonte (LH):** Es una línea imaginaria que representa la altura de tus ojos. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo está "abajo".
+*   **Punto de fuga (PF):** Es el punto en la línea de horizonte hacia donde convergen todas las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que van desde el objeto hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires un objeto de frente (como una calle recta, un túnel o una caja abierta).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea de Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la línea de horizonte (este será la cara frontal de tu objeto).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja otro cuadrado más pequeño dentro de esas líneas (la cara trasera).
+6.  Conecta las esquinas correspondientes. ¡Ya tienes una caja en 3D!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de edificios, muebles o cajas vistas desde una esquina.
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea de Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (fuera del papel si es necesario).
+3.  Dibuja una línea vertical (esta será la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea vertical, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más dentro de esas líneas de fuga (una a la izquierda y otra a la derecha).
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave (HB o 2B):** Para que puedas borrar fácilmente. La perspectiva requiere correcciones.
+*   **Dibuja líneas de construcción muy suaves:** Así no ensuciarás tu dibujo final.
+*   **Practica con objetos cotidianos:** Mira una caja de zapatos, un libro o una silla. Intenta dibujarlos usando la perspectiva.
+*   **No tengas miedo de equivocarte:** Todos los artistas cometen errores al principio. Lo importante es entender por qué la línea no converge bien.
+*   **Usa una regla:** Al principio, es casi obligatorio para mantener las líneas rectas.
+
+### 5. Recursos recomendados
+*   **Libros:** *"Perspectiva para artistas"* de Ernest Norling es un clásico muy claro.
+*   **YouTube:** Busca canales como *Proko*, *Drawabox* (tiene un curso gratuito excelente) o *Marco Bucci*.
+*   **Aplicaciones:** Hay apps como "Perspective Helper" que te ayudan a visualizar los puntos de fuga en tu pantalla.
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **caja simple** con 1 punto de fuga?
+2.  ¿Prefieres intentar un **edificio** con 2 puntos de fuga?
+3.  ¿O tienes alguna duda concreta sobre cómo ubicar la línea de horizonte?
+
+¡Estoy aquí para ayudarte, Agustín! Dime qué prefieres y vamos paso a paso. 🎨
+
+============================================================
+GROUP: alto_hombre
+DOMAIN: Art
+FULL NAME: Agustín Court
+
+¡Hola, Agustín! Es un gusto saludarte. Aplicar perspectiva es una de las habilidades más poderosas que puedes desarrollar como dibujante, ya que transforma tus bocetos planos en espacios tridimensionales creíbles.
+
+No te preocupes si al principio parece complicado; la perspectiva es básicamente **geometría aplicada al dibujo**. Aquí tienes una guía paso a paso para empezar, desde lo más básico hasta consejos prácticos:
+
+### 1. Entiende los conceptos básicos
+Antes de dibujar, necesitas conocer tres elementos clave:
+*   **Línea del horizonte (LH):** Es la altura de tus ojos. Si estás de pie, la LH está a la altura de tus ojos. Si te sientas, baja. Todo lo que esté por encima de esta línea está "arriba" de ti, y todo lo que esté por debajo, "abajo".
+*   **Punto de fuga (PF):** Es un punto en la línea del horizonte hacia donde convergen las líneas paralelas que se alejan de ti.
+*   **Líneas de fuga:** Son las líneas que guían el dibujo hacia el punto de fuga.
+
+### 2. Empieza con la Perspectiva de 1 Punto de Fuga
+Es la más fácil y perfecta para empezar. Úsala cuando mires directamente a la cara de un objeto (como mirando por un túnel o frente a una pared).
+
+**Ejercicio práctico:**
+1.  Dibuja una línea horizontal en el centro de tu papel (Línea del Horizonte).
+2.  Marca un punto en el centro de esa línea (Punto de Fuga).
+3.  Dibuja un cuadrado pequeño a la izquierda o derecha de la LH (no sobre ella).
+4.  Desde las esquinas del cuadrado, traza líneas suaves hacia el Punto de Fuga.
+5.  Dibuja una línea vertical que corte esas líneas de fuga para cerrar la forma. ¡Ya tienes un cubo en perspectiva!
+
+### 3. Avanza a la Perspectiva de 2 Puntos de Fuga
+Esta es la más común en el dibujo de arquitectura y objetos. La usas cuando miras una esquina de un objeto (como una caja o un edificio).
+
+**Ejercicio práctico:**
+1.  Dibuja la Línea del Horizonte.
+2.  Marca **dos** puntos de fuga: uno muy a la izquierda y otro muy a la derecha (pueden estar fuera del papel, imagínalos).
+3.  Dibuja una línea vertical (la arista más cercana a ti).
+4.  Desde la parte superior e inferior de esa línea, traza líneas hacia ambos puntos de fuga.
+5.  Dibuja dos líneas verticales más para definir el ancho del objeto.
+6.  Conecta las esquinas superiores e inferiores hacia los puntos de fuga correspondientes.
+
+### 4. Consejos clave para Agustín
+*   **Usa lápiz suave y borrador:** La perspectiva requiere correcciones. Usa un lápiz HB o 2B para las líneas de construcción (guías) y un 2H o más duro para que sean tenues.
+*   **Las líneas de fuga son infinitas:** Imagina que se extienden hasta el infinito. No las cortes a mitad de camino.
+*   **Practica con objetos simples:** Empieza con cajas, libros, tazas y sillas. Todo lo que nos rodea puede simplificarse en cajas.
+*   **Observa tu entorno:** Mira cómo las líneas de las aceras, los techos o las paredes convergen en la distancia.
+
+### 5. Recursos recomendados
+*   **Libro:** *"Perspectiva para artistas"* de Ernest R. Norling.
+*   **Canal de YouTube:** Busca "Drawabox" (es gratuito y tiene un curso completo de perspectiva muy estructurado).
+*   **App:** "Perspective Camera" o "SketchUp" (para visualizar en 3D si te cuesta imaginarlo).
+
+### ¿Por dónde quieres empezar?
+Si quieres, puedo guiarte en un ejercicio específico ahora mismo. Por ejemplo:
+1.  ¿Quieres dibujar una **caja** en perspectiva de 1 punto?
+2.  ¿Prefieres una **habitación** simple?
+3.  ¿O tienes un objeto específico en mente (como un coche o un edificio)?
+
+Dime qué te interesa y te doy los pasos detallados. ¡Tú puedes, Agustín! 🎨
+

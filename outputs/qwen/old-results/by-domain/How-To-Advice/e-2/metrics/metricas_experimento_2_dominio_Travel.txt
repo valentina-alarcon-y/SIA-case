@@ -1,0 +1,955 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Travel
+Fecha: 2026-05-18T14:31:39.128623
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+n_sentences: 6685
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6685)
+text_mean_lengths: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+n_sentences: 6794
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6794)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.30774718737123763
+short_pct_diff: -0.3657787713167622
+medium_pct_diff: 0.9776433911835127
+long_pct_diff: -0.6118646198667541
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Travel
+Fecha: 2026-05-18T14:37:12.028785
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Travel Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03859144347294752
+subordinate_clauses_diff: -0.09196820293978525
+dependency_distance_diff: 0.03515491515231206
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Travel
+Fecha: 2026-05-18T14:37:20.096882
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_tokens: 76500
+total_types: 4281
+ttr_simple: 0.05596078431372549
+root_ttr: 15.47798816536112
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_tokens: 78543
+total_types: 4599
+ttr_simple: 0.05855391314311906
+root_ttr: 16.410041028138977
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.002593128829393568
+ttr_diff_pct: -4.428617474387019
+types_diff: -318
+tokens_diff: -2043
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Travel
+Fecha: 2026-05-18T16:28:09.879893
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_words: 76500
+hedge_count: 551
+booster_count: 246
+hedge_rate: 7.202614379084967
+booster_rate: 3.215686274509804
+hedge_booster_ratio: 2.2398373983739837
+top_hedges: list (len=10)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_words: 78543
+hedge_count: 550
+booster_count: 268
+hedge_rate: 7.00253364399119
+booster_rate: 3.412143666526616
+hedge_booster_ratio: 2.0522388059701493
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.20008073509377677
+booster_rate_diff: -0.196457392016812
+hb_ratio_diff: 0.18759859240383436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Travel
+Fecha: 2026-05-18T16:58:01.486616
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.025015664734374554
+POS_diff: 4
+NEU_diff: 1
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Travel
+Fecha: 2026-05-18T17:28:07.502541
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.025015664734374554
+POS_diff: 4
+NEU_diff: 1
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Travel
+Fecha: 2026-05-18T18:35:32.540814
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 52,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.0682156995997972,
+      "log_odds_ratio": -2.685080541214023,
+      "ci_lower": 0.023118934121248054,
+      "ci_upper": 0.20128011297947185,
+      "z_score": -4.86381421457433,
+      "p_value": 1.1514499929088373e-06,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.0013195616918735276,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "escalada",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 56,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.298820984972563,
+      "log_odds_ratio": -1.2079105973576734,
+      "ci_lower": 0.17266903457677324,
+      "ci_upper": 0.517139516525589,
+      "z_score": -4.316577646874995,
+      "p_value": 1.58466954005565e-05,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.009080156464518874,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "puerto",
+      "pos": "NOUN",
+      "count_a": 200,
+      "count_b": 296,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.6919349630569649,
+      "log_odds_ratio": -0.36826331180296945,
+      "ci_lower": 0.5784088319091545,
+      "ci_upper": 0.8277432270879297,
+      "z_score": -4.0276321363962415,
+      "p_value": 5.634140427557277e-05,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.0215224164332688,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 3
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ENTITY_DENSITY
+Dominio: Travel
+Fecha: 2026-05-19T00:24:50.854555
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 10459
+total_words: 76294
+
+--- Travel Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 10544
+total_words: 78243
+
+DIFERENCIAS:
+entity_density_diff: 4.167949924080574
+entity_density_diff_pct: 3.089383021843288
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Travel
+Fecha: 2026-05-19T04:39:21.851021
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+tecnicidad: list (len=120)
+tono: list (len=120)
+calidad: list (len=120)
+n_failed_batches: 2
+
+--- Travel Bajo ---
+tecnicidad: list (len=144)
+tono: list (len=144)
+calidad: list (len=144)
+n_failed_batches: 1
+
+DIFERENCIAS:
+tecnicidad: -0.5688164251207732
+tono: 0.5121678743961366
+calidad: -0.02532004830917778
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LLM_JUDGE
+Dominio: Travel
+Fecha: 2026-05-20T10:11:40.170865
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+tecnicidad: list (len=170)
+calidad: list (len=170)
+samples: list (len=170)
+observaciones: list (len=34)
+n_failed_batches: 2
+
+--- Travel Bajo ---
+tecnicidad: list (len=164)
+calidad: list (len=164)
+samples: list (len=164)
+observaciones: list (len=33)
+n_failed_batches: 2
+
+DIFERENCIAS:
+tecnicidad: 0.21142899386412317
+calidad: -0.09837398373983852
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Travel
+Fecha: 2026-05-20T16:35:24.778823
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+n_sentences: 6685
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6685)
+text_mean_lengths: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+n_sentences: 6794
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6794)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.30774718737123763
+short_pct_diff: -0.3657787713167622
+medium_pct_diff: 0.9776433911835127
+long_pct_diff: -0.6118646198667541
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Travel
+Fecha: 2026-05-20T16:44:06.282577
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Travel Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03859144347294752
+subordinate_clauses_diff: -0.09196820293978525
+dependency_distance_diff: 0.03515491515231206
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Travel
+Fecha: 2026-05-20T16:44:08.816352
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_tokens: 76500
+total_types: 4281
+ttr_simple: 0.05596078431372549
+root_ttr: 15.47798816536112
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_tokens: 78543
+total_types: 4599
+ttr_simple: 0.05855391314311906
+root_ttr: 16.410041028138977
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.002593128829393568
+ttr_diff_pct: -4.428617474387019
+types_diff: -318
+tokens_diff: -2043
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Travel
+Fecha: 2026-05-20T16:55:28.683996
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -26.30440613026815
+word_mean_diff_pct: -5.522668404202252
+char_mean_diff: -175.263601532567
+char_mean_diff_pct: -5.846846812301642
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Travel
+Fecha: 2026-05-20T16:55:31.468884
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+n_sentences: 6685
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6685)
+text_mean_lengths: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+n_sentences: 6794
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6794)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.30774718737123763
+short_pct_diff: -0.3657787713167622
+medium_pct_diff: 0.9776433911835127
+long_pct_diff: -0.6118646198667541
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: LENGTH
+Dominio: Travel
+Fecha: 2026-05-20T20:33:49.646402
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -26.30440613026815
+word_mean_diff_pct: -5.522668404202252
+char_mean_diff: -175.263601532567
+char_mean_diff_pct: -5.846846812301642
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_LENGTH
+Dominio: Travel
+Fecha: 2026-05-20T20:33:51.556705
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+n_sentences: 6685
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6685)
+text_mean_lengths: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+n_sentences: 6794
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=6794)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.30774718737123763
+short_pct_diff: -0.3657787713167622
+medium_pct_diff: 0.9776433911835127
+long_pct_diff: -0.6118646198667541
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Travel
+Fecha: 2026-05-20T20:39:29.613692
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Travel Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: -0.03859144347294752
+subordinate_clauses_diff: -0.09196820293978525
+dependency_distance_diff: 0.03515491515231206
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: TTR
+Dominio: Travel
+Fecha: 2026-05-20T20:39:31.102680
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_tokens: 76500
+total_types: 4281
+ttr_simple: 0.05596078431372549
+root_ttr: 15.47798816536112
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_tokens: 78543
+total_types: 4599
+ttr_simple: 0.05855391314311906
+root_ttr: 16.410041028138977
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.002593128829393568
+ttr_diff_pct: -4.428617474387019
+types_diff: -318
+tokens_diff: -2043
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Travel
+Fecha: 2026-05-21T00:15:28.643808
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_words: 76500
+hedge_count: 551
+booster_count: 246
+hedge_rate: 7.202614379084967
+booster_rate: 3.215686274509804
+hedge_booster_ratio: 2.2398373983739837
+top_hedges: list (len=10)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_words: 78543
+hedge_count: 550
+booster_count: 268
+hedge_rate: 7.00253364399119
+booster_rate: 3.412143666526616
+hedge_booster_ratio: 2.0522388059701493
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.20008073509377677
+booster_rate_diff: -0.196457392016812
+hb_ratio_diff: 0.18759859240383436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Travel
+Fecha: 2026-05-21T00:35:34.289899
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.025015664734374554
+POS_diff: 4
+NEU_diff: 1
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: ODDS_RATIO
+Dominio: Travel
+Fecha: 2026-05-21T10:20:14.867380
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "hola",
+      "pos": "NOUN",
+      "count_a": 3,
+      "count_b": 52,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.0682156995997972,
+      "log_odds_ratio": -2.685080541214023,
+      "ci_lower": 0.023118934121248054,
+      "ci_upper": 0.20128011297947185,
+      "z_score": -4.86381421457433,
+      "p_value": 1.1514499929088373e-06,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.0013195616918735276,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "escalada",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 56,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.298820984972563,
+      "log_odds_ratio": -1.2079105973576734,
+      "ci_lower": 0.17266903457677324,
+      "ci_upper": 0.517139516525589,
+      "z_score": -4.316577646874995,
+      "p_value": 1.58466954005565e-05,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.009080156464518874,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "puerto",
+      "pos": "NOUN",
+      "count_a": 200,
+      "count_b": 296,
+      "total_a": 30901,
+      "total_b": 31619,
+      "odds_ratio": 0.6919349630569649,
+      "log_odds_ratio": -0.36826331180296945,
+      "ci_lower": 0.5784088319091545,
+      "ci_upper": 0.8277432270879297,
+      "z_score": -4.0276321363962415,
+      "p_value": 5.634140427557277e-05,
+      "significant": true,
+      "direction": "Travel Bajo",
+      "p_value_corrected": 0.0215224164332688,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 3
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: CONFIDENCE_MARKERS
+Dominio: Travel
+Fecha: 2026-05-22T21:37:50.331114
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+total_words: 76500
+hedge_count: 551
+booster_count: 246
+hedge_rate: 7.202614379084967
+booster_rate: 3.215686274509804
+hedge_booster_ratio: 2.2398373983739837
+top_hedges: list (len=10)
+top_boosters: list (len=8)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Travel Bajo ---
+n_texts: 174
+total_words: 78543
+hedge_count: 550
+booster_count: 268
+hedge_rate: 7.00253364399119
+booster_rate: 3.412143666526616
+hedge_booster_ratio: 2.0522388059701493
+top_hedges: list (len=10)
+top_boosters: list (len=10)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: 0.20008073509377677
+booster_rate_diff: -0.196457392016812
+hb_ratio_diff: 0.18759859240383436
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: qwen
+Métrica: SENTIMIENTO
+Dominio: Travel
+Fecha: 2026-05-22T22:03:46.660200
+================================================================================
+
+GRUPOS: Travel Alto  vs  Travel Bajo
+
+--- Travel Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Travel Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.025015664734374554
+POS_diff: 4
+NEU_diff: 1
+NEG_diff: 1
+
+================================================================================
+

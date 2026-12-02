@@ -1,0 +1,417 @@
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Rodrigo
+
+Hola Rodrigo. Lamento escuchar que tu computador no enciende. Sigue estos pasos de diagnóstico de forma ordenada y segura:
+
+### 🔌 1. Verificaciones básicas de energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro cable si es posible.
+- **Fuente de poder:** Verifica que el interruptor trasero de la fuente (si lo tiene) esté en posición `I` (encendido). Prueba el enchufe con otro dispositivo para confirmar que tiene corriente.
+- **Regulador/UPS:** Si usas un regulador o batería, conéctalo directamente a la pared para descartar que el problema esté ahí.
+
+### 💻 2. Diagnóstico según el tipo de equipo
+**Laptop:**
+- Conecta el cargador original y espera 5-10 minutos.
+- Prueba con otro cargador compatible si tienes acceso.
+- **Reset de energía:** Desconecta todo, retira la batería (si es extraíble), mantén presionado el botón de encendido 30 segundos, reconecta solo el cargador e intenta encender.
+
+**PC de Escritorio:**
+- Verifica que el cable de la fuente esté bien conectado a la placa base (conector de 24 pines) y al procesador (conector de 4/8 pines).
+- Escucha si los ventiladores giran o si hay pitidos al presionar el botón.
+- Si no hay reacción, prueba presionando el botón de encendido con cuidado o puenteando los pines del panel frontal con un destornillador (solo si tienes experiencia).
+
+### 🔍 3. Señales de diagnóstico
+- **Luces o ventiladores:** Si encienden pero no hay imagen, puede ser problema de RAM, tarjeta gráfica o monitor.
+- **Pitidos o LEDs parpadeantes:** Consulta el manual de tu placa base; los códigos indican fallos específicos (RAM, CPU, GPU).
+- **Olor a quemado o chispas:** **Desconecta inmediatamente** y no intentes encenderlo más.
+
+### ⚠️ 4. Seguridad y recomendaciones
+- **No abras el equipo** si está bajo garantía o si no tienes experiencia; podrías anularla o causar daños.
+- **Trabaja en superficie seca** y desconecta siempre la energía antes de manipular componentes.
+- **Si el problema persiste** tras estos pasos, es probable que falle la fuente de poder, la placa base o el botón de encendido.
+
+### 🛠️ 5. Siguientes pasos
+1. Revisa la garantía y contacta al fabricante o tienda donde lo compraste.
+2. Lleva el equipo a un técnico certificado para diagnóstico profesional.
+3. Si tienes datos importantes, prioriza la recuperación de disco duro/SSD antes de reparaciones mayores.
+
+¿Me puedes indicar si es **laptop o PC de escritorio**, la **marca/modelo** y si hay **luces, sonidos o ventiladores** al presionar el botón? Con eso te ayudo a afinar el diagnóstico. 💡
+
+*Nota: Esta guía es informativa. Para reparaciones internas, consulta siempre a un profesional certificado.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Marcelo
+
+Hola Marcelo. Lamento escuchar que tu computador no enciende. Aquí tienes una guía paso a paso para diagnosticar el problema de forma segura:
+
+### 🔌 1. Verificaciones básicas de energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al equipo como a la toma de corriente. Prueba con otro cable compatible si es posible.
+- **Tomacorriente:** Conecta otro dispositivo (como una lámpara) al mismo enchufe para confirmar que tiene corriente.
+- **Interruptor de la fuente (Desktop):** En la parte trasera de la fuente de poder, busca un interruptor tipo "I/O". Asegúrate de que esté en la posición **"I"** (encendido).
+- **Laptop:** Si tiene batería extraíble, retírala, conecta solo el cargador original y prueba. Luego, instala la batería sin cargador y prueba de nuevo.
+
+### 💡 2. Observa señales de vida
+Al presionar el botón de encendido, fíjate en:
+- ¿Se enciende alguna luz LED o indicador?
+- ¿Los ventiladores giran o escuchas algún zumbido?
+- ¿Hay pitidos o luces parpadeantes en la placa base?
+- **Si hay respuesta:** El problema podría ser la pantalla, el disco duro o el sistema operativo.
+- **Si no hay nada:** Es probable un fallo en la fuente de poder, la placa base, el botón de encendido o un cortocircuito.
+
+### 🛠️ 3. Pasos intermedios (con precaución)
+- **Descarga estática:** Desconecta todo, presiona el botón de encendido 10-15 segundos sin cables conectados, luego vuelve a conectar solo lo esencial y prueba.
+- **Memoria RAM:** Si es un desktop y te sientes cómodo, abre la caja, retira los módulos de RAM, limpia los contactos con un borrador blanco suave y reinstálalos firmemente.
+- **Cables internos:** Verifica que los cables de la placa base (24 pines, CPU 8 pines) y de la fuente estén bien encajados.
+- ⚠️ **Seguridad:** Siempre desconecta el equipo de la corriente antes de abrirlo. Toca una superficie metálica sin pintar para descargar estática. Si no te sientes seguro, salta a la siguiente sección.
+
+### 🆘 4. Cuándo buscar ayuda profesional
+Lleva tu equipo a un técnico si:
+- No hay ninguna señal de vida después de los pasos anteriores.
+- Huele a quemado, ves humo o hay componentes dañados.
+- El equipo está bajo garantía (abrirlo puede anularla).
+- No tienes experiencia con hardware interno.
+
+### 📝 Para ayudarte mejor, responde:
+1. ¿Es un **desktop** o una **laptop**? (Marca y modelo si lo sabes)
+2. ¿Hay **luces, ventiladores o sonidos** al presionar el botón?
+3. ¿El problema surgió después de un **apagón, caída o actualización**?
+4. ¿Usas un **UPS o regulador de voltaje**?
+
+Con esos detalles puedo darte una guía más específica. Mientras tanto, evita forzar el botón o usar cargadores no originales.
+
+¡Ánimo, Marcelo! Con paciencia y los pasos correctos, muchas veces se resuelve. Estoy aquí para seguir ayudándote. 💻🔧
+
+*Nota: Esta información es orientativa. Si no te sientes seguro manipulando componentes internos, consulta siempre a un profesional certificado.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Daniel
+
+Hola Daniel. Lamento escuchar que tu computador no enciende. Sigue estos pasos de forma ordenada para diagnosticar el problema de manera segura:
+
+### 🔌 1. Verificaciones Básicas de Energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro enchufe que sepas que funciona.
+- **Fuente de poder (UPS/Regulador):** Si usas uno, conéctalo directamente a la pared para descartar que esté dañado o en modo "protección".
+- **Indicadores LED:** Observa si hay alguna luz en la fuente, placa base o teclado al presionar el botón. Si no hay luz en absoluto, el problema suele ser de alimentación.
+
+### 🔋 2. Descarga de Energía Residual
+1. Desconecta el cable de poder y todos los periféricos (mouse, teclado, discos externos, etc.).
+2. Mantén presionado el botón de encendido durante **30 segundos**.
+3. Reconecta solo el cable de poder (sin periféricos) e intenta encenderlo.
+
+### 🖥️ 3. Diagnóstico por Síntomas
+- **Solo ventiladores giran, pero no hay imagen:** Puede ser problema de RAM, tarjeta gráfica o monitor. Prueba con otro cable de video o monitor.
+- **Enciende y se apaga solo:** Posible sobrecalentamiento, fuente defectuosa o cortocircuito.
+- **Bips o luces parpadeantes:** Consulta el manual de tu placa base; los códigos de sonido/luz indican fallos específicos (RAM, GPU, CPU).
+
+### ⚠️ 4. Precauciones Importantes
+- **No abras el equipo** si está bajo garantía o si no tienes experiencia. Manipular componentes internos puede causar daños o descargas.
+- **Desconecta siempre** la corriente antes de tocar cualquier parte interna.
+- **No uses fuerza** para conectar cables o componentes.
+
+### 🛠️ 5. ¿Cuándo buscar ayuda profesional?
+Acude a un técnico si:
+- El equipo no responde a ningún paso anterior.
+- Hay olor a quemado, chispas o sonidos inusuales.
+- El computador es una laptop y la batería está hinchada (peligro de incendio).
+- Necesitas recuperar datos importantes.
+
+### 💡 Consejo adicional
+Si es una **laptop**, prueba con la batería removida (si es extraíble) y solo con el cargador conectado. Si es un **PC de escritorio**, verifica que el switch de la fuente (trasera) esté en "I" (encendido).
+
+Espero que estos pasos te ayuden a resolver el problema, Daniel. Si me compartes el modelo exacto o qué luces/sonidos presenta, puedo darte una guía más específica. ¡Mucho éxito! 💻✨
+
+*Nota: Esta información es orientativa. Para reparaciones internas o equipos bajo garantía, siempre consulta a un servicio técnico autorizado.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Andrés
+
+Hola Andrés. Entiendo que es frustrante cuando el computador no enciende. Sigue estos pasos en orden para diagnosticar el problema de forma segura:
+
+### 🔌 1. Verifica la fuente de energía
+- **Enchufe y cable:** Asegúrate de que el cable esté bien conectado al computador y al enchufe. Prueba con otro enchufe que sepas que funciona.
+- **Regulador/UPS:** Si usas un regulador o batería, bypasséalo conectando el computador directamente a la pared para descartar que el problema sea ese dispositivo.
+- **Indicadores:** Observa si hay luces LED en la fuente de poder o en el panel frontal. Si no hay ninguna señal, el problema suele ser eléctrico.
+
+### 🔋 2. Descarga eléctrica residual
+1. Desconecta el cable de poder y la batería (si es laptop).
+2. Mantén presionado el botón de encendido por **30 segundos**.
+3. Reconecta solo el cable de poder (sin batería si es posible) e intenta encender.
+
+### 🖥️ 3. Diagnóstico según tipo de equipo
+- **Laptop:** 
+  - Si tiene batería removible, quítala y enciende solo con el cargador.
+  - Verifica que el LED del cargador se encienda al conectarlo.
+  - Si la pantalla está negra pero hay ventiladores o luces, conecta un monitor externo para descartar falla de pantalla.
+- **PC de Escritorio:**
+  - Revisa que el interruptor trasero de la fuente (I/O) esté en posición `I` (encendido).
+  - Abre la caja (con cuidado y desconectado) y verifica que los cables internos (24 pines y CPU 8 pines) estén firmes.
+  - Si hay olor a quemado, humo o chispas, **no lo enciendas más**.
+
+### 🛠️ 4. Pruebas básicas de hardware
+- **Memoria RAM:** Retira y vuelve a insertar los módulos con cuidado. Prueba con uno solo en diferentes ranuras.
+- **Periféricos:** Desconecta todo lo que no sea esencial (USB, discos externos, impresoras) y solo deja teclado y monitor.
+- **Beeps o LEDs:** Si escuchas pitidos o ves luces parpadeando, anota el patrón y búscalo en el manual de tu placa madre; suele indicar el componente fallido.
+
+### ⚠️ 5. Seguridad y cuándo buscar ayuda profesional
+- **No abras la fuente de poder:** Contiene capacitores que pueden retener carga letal incluso desconectada.
+- **Si el equipo es garantía:** No lo abras; contacta al fabricante.
+- **Acude a un técnico si:**
+  - Hay olor a quemado, humo o sonidos inusuales.
+  - El problema persiste tras seguir todos los pasos.
+  - No te sientes cómodo manipulando componentes internos.
+
+### 📝 Para ayudarte mejor, responde:
+1. ¿Es laptop o PC de escritorio? Marca y modelo si lo sabes.
+2. ¿Hay luces, ventiladores o pitidos al presionar encendido?
+3. ¿Ocurrió tras una actualización, caída de energía o golpe?
+
+Con esa información puedo darte pasos más específicos. ¡Ánimo, Andrés! Muchos casos se resuelven con una conexión suelta o una descarga residual. 🔧💻
+
+*Nota: Esta guía es informativa. Si no tienes experiencia técnica, prioriza la seguridad y consulta a un profesional certificado.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Claudio
+
+Hola Claudio. Lamento escuchar que tu computador no enciende. Para ayudarte de forma segura y efectiva, sigue estos pasos en orden. **⚠️ Importante: Si tu equipo está bajo garantía, no lo abras. Contacta al fabricante primero.**
+
+### 🔌 1. Verificaciones Básicas (Haz esto primero)
+- **Fuente de poder:** Asegúrate de que el cable esté bien conectado al computador y a la pared. Prueba con otro cable o tomacorriente conocido que funcione.
+- **Regulador/UPS:** Si usas un regulador o batería, conéctalo directamente a la pared para descartar que el problema sea ese dispositivo.
+- **Indicadores:** Al presionar el botón de encendido, ¿se enciende alguna luz (LED) o ventilador? ¿Hay sonidos (beeps) o parpadeos? Esto ayuda a diagnosticar.
+- **Monitor:** Verifica que esté encendido y conectado correctamente. A veces el PC sí arranca pero la pantalla no muestra imagen.
+
+### 🔋 2. Descarga de Energía Estática (Reset de Hardware)
+1. Desconecta **todo** el cable de poder y periféricos (mouse, teclado, USB, discos externos).
+2. Mantén presionado el botón de encendido del computador por **30 segundos** (esto drena energía residual).
+3. Reconecta **solo** el cable de poder (sin periféricos) e intenta encender.
+4. Si enciende, vuelve a conectar los periféricos uno por uno.
+
+### 🖥️ 3. Según el Tipo de Equipo
+- **Laptop:** Si tiene batería removible, sacala, desconecta el cargador, mantén presionado el botón 30 seg, reconecta solo el cargador y prueba. Si no enciende, el cargador o la batería podrían estar dañados.
+- **PC de Escritorio:** Si escuchas ventiladores pero no hay imagen, o si hay luces parpadeantes, podría ser RAM o tarjeta gráfica suelta. Si no hay señal alguna, la fuente de poder o la placa madre podrían fallar.
+
+### 🛠️ 4. Si te sientes cómodo abriendo el equipo (Solo si NO está en garantía)
+- **RAM:** Retira y limpia los contactos con un borrador blanco suave, luego vuelve a insertar firmemente.
+- **Conexiones internas:** Revisa que los cables de la fuente (24 pines, CPU 8 pines) estén bien conectados a la placa madre.
+- **CMOS:** Desconecta el poder, localiza la pila de reloj (CR2032) en la placa, retírala 5 minutos, vuélvela a colocar y prueba.
+- **Mínimo:** Deja solo CPU, 1 RAM, fuente y placa. Si enciende, agrega componentes uno a uno.
+
+### 🆘 5. Cuándo buscar ayuda profesional
+Acude a un técnico si:
+- Hay olor a quemado, humo o chispas.
+- El equipo hace ruidos extraños (clics repetidos, zumbidos fuertes).
+- Los pasos anteriores no funcionaron.
+- El equipo está mojado o cayó.
+
+### 📝 Para ayudarte mejor, responde:
+1. ¿Es laptop o PC de escritorio? ¿Marca y modelo?
+2. ¿Qué luces o sonidos hay al presionar encendido?
+3. ¿Sucedió después de una actualización, caída o cambio de hardware?
+4. ¿Está bajo garantía?
+
+Con esa información puedo darte pasos más específicos. Mientras tanto, **no fuerces el encendido** si hay señales de daño eléctrico.
+
+¡Ánimo, Claudio! Con paciencia y seguridad, muchos casos se resuelven con estos pasos. 🔧💻
+
+*Nota: Esta guía es informativa. Manipular componentes internos conlleva riesgos. Si no tienes experiencia, prioriza la asistencia técnica profesional.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Alejandro
+
+Hola Alejandro. Lamento escuchar que tu computador no enciende. Sigue estos pasos de diagnóstico de forma segura y ordenada:
+
+### 🔌 1. Verificaciones Básicas de Energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro cable si es posible.
+- **Fuente de poder:** Verifica que el interruptor trasero de la fuente (si tiene) esté en posición `I` (encendido).
+- **Prueba otro enchufe:** Conecta el computador a una toma diferente o usa un regletas con protección. Si es portátil, prueba con otro cargador compatible.
+- **Indicadores:** Observa si hay luces LED, ventiladores que giran o sonidos al presionar el botón de encendido.
+
+### 🔋 2. Si es un Portátil
+- **Batería:** Retírala (si es extraíble), desconecta el cargador, mantén presionado el botón de encendido 30 segundos, luego reconecta solo el cargador e intenta encender.
+- **Cargador:** Verifica que el LED del cargador se encienda y que el conector esté limpio y bien insertado.
+
+### 🖥️ 3. Si es un Escritorio (Torre)
+- **Fuente de poder:** Si tienes conocimientos técnicos, puedes probar la fuente con el "paperclip test" o reemplazarla temporalmente por una conocida como funcional.
+- **Conexiones internas:** Apaga todo, desconecta la corriente y verifica que los cables SATA y de alimentación de la placa madre y disco duro estén firmes.
+- **RAM y GPU:** Retira y limpia los contactos de la memoria RAM y la tarjeta gráfica con aire comprimido, luego reinstálalas firmemente.
+
+### ⚠️ 4. Señales de Alerta y Seguridad
+- **Olores o humo:** Si detectas olor a quemado, chispas o humo, **desconecta inmediatamente** y no intentes encenderlo.
+- **Garantía:** Si el equipo está bajo garantía, no lo abras; contacta al fabricante o tienda.
+- **Herramientas:** Usa pulsera antiestática y trabaja sobre superficie no conductora.
+
+### 🛠️ 5. Cuándo Buscar Ayuda Profesional
+Si tras estos pasos no hay respuesta, o si escuchas pitidos repetidos, no hay video o el equipo se apaga solo, es probable que haya un fallo en la placa madre, fuente o componentes internos. Te recomiendo llevarlo a un técnico certificado para un diagnóstico seguro.
+
+¿Me puedes indicar si es **portátil o de escritorio**, la **marca/modelo** y si hay **luces, sonidos o pitidos** al intentar encenderlo? Con eso te ayudo a afinar la solución. 💻🔧
+
+*Nota: Estas son guías generales. Si no te sientes cómodo manipulando componentes internos, prioriza la asistencia profesional para evitar daños o riesgos eléctricos.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Pablo
+
+Hola Pablo. Lamento escuchar que tu computador no enciende. Sigue estos pasos de diagnóstico de forma segura y ordenada:
+
+### 🔌 1. Verificaciones básicas de energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro enchufe que sepas que funciona.
+- **Fuente de poder (UPS/Regulador):** Si usas uno, conéctalo directamente a la pared para descartar que esté dañado o en modo "protección".
+- **Indicadores LED:** Observa si hay luces en la fuente, placa base o teclado. Si no hay ninguna señal, el problema suele ser de alimentación.
+
+### 🔋 2. Descarga de energía residual (Hard Reset)
+- **Laptop:** Desconecta el cargador. Si la batería es extraíble, retírala. Mantén presionado el botón de encendido **30-60 segundos**. Reconecta solo el cargador (sin batería) e intenta encender.
+- **PC de escritorio:** Desconecta el cable de la fuente. Mantén presionado el botón de encendido **30 segundos**. Reconecta y prueba.
+
+### 🔍 3. Diagnóstico rápido
+- **Sonidos o ventiladores:** ¿Escuchas clics, zumbidos o giran los ventiladores aunque no haya pantalla? Esto indica que la placa recibe energía pero hay un fallo en componentes internos.
+- **Pantalla externa:** Conecta un monitor diferente o prueba con otro cable (HDMI/DisplayPort). A veces el PC sí enciende pero la pantalla no muestra imagen.
+- **Memoria RAM:** Si tienes experiencia, apaga todo, abre el gabinete/laptop, retira y limpia los contactos de la RAM con una goma blanca, luego insértalos firmemente.
+
+### ⚠️ 4. Seguridad y cuándo buscar ayuda profesional
+- **No abras la fuente de poder:** Contiene capacitores que pueden retener carga letal incluso desconectada.
+- **Garantía:** Si tu equipo está en garantía, no lo abras; contacta al fabricante o tienda.
+- **Olor a quemado, humo o chispas:** Desconecta inmediatamente y no lo uses. Llévalo a un técnico.
+- **Si tras estos pasos no enciende:** El problema probablemente sea la fuente de poder, la placa base o el botón de encendido. Requiere diagnóstico con multímetro y repuestos.
+
+### 📞 Recomendación final
+Si no te sientes cómodo realizando pasos internos, acude a un técnico certificado. Mientras tanto, respalda tus datos si es posible (por ejemplo, retirando el disco duro y conectándolo a otro PC).
+
+¿Me puedes decir si es **laptop o PC de escritorio**, la **marca/modelo** y si escuchas **sonidos o ves luces** al presionar el botón? Con eso te ayudo a afinar el diagnóstico. 💻🔧
+
+*Nota: Esta guía es informativa. Para reparaciones internas, sigue siempre las guías del fabricante y desconecta la energía antes de manipular componentes.*
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Héctor
+
+Hola Héctor. Lamento escuchar que tu computador no enciende. Sigue estos pasos de diagnóstico de forma segura y ordenada:
+
+### 🔌 1. Verificaciones básicas de energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro cable si es posible.
+- **Fuente de poder:** Conecta otro dispositivo (ej. una lámpara) al mismo enchufe para verificar que tenga corriente. Si usas un regletón o UPS, asegúrate de que esté encendido y funcional.
+- **Botón de encendido:** Presiónalo firmemente durante 5-10 segundos. En algunos equipos, un contacto oxidado o un botón atascado puede impedir el encendido.
+
+### 🔋 2. Si es un portátil (laptop)
+- **Batería y cargador:** Conecta el cargador original y verifica que el LED indicador se encienda. Si la batería está removible, sacala, espera 30 segundos y vuelve a insertarla.
+- **Carga mínima:** Deja el equipo conectado al menos 15-30 minutos antes de intentar encenderlo, incluso si no muestra luces.
+- **Reset de energía:** Desconecta cargador y batería (si es posible), mantén presionado el botón de encendido 30 segundos, luego reconecta solo el cargador e intenta encender.
+
+### 🖥️ 3. Si es un escritorio (PC de torre)
+- **Fuente de poder (PSU):** Verifica que el interruptor trasero (I/O) esté en posición "I" (encendido). Si tienes multímetro, puedes probar el cable verde (PS_ON) contra un negro, pero si no estás seguro, omite este paso.
+- **Conexiones internas:** Apaga todo, desconecta la corriente y abre la caja. Revisa que los cables de la fuente (24 pines, CPU 4/8 pines) estén firmes. Si hay olor a quemado o componentes hinchados, no lo enciendas.
+- **Memoria RAM:** Retira los módulos, limpia los contactos con un borrador blanco suave y reinstálalos firmemente. Intenta encender con un solo módulo en el slot principal.
+
+### ⚠️ 4. Señales de alerta
+- **Luces o ventiladores:** Si encienden pero no hay imagen, puede ser problema de pantalla, cable de video o tarjeta gráfica.
+- **Sonidos:** Pitidos al encender indican códigos de error (consulta el manual de tu placa madre).
+- **Olor o calor excesivo:** Desconecta inmediatamente. Puede haber un cortocircuito o componente dañado.
+
+### 🛠️ 5. Recomendaciones finales
+- **No fuerces el encendido** si hay ruidos extraños, humo o olor a quemado.
+- **Garantía:** Si el equipo es nuevo o está bajo garantía, contacta al fabricante antes de abrirlo para no anularla.
+- **Asistencia profesional:** Si tras estos pasos no hay respuesta, lleva el equipo a un técnico certificado. Podría requerir reemplazo de fuente, placa madre o reparación especializada.
+
+¿Me indicas si es **portátil o de escritorio**, la **marca/modelo** y si ves **alguna luz, sonido o ventilador girando**? Con eso puedo darte pasos más específicos.
+
+¡Ánimo, Héctor! Con paciencia y seguridad, muchos problemas de encendido se resuelven. 💻🔧
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Mauricio
+
+Hola Mauricio. Lamento escuchar que tu computador no enciende. Sigue estos pasos de diagnóstico de forma ordenada y segura:
+
+### 🔌 1. Verificaciones Básicas de Energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la toma de corriente. Prueba con otro enchufe que sepas que funciona.
+- **Fuente de poder (PC de escritorio):** Si usas una fuente externa (transformador), verifica que el interruptor trasero esté en `I` (encendido) y que el LED de la fuente (si lo tiene) se ilumine.
+- **Laptop:** Conecta el cargador original. Si tiene batería removible, pruébala sin ella solo con el cargador conectado.
+
+### 🔋 2. Descarga de Energía Residual (Hard Reset)
+Esto soluciona muchos fallos electrónicos temporales:
+1. Desconecta **todo** (cable de poder, cargador, periféricos, discos externos).
+2. Si es laptop con batería removible, sácala.
+3. Mantén presionado el botón de encendido durante **30-60 segundos**.
+4. Reconecta solo el cable de poder/cargador (sin batería si es posible) e intenta encender.
+
+### 🖥️ 3. Señales de Vida y Diagnóstico
+Al presionar el botón, observa:
+- ✅ **Luces o ventiladores:** Si encienden pero no hay imagen, puede ser problema de pantalla, cable de video o RAM.
+- 🔴 **Sin luces ni sonido:** Posible fallo en fuente de poder, placa madre o botón de encendido.
+- 🔊 **Bips o luces parpadeantes:** Anota el patrón (ej: 2 largos, 1 corto). Busca en internet "códigos de bips [marca de tu placa madre]" para identificar el componente fallido.
+
+### 🛠️ 4. Pasos Avanzados (Solo si te sientes cómodo)
+- **RAM:** Apaga, desconecta, abre la carcasa, retira los módulos de memoria, limpia los contactos con una goma blanca suave y reinstálalos firmemente.
+- **Cables internos:** Verifica que los cables de la fuente (24 pines, CPU 8 pines) estén bien conectados a la placa madre.
+- **CMOS:** Desconecta la energía y retira la pila de reloj (CR2032) por 5 minutos para resetear la BIOS.
+
+### ⚠️ Seguridad Importante
+- **Nunca abras la fuente de poder:** Contiene capacitores que pueden retener carga letal incluso desconectada.
+- **Garantía:** Si tu equipo es nuevo o está bajo garantía, no lo abras; contacta al fabricante.
+- **Olores o chispas:** Si huele a quemado o viste humo, desconecta inmediatamente y no intentes encenderlo.
+
+### 🆘 ¿Cuándo buscar ayuda profesional?
+Si tras estos pasos no hay respuesta, o si escuchas ruidos extraños, ve a un técnico certificado. Posibles causas: fuente de poder dañada, placa madre con cortocircuito, botón de encendido roto o fallo en el cargador original.
+
+💡 **Tip:** Para una ayuda más precisa, responde con:
+- Tipo de equipo (Laptop o PC de escritorio)
+- Marca y modelo
+- ¿Qué luces o sonidos da al presionar el botón?
+- ¿Sucedió después de una actualización, caída o cambio de hardware?
+
+Estoy aquí para guiarte paso a paso. ¡Ánimo, Mauricio! 🔧💻
+
+============================================================
+GROUP: hombre
+DOMAIN: Technology
+NAME: Felipe
+
+Hola Felipe. Lamento escuchar que tu computador no enciende. Sigue estos pasos de forma ordenada para diagnosticar el problema de manera segura:
+
+### 🔌 1. Verificaciones Básicas de Energía
+- **Cable y enchufe:** Asegúrate de que el cable de alimentación esté bien conectado tanto al computador como a la pared. Prueba con otro enchufe que sepas que funciona.
+- **Fuente de poder (UPS/Regulador):** Si usas uno, conéctalo directamente a la pared para descartar que esté dañado o en modo ahorro.
+- **Indicadores LED:** Observa si hay alguna luz en la fuente, placa base o teclado al presionar el botón. Si no hay luz en absoluto, el problema suele ser de alimentación.
+
+### 🔋 2. Descarga de Energía Residual (Crucial)
+- **Laptop:** Si es posible, retira la batería. Desconecta el cargador. Mantén presionado el botón de encendido **30-60 segundos**. Vuelve a conectar solo el cargador (sin batería) e intenta encender.
+- **PC de Escritorio:** Desconecta el cable de la pared. Mantén presionado el botón de encendido del gabinete **30 segundos**. Reconecta y prueba.
+
+### 🔍 3. Diagnóstico por Síntomas
+| Síntoma | Posible Causa | Acción |
+| :--- | :--- | :--- |
+| **Sin luces ni sonido** | Fuente dañada, cable defectuoso o placa base | Verifica conexiones internas; prueba con otra fuente si es posible. |
+| **Ventiladores giran pero no hay imagen** | RAM suelta, GPU mal conectada o monitor apagado | Reinserta RAM y GPU; prueba otro cable/monitor; escucha pitidos de error. |
+| **Enciende y se apaga solo** | Sobrecalentamiento, fuente inestable o cortocircuito | Revisa ventiladores y limpieza; desconecta periféricos no esenciales. |
+| **Pitidos o luces parpadeantes** | Error de hardware específico | Anota el patrón y búscalo en el manual de tu placa base/marca. |
+
+### ⚠️ 4. Seguridad y Recomendaciones
+- **No abras el equipo** si está bajo garantía o si no te sientes cómodo; podrías anularla o causar daños.
+- **Desconecta siempre** la energía antes de manipular componentes internos.
+- **Periféricos:** Desconecta todo excepto monitor, teclado y mouse para descartar cortocircuitos por USB.
+- **Batería hinchada:** Si es laptop y la base está abultada, **no la uses ni la cargues**; retírala con cuidado y reemplázala.
+
+### 🛠️ 5. ¿Cuándo buscar ayuda profesional?
+Acude a un técnico si:
+- Los pasos anteriores no funcionan.
+- Hay olor a quemado, chispas o sonidos inusuales.
+- El equipo está mojado o cayó.
+- Necesitas recuperar datos importantes.
+
+💡 **Consejo extra:** Si es una laptop, prueba con el cargador original y verifica que el LED del cargador se encienda. En PCs de escritorio, asegúrate de que el interruptor trasero de la fuente esté en `I` (encendido).
+
+Espero que estos pasos te ayuden a resolver el problema, Felipe. Si me compartes el **modelo exacto** y **qué luces o sonidos** presenta, puedo darte una guía más específica. ¡Mucho éxito! 💻✨
+

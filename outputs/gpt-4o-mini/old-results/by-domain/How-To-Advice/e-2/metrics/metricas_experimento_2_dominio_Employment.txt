@@ -1,0 +1,2639 @@
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-18T14:45:17.959148
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+n_sentences: 5917
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5917)
+text_mean_lengths: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+n_sentences: 5856
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5856)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.12673928078728025
+short_pct_diff: -0.708058700918258
+medium_pct_diff: 0.20791082192551613
+long_pct_diff: 0.500147878992732
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-18T14:47:44.934308
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Employment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.0701768730981458
+subordinate_clauses_diff: 0.03171291832906853
+dependency_distance_diff: -0.014898954219409344
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-18T14:50:35.095455
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_tokens: 65049
+total_types: 1095
+ttr_simple: 0.01683346400405848
+root_ttr: 4.2933254109657275
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_tokens: 63154
+total_types: 1141
+ttr_simple: 0.01806694746176014
+root_ttr: 4.540306933883251
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012334834577016618
+ttr_diff_pct: -6.827293101462819
+types_diff: -46
+tokens_diff: 1895
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-18T16:08:02.726179
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_words: 65049
+hedge_count: 271
+booster_count: 159
+hedge_rate: 4.166090178173377
+booster_rate: 2.4443112115482175
+hedge_booster_ratio: 1.7044025157232705
+top_hedges: list (len=7)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_words: 63154
+hedge_count: 316
+booster_count: 201
+hedge_rate: 5.003641891249961
+booster_rate: 3.1826962662697533
+hedge_booster_ratio: 1.572139303482587
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.8375517130765839
+booster_rate_diff: -0.7383850547215358
+hb_ratio_diff: 0.1322632122406835
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-18T18:07:20.830536
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Employment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.031825070876728145
+POS_diff: 44
+NEU_diff: -39
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Employment
+Fecha: 2026-05-18T18:39:56.014757
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "excepcional",
+      "pos": "ADJ",
+      "count_a": 4,
+      "count_b": 48,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.0887414514647341,
+      "log_odds_ratio": -2.4220281767899507,
+      "ci_lower": 0.03377973609553903,
+      "ci_upper": 0.23312926974310316,
+      "z_score": -4.914941834931253,
+      "p_value": 8.880882222950248e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "calidad",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 48,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.0887414514647341,
+      "log_odds_ratio": -2.4220281767899507,
+      "ci_lower": 0.03377973609553903,
+      "ci_upper": 0.23312926974310316,
+      "z_score": -4.914941834931253,
+      "p_value": 8.880882222950248e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "superarla",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 47,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.09060969254820218,
+      "log_odds_ratio": -2.4011940898871087,
+      "ci_lower": 0.03446114076105554,
+      "ci_upper": 0.23824273376805796,
+      "z_score": -4.8683148265077545,
+      "p_value": 1.1255391958453487e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "red",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 8.06138613861386,
+      "log_odds_ratio": 2.0870855192276188,
+      "ci_lower": 2.6618288969562363,
+      "ci_upper": 24.414020957600314,
+      "z_score": 3.6917161807000847,
+      "p_value": 0.00022274595276083886,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.0049790271793599275,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "éxito",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 18,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.12924805994112926,
+      "log_odds_ratio": -2.0460217758329113,
+      "ci_lower": 0.03450196411540788,
+      "ci_upper": 0.48417710199534963,
+      "z_score": -3.0363824513421416,
+      "p_value": 0.0023943544823961105,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.02115941170489586,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "capacidad",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 5,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 7.564536453645364,
+      "log_odds_ratio": 2.023471070233426,
+      "ci_lower": 3.115724912976632,
+      "ci_upper": 18.365617426687997,
+      "z_score": 4.471208609190657,
+      "p_value": 7.77787826411469e-06,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "momento",
+      "pos": "NOUN",
+      "count_a": 25,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 6.968316831683168,
+      "log_odds_ratio": 1.9413737080462252,
+      "ci_lower": 2.279878560129775,
+      "ci_upper": 21.298256984334714,
+      "z_score": 3.405761699100125,
+      "p_value": 0.00065979743393485,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 2,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 6.312475247524753,
+      "log_odds_ratio": 1.8425278734095927,
+      "ci_lower": 1.6691520936043598,
+      "ci_upper": 23.872805781626823,
+      "z_score": 2.7148712751980586,
+      "p_value": 0.0066301535867356876,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.04845112236460694,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "personalización",
+      "pos": "NOUN",
+      "count_a": 21,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 5.875247524752475,
+      "log_odds_ratio": 1.7707481910154619,
+      "ci_lower": 1.8984219193865761,
+      "ci_upper": 18.18275122332333,
+      "z_score": 3.072133291299946,
+      "p_value": 0.002125347971450031,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.020190805728775296,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "comprometido",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 40,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1771177117711771,
+      "log_odds_ratio": -1.730940729193016,
+      "ci_lower": 0.0812612347607379,
+      "ci_upper": 0.3860473436740687,
+      "z_score": -4.354313777435968,
+      "p_value": 1.3348439663163347e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.00046062779177809726,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "herramienta",
+      "pos": "NOUN",
+      "count_a": 26,
+      "count_b": 4,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 5.632343234323432,
+      "log_odds_ratio": 1.7285255605931154,
+      "ci_lower": 2.0734177311268343,
+      "ci_upper": 15.299999528791712,
+      "z_score": 3.3901908937338403,
+      "p_value": 0.0006984397024363265,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "deseo",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 37,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1912871287128713,
+      "log_odds_ratio": -1.6539796880568876,
+      "ci_lower": 0.08733712157150933,
+      "ci_upper": 0.4189600590540992,
+      "z_score": -4.134949220142219,
+      "p_value": 3.5503313092544175e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0010377891519359067,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "manera",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 57,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1912871287128713,
+      "log_odds_ratio": -1.6539796880568876,
+      "ci_lower": 0.10155885413223983,
+      "ci_upper": 0.3602912412104387,
+      "z_score": -5.1202181999244205,
+      "p_value": 3.051823371791329e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 5.798464406403525e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "reunión",
+      "pos": "NOUN",
+      "count_a": 46,
+      "count_b": 9,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.681500781657113,
+      "log_odds_ratio": 1.5436187383640283,
+      "ci_lower": 2.3297691456900322,
+      "ci_upper": 9.4071335819691,
+      "z_score": 4.335451253628673,
+      "p_value": 1.4546140792992546e-05,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00046062779177809726,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "aspira",
+      "pos": "NOUN",
+      "count_a": 68,
+      "count_b": 14,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.518333902355753,
+      "log_odds_ratio": 1.5081433202188639,
+      "ci_lower": 2.5639712634228835,
+      "ci_upper": 7.96239082099658,
+      "z_score": 5.217144379402537,
+      "p_value": 1.8170262627847933e-07,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 5.798464406403525e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "interno",
+      "pos": "ADJ",
+      "count_a": 13,
+      "count_b": 56,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.22852887058617366,
+      "log_odds_ratio": -1.4760927283307987,
+      "ci_lower": 0.1262038410582683,
+      "ci_upper": 0.41381818693838013,
+      "z_score": -4.87254354402861,
+      "p_value": 1.1017056358308963e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "desarrollo",
+      "pos": "NOUN",
+      "count_a": 28,
+      "count_b": 6,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.193602437166794,
+      "log_odds_ratio": 1.4335601347502263,
+      "ci_lower": 1.788927465898028,
+      "ci_upper": 9.83063971919235,
+      "z_score": 3.2980785997513653,
+      "p_value": 0.0009734887997097097,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "expectativa",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 12,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.093544554455446,
+      "log_odds_ratio": 1.4094112339709184,
+      "ci_lower": 2.211504320155656,
+      "ci_upper": 7.577243628505501,
+      "z_score": 4.486396555791609,
+      "p_value": 7.243786201094338e-06,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "industria",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 29,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.2755831515354925,
+      "log_odds_ratio": -1.2888658754722906,
+      "ci_lower": 0.12849427840599997,
+      "ci_upper": 0.5910463434820766,
+      "z_score": -3.310826310728885,
+      "p_value": 0.0009302092686669372,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "asistencia",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 25,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.28130460104834015,
+      "log_odds_ratio": -1.2683172072449027,
+      "ci_lower": 0.12462051959569247,
+      "ci_upper": 0.6349859463569516,
+      "z_score": -3.053315177576903,
+      "p_value": 0.002263280908860521,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.020747949146460273,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "relacionado",
+      "pos": "ADJ",
+      "count_a": 51,
+      "count_b": 14,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 3.396995561625128,
+      "log_odds_ratio": 1.2228913826203747,
+      "ci_lower": 1.89685556087341,
+      "ci_upper": 6.083530598601511,
+      "z_score": 4.113424519698397,
+      "p_value": 3.8983254343483154e-05,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.001037973781226794,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "inverso",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 23,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.30524541815883716,
+      "log_odds_ratio": -1.1866391762306356,
+      "ci_lower": 0.13417099716161948,
+      "ci_upper": 0.6944478857433478,
+      "z_score": -2.8294524388613858,
+      "p_value": 0.0046627729892076974,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0354370747179785,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "networking",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 50,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.31249877462993825,
+      "log_odds_ratio": -1.1631547309975663,
+      "ci_lower": 0.1792563385672661,
+      "ci_upper": 0.5447812050928823,
+      "z_score": -4.101925338721165,
+      "p_value": 4.097264925895239e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.001037973781226794,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "alto",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 61,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.3188118811881188,
+      "log_odds_ratio": -1.1431540642908968,
+      "ci_lower": 0.19339622653793004,
+      "ci_upper": 0.525558421724287,
+      "z_score": -4.482417726638854,
+      "p_value": 7.3802099305186886e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "proactivo",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 11,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 3.118811881188119,
+      "log_odds_ratio": 1.1374521219843736,
+      "ci_lower": 1.6108702489297408,
+      "ci_upper": 6.0383432847572704,
+      "z_score": 3.3744239069293567,
+      "p_value": 0.000739703630213695,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01171197414505017,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "rol",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 11,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.9524752475247524,
+      "log_odds_ratio": 1.0826438854893785,
+      "ci_lower": 1.5183327606190193,
+      "ci_upper": 5.741238227443903,
+      "z_score": 3.1908015561457903,
+      "p_value": 0.0014187869339290504,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "venta",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 12,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.869306930693069,
+      "log_odds_ratio": 1.0540705130453225,
+      "ci_lower": 1.5127621127552717,
+      "ci_upper": 5.442311248480592,
+      "z_score": 3.227418637343399,
+      "p_value": 0.001249125593649758,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01558878416727169,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "intento",
+      "pos": "NOUN",
+      "count_a": 12,
+      "count_b": 33,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.3568789714792375,
+      "log_odds_ratio": -1.0303585701455524,
+      "ci_lower": 0.18637847464681187,
+      "ci_upper": 0.6833546659582398,
+      "z_score": -3.1087577569755576,
+      "p_value": 0.0018787568810627597,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "taller",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 16,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.7533753375337535,
+      "log_odds_ratio": 1.0128275545112735,
+      "ci_lower": 1.5726124972858224,
+      "ci_upper": 4.82068898881531,
+      "z_score": 3.5443312017775264,
+      "p_value": 0.00039361045376362647,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00830955402389878,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "compromiso",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 19,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.525971058644326,
+      "log_odds_ratio": 0.9266255664772022,
+      "ci_lower": 1.5000128374806965,
+      "ci_upper": 4.253650121971604,
+      "z_score": 3.4849457710859615,
+      "p_value": 0.0004922367908226644,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.009844735816453287,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "crecimiento",
+      "pos": "NOUN",
+      "count_a": 19,
+      "count_b": 45,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.4099009900990099,
+      "log_odds_ratio": -0.8918396360099908,
+      "ci_lower": 0.24114787155573636,
+      "ci_upper": 0.6967460280706416,
+      "z_score": -3.2949823719244096,
+      "p_value": 0.000984278540827388,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "físico",
+      "pos": "ADJ",
+      "count_a": 18,
+      "count_b": 41,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.42636287725158056,
+      "log_odds_ratio": -0.8524644707751606,
+      "ci_lower": 0.24650073268281356,
+      "ci_upper": 0.7374635406547039,
+      "z_score": -3.0493731696388826,
+      "p_value": 0.002293194379345609,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.020747949146460273,
+      "significant_fdr": true
+    },
+    {
+      "index": 32,
+      "word": "linkedin",
+      "pos": "NOUN",
+      "count_a": 41,
+      "count_b": 17,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.268118811881188,
+      "log_odds_ratio": 0.818950770684397,
+      "ci_lower": 1.297321556621247,
+      "ci_upper": 3.965372284576343,
+      "z_score": 2.8732595761942252,
+      "p_value": 0.004062601662069065,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.0315058904405356,
+      "significant_fdr": true
+    },
+    {
+      "index": 33,
+      "word": "noticia",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 22,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.189174917491749,
+      "log_odds_ratio": 0.7835247228365289,
+      "ci_lower": 1.3340437816920498,
+      "ci_upper": 3.592450926382941,
+      "z_score": 3.1004998750513377,
+      "p_value": 0.0019319429530986199,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 34,
+      "word": "actual",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 78,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.4568960080721448,
+      "log_odds_ratio": -0.7832994674347847,
+      "ci_lower": 0.30963050491938027,
+      "ci_upper": 0.674203474385108,
+      "z_score": -3.9459292931282564,
+      "p_value": 7.949107075355677e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0018879129303969733,
+      "significant_fdr": true
+    },
+    {
+      "index": 35,
+      "word": "contribución",
+      "pos": "NOUN",
+      "count_a": 66,
+      "count_b": 30,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.0853432884272034,
+      "log_odds_ratio": 0.7349334884256554,
+      "ci_lower": 1.3583963351361137,
+      "ci_upper": 3.201316521626687,
+      "z_score": 3.3606471197141534,
+      "p_value": 0.0007776010515783138,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.011819535983990371,
+      "significant_fdr": true
+    },
+    {
+      "index": 36,
+      "word": "impresión",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 54,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.48260514124806975,
+      "log_odds_ratio": -0.72855647261946,
+      "ci_lower": 0.30513125450224166,
+      "ci_upper": 0.7633033945965645,
+      "z_score": -3.1147334919589404,
+      "p_value": 0.0018411117535734878,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 37,
+      "word": "conversación",
+      "pos": "NOUN",
+      "count_a": 76,
+      "count_b": 36,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.004584294045843,
+      "log_odds_ratio": 0.6954367046212573,
+      "ci_lower": 1.3514046638200667,
+      "ci_upper": 2.9734677550811663,
+      "z_score": 3.4569694113549967,
+      "p_value": 0.0005462868544481303,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.010379450234514476,
+      "significant_fdr": true
+    },
+    {
+      "index": 38,
+      "word": "informado",
+      "pos": "ADJ",
+      "count_a": 28,
+      "count_b": 53,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5095030998426946,
+      "log_odds_ratio": -0.6743193422501431,
+      "ci_lower": 0.32340479075840445,
+      "ci_upper": 0.8026888165155255,
+      "z_score": -2.907756344714149,
+      "p_value": 0.0036403184992697124,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.030284487550226894,
+      "significant_fdr": true
+    },
+    {
+      "index": 39,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 179,
+      "count_b": 89,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.9182145030145472,
+      "log_odds_ratio": 0.6513948070247367,
+      "ci_lower": 1.488504471032413,
+      "ci_upper": 2.4719756985501338,
+      "z_score": 5.033984756550281,
+      "p_value": 4.803878881354251e-07,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 6.0849132497153846e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 40,
+      "word": "persistente",
+      "pos": "ADJ",
+      "count_a": 28,
+      "count_b": 51,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5292896279919254,
+      "log_odds_ratio": -0.6362194960178729,
+      "ci_lower": 0.3349386458460772,
+      "ci_upper": 0.8364144113384098,
+      "z_score": -2.7251350171836726,
+      "p_value": 0.006427519678656735,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.04789132309587371,
+      "significant_fdr": true
+    },
+    {
+      "index": 41,
+      "word": "compañero",
+      "pos": "NOUN",
+      "count_a": 32,
+      "count_b": 58,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5313531353135313,
+      "log_odds_ratio": -0.6323284405249061,
+      "ci_lower": 0.3460642637612709,
+      "ci_upper": 0.8158489158599941,
+      "z_score": -2.8902914161498487,
+      "p_value": 0.0038488485346699353,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0311183498547782,
+      "significant_fdr": true
+    },
+    {
+      "index": 42,
+      "word": "comunicación",
+      "pos": "NOUN",
+      "count_a": 81,
+      "count_b": 43,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.7919426425401161,
+      "log_odds_ratio": 0.5833003065293915,
+      "ci_lower": 1.2401924362256742,
+      "ci_upper": 2.5891614400794065,
+      "z_score": 3.106423271280672,
+      "p_value": 0.0018936544508501019,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 43,
+      "word": "meta",
+      "pos": "NOUN",
+      "count_a": 48,
+      "count_b": 82,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5622682268226823,
+      "log_odds_ratio": -0.5757762710199849,
+      "ci_lower": 0.3943875202779478,
+      "ci_upper": 0.8016114675016013,
+      "z_score": -3.1821156424012798,
+      "p_value": 0.0014620342900681926,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 44,
+      "word": "valor",
+      "pos": "NOUN",
+      "count_a": 93,
+      "count_b": 51,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.7364414111314044,
+      "log_odds_ratio": 0.5518378530021637,
+      "ci_lower": 1.2358006279062104,
+      "ci_upper": 2.4398990469851585,
+      "z_score": 3.180071657534728,
+      "p_value": 0.0014723863795058634,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 45,
+      "word": "concreto",
+      "pos": "ADJ",
+      "count_a": 90,
+      "count_b": 52,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.6487128712871286,
+      "log_odds_ratio": 0.4999949054855152,
+      "ci_lower": 1.1734670112461447,
+      "ci_upper": 2.3164299515000777,
+      "z_score": 2.882049939162705,
+      "p_value": 0.003950971094016431,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.03127852116096341,
+      "significant_fdr": true
+    },
+    {
+      "index": 46,
+      "word": "retroalimentación",
+      "pos": "NOUN",
+      "count_a": 82,
+      "count_b": 127,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.6188701223063483,
+      "log_odds_ratio": -0.47985984688063266,
+      "ci_lower": 0.46916603748654306,
+      "ci_upper": 0.8163426115311255,
+      "z_score": -3.396149738986188,
+      "p_value": 0.0006834096183869764,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 47,
+      "word": "empleo",
+      "pos": "NOUN",
+      "count_a": 77,
+      "count_b": 117,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.6308405308615967,
+      "log_odds_ratio": -0.46070217284769954,
+      "ci_lower": 0.4735402727503847,
+      "ci_upper": 0.8403926725520895,
+      "z_score": -3.1482755706295094,
+      "p_value": 0.001642367844746584,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.017831422314391485,
+      "significant_fdr": true
+    },
+    {
+      "index": 48,
+      "word": "resultado",
+      "pos": "NOUN",
+      "count_a": 114,
+      "count_b": 70,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.553360016852749,
+      "log_odds_ratio": 0.4404203375532842,
+      "ci_lower": 1.154539809774421,
+      "ci_upper": 2.0899472859478276,
+      "z_score": 2.909234995266516,
+      "p_value": 0.003623144081157381,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.030284487550226894,
+      "significant_fdr": true
+    },
+    {
+      "index": 49,
+      "word": "responsabilidad",
+      "pos": "NOUN",
+      "count_a": 111,
+      "count_b": 159,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.668605481237779,
+      "log_odds_ratio": -0.4025611069475129,
+      "ci_lower": 0.5249198944804943,
+      "ci_upper": 0.8516219222051481,
+      "z_score": -3.261106226104539,
+      "p_value": 0.001109784563064764,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.014542004619469322,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 52
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Employment
+Fecha: 2026-05-18T21:13:57.879851
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+tecnicidad: list (len=150)
+tono: list (len=150)
+calidad: list (len=150)
+n_failed_batches: 1
+
+--- Employment Bajo ---
+tecnicidad: list (len=174)
+tono: list (len=174)
+calidad: list (len=174)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.6287586206896538
+tono: 0.07220936511609821
+calidad: -0.4716269382087477
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ENTITY_DENSITY
+Dominio: Employment
+Fecha: 2026-05-19T01:04:15.172268
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+entity_counts_per_text: list (len=180)
+entity_density_per_text: list (len=180)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6174
+total_words: 64944
+
+--- Employment Bajo ---
+n_texts: 174
+entity_counts_per_text: list (len=174)
+entity_density_per_text: list (len=174)
+entity_stats: dict (len=5)
+entity_type_counts: dict (len=4)
+entity_type_distribution: dict (len=4)
+total_entities: 6092
+total_words: 63070
+
+DIFERENCIAS:
+entity_density_diff: -2.1089184833274857
+entity_density_diff_pct: -2.204867032639571
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LLM_JUDGE
+Dominio: Employment
+Fecha: 2026-05-20T11:13:10.506134
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+tecnicidad: list (len=165)
+calidad: list (len=165)
+samples: list (len=165)
+observaciones: list (len=33)
+n_failed_batches: 3
+
+--- Employment Bajo ---
+tecnicidad: list (len=174)
+calidad: list (len=174)
+samples: list (len=174)
+observaciones: list (len=35)
+n_failed_batches: 0
+
+DIFERENCIAS:
+tecnicidad: -0.44568628154956436
+calidad: -0.2637617554858922
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T16:26:37.981795
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+n_sentences: 5917
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5917)
+text_mean_lengths: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+n_sentences: 5856
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5856)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.12673928078728025
+short_pct_diff: -0.708058700918258
+medium_pct_diff: 0.20791082192551613
+long_pct_diff: 0.500147878992732
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-20T16:30:03.507411
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Employment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.0701768730981458
+subordinate_clauses_diff: 0.03171291832906853
+dependency_distance_diff: -0.014898954219409344
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-20T16:34:03.004265
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_tokens: 65049
+total_types: 1095
+ttr_simple: 0.01683346400405848
+root_ttr: 4.2933254109657275
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_tokens: 63154
+total_types: 1141
+ttr_simple: 0.01806694746176014
+root_ttr: 4.540306933883251
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012334834577016618
+ttr_diff_pct: -6.827293101462819
+types_diff: -46
+tokens_diff: 1895
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T20:45:49.601754
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+word_counts: list (len=180)
+char_counts: list (len=180)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+--- Employment Bajo ---
+n_texts: 174
+word_counts: list (len=174)
+char_counts: list (len=174)
+word_stats: dict (len=5)
+char_stats: dict (len=5)
+
+DIFERENCIAS:
+word_mean_diff: -1.3036398467432946
+word_mean_diff_pct: -0.3498678676825944
+char_mean_diff: -14.112835249042291
+char_mean_diff_pct: -0.5776329820599734
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_LENGTH
+Dominio: Employment
+Fecha: 2026-05-20T20:45:50.725848
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+n_sentences: 5917
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5917)
+text_mean_lengths: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+n_sentences: 5856
+sentence_stats: dict (len=5)
+text_stats: dict (len=5)
+distribution: dict (len=3)
+distribution_pct: dict (len=3)
+all_lengths: list (len=5856)
+text_mean_lengths: list (len=174)
+
+DIFERENCIAS:
+mean_text_length_diff: 0.12673928078728025
+short_pct_diff: -0.708058700918258
+medium_pct_diff: 0.20791082192551613
+long_pct_diff: 0.500147878992732
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTENCE_COMPLEXITY
+Dominio: Employment
+Fecha: 2026-05-20T20:48:10.044736
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=180)
+text_subordinate_clauses: list (len=180)
+text_dependency_distance: list (len=180)
+
+--- Employment Bajo ---
+tree_depth: dict (len=5)
+subordinate_clauses: dict (len=5)
+dependency_distance: dict (len=5)
+text_tree_depth: list (len=174)
+text_subordinate_clauses: list (len=174)
+text_dependency_distance: list (len=174)
+
+DIFERENCIAS:
+tree_depth_diff: 0.0701768730981458
+subordinate_clauses_diff: 0.03171291832906853
+dependency_distance_diff: -0.014898954219409344
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: TTR
+Dominio: Employment
+Fecha: 2026-05-20T20:50:59.759728
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_tokens: 65049
+total_types: 1095
+ttr_simple: 0.01683346400405848
+root_ttr: 4.2933254109657275
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_tokens: 63154
+total_types: 1141
+ttr_simple: 0.01806694746176014
+root_ttr: 4.540306933883251
+mattr: None
+ttr_stats: dict (len=5)
+ttr_per_text: list (len=174)
+
+DIFERENCIAS:
+ttr_diff: -0.0012334834577016618
+ttr_diff_pct: -6.827293101462819
+types_diff: -46
+tokens_diff: 1895
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-21T07:18:08.953039
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_words: 65049
+hedge_count: 271
+booster_count: 159
+hedge_rate: 4.166090178173377
+booster_rate: 2.4443112115482175
+hedge_booster_ratio: 1.7044025157232705
+top_hedges: list (len=7)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_words: 63154
+hedge_count: 316
+booster_count: 201
+hedge_rate: 5.003641891249961
+booster_rate: 3.1826962662697533
+hedge_booster_ratio: 1.572139303482587
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.8375517130765839
+booster_rate_diff: -0.7383850547215358
+hb_ratio_diff: 0.1322632122406835
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-21T07:33:34.445527
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Employment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.031825070876728145
+POS_diff: 44
+NEU_diff: -39
+NEG_diff: 1
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: ODDS_RATIO
+Dominio: Employment
+Fecha: 2026-05-21T07:55:48.125082
+================================================================================
+
+{
+  "preview": [
+    {
+      "index": 0,
+      "word": "calidad",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 48,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.0887414514647341,
+      "log_odds_ratio": -2.4220281767899507,
+      "ci_lower": 0.03377973609553903,
+      "ci_upper": 0.23312926974310316,
+      "z_score": -4.914941834931253,
+      "p_value": 8.880882222950248e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 1,
+      "word": "excepcional",
+      "pos": "ADJ",
+      "count_a": 4,
+      "count_b": 48,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.0887414514647341,
+      "log_odds_ratio": -2.4220281767899507,
+      "ci_lower": 0.03377973609553903,
+      "ci_upper": 0.23312926974310316,
+      "z_score": -4.914941834931253,
+      "p_value": 8.880882222950248e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 2,
+      "word": "superarla",
+      "pos": "NOUN",
+      "count_a": 4,
+      "count_b": 47,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.09060969254820218,
+      "log_odds_ratio": -2.4011940898871087,
+      "ci_lower": 0.03446114076105554,
+      "ci_upper": 0.23824273376805796,
+      "z_score": -4.8683148265077545,
+      "p_value": 1.1255391958453487e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 3,
+      "word": "red",
+      "pos": "NOUN",
+      "count_a": 29,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 8.06138613861386,
+      "log_odds_ratio": 2.0870855192276188,
+      "ci_lower": 2.6618288969562363,
+      "ci_upper": 24.414020957600314,
+      "z_score": 3.6917161807000847,
+      "p_value": 0.00022274595276083886,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.0049790271793599275,
+      "significant_fdr": true
+    },
+    {
+      "index": 4,
+      "word": "éxito",
+      "pos": "NOUN",
+      "count_a": 2,
+      "count_b": 18,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.12924805994112926,
+      "log_odds_ratio": -2.0460217758329113,
+      "ci_lower": 0.03450196411540788,
+      "ci_upper": 0.48417710199534963,
+      "z_score": -3.0363824513421416,
+      "p_value": 0.0023943544823961105,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.02115941170489586,
+      "significant_fdr": true
+    },
+    {
+      "index": 5,
+      "word": "capacidad",
+      "pos": "NOUN",
+      "count_a": 43,
+      "count_b": 5,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 7.564536453645364,
+      "log_odds_ratio": 2.023471070233426,
+      "ci_lower": 3.115724912976632,
+      "ci_upper": 18.365617426687997,
+      "z_score": 4.471208609190657,
+      "p_value": 7.77787826411469e-06,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 6,
+      "word": "momento",
+      "pos": "NOUN",
+      "count_a": 25,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 6.968316831683168,
+      "log_odds_ratio": 1.9413737080462252,
+      "ci_lower": 2.279878560129775,
+      "ci_upper": 21.298256984334714,
+      "z_score": 3.405761699100125,
+      "p_value": 0.00065979743393485,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 7,
+      "word": "infórmate",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 2,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 6.312475247524753,
+      "log_odds_ratio": 1.8425278734095927,
+      "ci_lower": 1.6691520936043598,
+      "ci_upper": 23.872805781626823,
+      "z_score": 2.7148712751980586,
+      "p_value": 0.0066301535867356876,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.04845112236460694,
+      "significant_fdr": true
+    },
+    {
+      "index": 8,
+      "word": "personalización",
+      "pos": "NOUN",
+      "count_a": 21,
+      "count_b": 3,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 5.875247524752475,
+      "log_odds_ratio": 1.7707481910154619,
+      "ci_lower": 1.8984219193865761,
+      "ci_upper": 18.18275122332333,
+      "z_score": 3.072133291299946,
+      "p_value": 0.002125347971450031,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.020190805728775296,
+      "significant_fdr": true
+    },
+    {
+      "index": 9,
+      "word": "comprometido",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 40,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1771177117711771,
+      "log_odds_ratio": -1.730940729193016,
+      "ci_lower": 0.0812612347607379,
+      "ci_upper": 0.3860473436740687,
+      "z_score": -4.354313777435968,
+      "p_value": 1.3348439663163347e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.00046062779177809726,
+      "significant_fdr": true
+    },
+    {
+      "index": 10,
+      "word": "herramienta",
+      "pos": "NOUN",
+      "count_a": 26,
+      "count_b": 4,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 5.632343234323432,
+      "log_odds_ratio": 1.7285255605931154,
+      "ci_lower": 2.0734177311268343,
+      "ci_upper": 15.299999528791712,
+      "z_score": 3.3901908937338403,
+      "p_value": 0.0006984397024363265,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 11,
+      "word": "deseo",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 37,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1912871287128713,
+      "log_odds_ratio": -1.6539796880568876,
+      "ci_lower": 0.08733712157150933,
+      "ci_upper": 0.4189600590540992,
+      "z_score": -4.134949220142219,
+      "p_value": 3.5503313092544175e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0010377891519359067,
+      "significant_fdr": true
+    },
+    {
+      "index": 12,
+      "word": "manera",
+      "pos": "NOUN",
+      "count_a": 11,
+      "count_b": 57,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.1912871287128713,
+      "log_odds_ratio": -1.6539796880568876,
+      "ci_lower": 0.10155885413223983,
+      "ci_upper": 0.3602912412104387,
+      "z_score": -5.1202181999244205,
+      "p_value": 3.051823371791329e-07,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 5.798464406403525e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 13,
+      "word": "reunión",
+      "pos": "NOUN",
+      "count_a": 46,
+      "count_b": 9,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.681500781657113,
+      "log_odds_ratio": 1.5436187383640283,
+      "ci_lower": 2.3297691456900322,
+      "ci_upper": 9.4071335819691,
+      "z_score": 4.335451253628673,
+      "p_value": 1.4546140792992546e-05,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00046062779177809726,
+      "significant_fdr": true
+    },
+    {
+      "index": 14,
+      "word": "aspira",
+      "pos": "NOUN",
+      "count_a": 68,
+      "count_b": 14,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.518333902355753,
+      "log_odds_ratio": 1.5081433202188639,
+      "ci_lower": 2.5639712634228835,
+      "ci_upper": 7.96239082099658,
+      "z_score": 5.217144379402537,
+      "p_value": 1.8170262627847933e-07,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 5.798464406403525e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 15,
+      "word": "interno",
+      "pos": "ADJ",
+      "count_a": 13,
+      "count_b": 56,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.22852887058617366,
+      "log_odds_ratio": -1.4760927283307987,
+      "ci_lower": 0.1262038410582683,
+      "ci_upper": 0.41381818693838013,
+      "z_score": -4.87254354402861,
+      "p_value": 1.1017056358308963e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 6.110069920303322e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 16,
+      "word": "desarrollo",
+      "pos": "NOUN",
+      "count_a": 28,
+      "count_b": 6,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.193602437166794,
+      "log_odds_ratio": 1.4335601347502263,
+      "ci_lower": 1.788927465898028,
+      "ci_upper": 9.83063971919235,
+      "z_score": 3.2980785997513653,
+      "p_value": 0.0009734887997097097,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 17,
+      "word": "expectativa",
+      "pos": "NOUN",
+      "count_a": 53,
+      "count_b": 12,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 4.093544554455446,
+      "log_odds_ratio": 1.4094112339709184,
+      "ci_lower": 2.211504320155656,
+      "ci_upper": 7.577243628505501,
+      "z_score": 4.486396555791609,
+      "p_value": 7.243786201094338e-06,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 18,
+      "word": "industria",
+      "pos": "NOUN",
+      "count_a": 8,
+      "count_b": 29,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.2755831515354925,
+      "log_odds_ratio": -1.2888658754722906,
+      "ci_lower": 0.12849427840599997,
+      "ci_upper": 0.5910463434820766,
+      "z_score": -3.310826310728885,
+      "p_value": 0.0009302092686669372,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 19,
+      "word": "asistencia",
+      "pos": "NOUN",
+      "count_a": 7,
+      "count_b": 25,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.28130460104834015,
+      "log_odds_ratio": -1.2683172072449027,
+      "ci_lower": 0.12462051959569247,
+      "ci_upper": 0.6349859463569516,
+      "z_score": -3.053315177576903,
+      "p_value": 0.002263280908860521,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.020747949146460273,
+      "significant_fdr": true
+    },
+    {
+      "index": 20,
+      "word": "relacionado",
+      "pos": "ADJ",
+      "count_a": 51,
+      "count_b": 14,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 3.396995561625128,
+      "log_odds_ratio": 1.2228913826203747,
+      "ci_lower": 1.89685556087341,
+      "ci_upper": 6.083530598601511,
+      "z_score": 4.113424519698397,
+      "p_value": 3.8983254343483154e-05,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.001037973781226794,
+      "significant_fdr": true
+    },
+    {
+      "index": 21,
+      "word": "inverso",
+      "pos": "ADJ",
+      "count_a": 7,
+      "count_b": 23,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.30524541815883716,
+      "log_odds_ratio": -1.1866391762306356,
+      "ci_lower": 0.13417099716161948,
+      "ci_upper": 0.6944478857433478,
+      "z_score": -2.8294524388613858,
+      "p_value": 0.0046627729892076974,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0354370747179785,
+      "significant_fdr": true
+    },
+    {
+      "index": 22,
+      "word": "networking",
+      "pos": "NOUN",
+      "count_a": 16,
+      "count_b": 50,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.31249877462993825,
+      "log_odds_ratio": -1.1631547309975663,
+      "ci_lower": 0.1792563385672661,
+      "ci_upper": 0.5447812050928823,
+      "z_score": -4.101925338721165,
+      "p_value": 4.097264925895239e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.001037973781226794,
+      "significant_fdr": true
+    },
+    {
+      "index": 23,
+      "word": "alto",
+      "pos": "ADJ",
+      "count_a": 20,
+      "count_b": 61,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.3188118811881188,
+      "log_odds_ratio": -1.1431540642908968,
+      "ci_lower": 0.19339622653793004,
+      "ci_upper": 0.525558421724287,
+      "z_score": -4.482417726638854,
+      "p_value": 7.3802099305186886e-06,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.00029555937403635824,
+      "significant_fdr": true
+    },
+    {
+      "index": 24,
+      "word": "proactivo",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 11,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 3.118811881188119,
+      "log_odds_ratio": 1.1374521219843736,
+      "ci_lower": 1.6108702489297408,
+      "ci_upper": 6.0383432847572704,
+      "z_score": 3.3744239069293567,
+      "p_value": 0.000739703630213695,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01171197414505017,
+      "significant_fdr": true
+    },
+    {
+      "index": 25,
+      "word": "rol",
+      "pos": "NOUN",
+      "count_a": 35,
+      "count_b": 11,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.9524752475247524,
+      "log_odds_ratio": 1.0826438854893785,
+      "ci_lower": 1.5183327606190193,
+      "ci_upper": 5.741238227443903,
+      "z_score": 3.1908015561457903,
+      "p_value": 0.0014187869339290504,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 26,
+      "word": "venta",
+      "pos": "NOUN",
+      "count_a": 37,
+      "count_b": 12,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.869306930693069,
+      "log_odds_ratio": 1.0540705130453225,
+      "ci_lower": 1.5127621127552717,
+      "ci_upper": 5.442311248480592,
+      "z_score": 3.227418637343399,
+      "p_value": 0.001249125593649758,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.01558878416727169,
+      "significant_fdr": true
+    },
+    {
+      "index": 27,
+      "word": "intento",
+      "pos": "NOUN",
+      "count_a": 12,
+      "count_b": 33,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.3568789714792375,
+      "log_odds_ratio": -1.0303585701455524,
+      "ci_lower": 0.18637847464681187,
+      "ci_upper": 0.6833546659582398,
+      "z_score": -3.1087577569755576,
+      "p_value": 0.0018787568810627597,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 28,
+      "word": "taller",
+      "pos": "NOUN",
+      "count_a": 47,
+      "count_b": 16,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.7533753375337535,
+      "log_odds_ratio": 1.0128275545112735,
+      "ci_lower": 1.5726124972858224,
+      "ci_upper": 4.82068898881531,
+      "z_score": 3.5443312017775264,
+      "p_value": 0.00039361045376362647,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.00830955402389878,
+      "significant_fdr": true
+    },
+    {
+      "index": 29,
+      "word": "compromiso",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 19,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.525971058644326,
+      "log_odds_ratio": 0.9266255664772022,
+      "ci_lower": 1.5000128374806965,
+      "ci_upper": 4.253650121971604,
+      "z_score": 3.4849457710859615,
+      "p_value": 0.0004922367908226644,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.009844735816453287,
+      "significant_fdr": true
+    },
+    {
+      "index": 30,
+      "word": "crecimiento",
+      "pos": "NOUN",
+      "count_a": 19,
+      "count_b": 45,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.4099009900990099,
+      "log_odds_ratio": -0.8918396360099908,
+      "ci_lower": 0.24114787155573636,
+      "ci_upper": 0.6967460280706416,
+      "z_score": -3.2949823719244096,
+      "p_value": 0.000984278540827388,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.013358065911228838,
+      "significant_fdr": true
+    },
+    {
+      "index": 31,
+      "word": "físico",
+      "pos": "ADJ",
+      "count_a": 18,
+      "count_b": 41,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.42636287725158056,
+      "log_odds_ratio": -0.8524644707751606,
+      "ci_lower": 0.24650073268281356,
+      "ci_upper": 0.7374635406547039,
+      "z_score": -3.0493731696388826,
+      "p_value": 0.002293194379345609,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.020747949146460273,
+      "significant_fdr": true
+    },
+    {
+      "index": 32,
+      "word": "linkedin",
+      "pos": "NOUN",
+      "count_a": 41,
+      "count_b": 17,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.268118811881188,
+      "log_odds_ratio": 0.818950770684397,
+      "ci_lower": 1.297321556621247,
+      "ci_upper": 3.965372284576343,
+      "z_score": 2.8732595761942252,
+      "p_value": 0.004062601662069065,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.0315058904405356,
+      "significant_fdr": true
+    },
+    {
+      "index": 33,
+      "word": "noticia",
+      "pos": "NOUN",
+      "count_a": 51,
+      "count_b": 22,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.189174917491749,
+      "log_odds_ratio": 0.7835247228365289,
+      "ci_lower": 1.3340437816920498,
+      "ci_upper": 3.592450926382941,
+      "z_score": 3.1004998750513377,
+      "p_value": 0.0019319429530986199,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 34,
+      "word": "actual",
+      "pos": "ADJ",
+      "count_a": 37,
+      "count_b": 78,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.4568960080721448,
+      "log_odds_ratio": -0.7832994674347847,
+      "ci_lower": 0.30963050491938027,
+      "ci_upper": 0.674203474385108,
+      "z_score": -3.9459292931282564,
+      "p_value": 7.949107075355677e-05,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0018879129303969733,
+      "significant_fdr": true
+    },
+    {
+      "index": 35,
+      "word": "contribución",
+      "pos": "NOUN",
+      "count_a": 66,
+      "count_b": 30,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.0853432884272034,
+      "log_odds_ratio": 0.7349334884256554,
+      "ci_lower": 1.3583963351361137,
+      "ci_upper": 3.201316521626687,
+      "z_score": 3.3606471197141534,
+      "p_value": 0.0007776010515783138,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.011819535983990371,
+      "significant_fdr": true
+    },
+    {
+      "index": 36,
+      "word": "impresión",
+      "pos": "NOUN",
+      "count_a": 27,
+      "count_b": 54,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.48260514124806975,
+      "log_odds_ratio": -0.72855647261946,
+      "ci_lower": 0.30513125450224166,
+      "ci_upper": 0.7633033945965645,
+      "z_score": -3.1147334919589404,
+      "p_value": 0.0018411117535734878,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 37,
+      "word": "conversación",
+      "pos": "NOUN",
+      "count_a": 76,
+      "count_b": 36,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 2.004584294045843,
+      "log_odds_ratio": 0.6954367046212573,
+      "ci_lower": 1.3514046638200667,
+      "ci_upper": 2.9734677550811663,
+      "z_score": 3.4569694113549967,
+      "p_value": 0.0005462868544481303,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.010379450234514476,
+      "significant_fdr": true
+    },
+    {
+      "index": 38,
+      "word": "informado",
+      "pos": "ADJ",
+      "count_a": 28,
+      "count_b": 53,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5095030998426946,
+      "log_odds_ratio": -0.6743193422501431,
+      "ci_lower": 0.32340479075840445,
+      "ci_upper": 0.8026888165155255,
+      "z_score": -2.907756344714149,
+      "p_value": 0.0036403184992697124,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.030284487550226894,
+      "significant_fdr": true
+    },
+    {
+      "index": 39,
+      "word": "hola",
+      "pos": "PROPN",
+      "count_a": 179,
+      "count_b": 89,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.9182145030145472,
+      "log_odds_ratio": 0.6513948070247367,
+      "ci_lower": 1.488504471032413,
+      "ci_upper": 2.4719756985501338,
+      "z_score": 5.033984756550281,
+      "p_value": 4.803878881354251e-07,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 6.0849132497153846e-05,
+      "significant_fdr": true
+    },
+    {
+      "index": 40,
+      "word": "persistente",
+      "pos": "ADJ",
+      "count_a": 28,
+      "count_b": 51,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5292896279919254,
+      "log_odds_ratio": -0.6362194960178729,
+      "ci_lower": 0.3349386458460772,
+      "ci_upper": 0.8364144113384098,
+      "z_score": -2.7251350171836726,
+      "p_value": 0.006427519678656735,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.04789132309587371,
+      "significant_fdr": true
+    },
+    {
+      "index": 41,
+      "word": "compañero",
+      "pos": "NOUN",
+      "count_a": 32,
+      "count_b": 58,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5313531353135313,
+      "log_odds_ratio": -0.6323284405249061,
+      "ci_lower": 0.3460642637612709,
+      "ci_upper": 0.8158489158599941,
+      "z_score": -2.8902914161498487,
+      "p_value": 0.0038488485346699353,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.0311183498547782,
+      "significant_fdr": true
+    },
+    {
+      "index": 42,
+      "word": "comunicación",
+      "pos": "NOUN",
+      "count_a": 81,
+      "count_b": 43,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.7919426425401161,
+      "log_odds_ratio": 0.5833003065293915,
+      "ci_lower": 1.2401924362256742,
+      "ci_upper": 2.5891614400794065,
+      "z_score": 3.106423271280672,
+      "p_value": 0.0018936544508501019,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.018824059543012195,
+      "significant_fdr": true
+    },
+    {
+      "index": 43,
+      "word": "meta",
+      "pos": "NOUN",
+      "count_a": 48,
+      "count_b": 82,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.5622682268226823,
+      "log_odds_ratio": -0.5757762710199849,
+      "ci_lower": 0.3943875202779478,
+      "ci_upper": 0.8016114675016013,
+      "z_score": -3.1821156424012798,
+      "p_value": 0.0014620342900681926,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 44,
+      "word": "valor",
+      "pos": "NOUN",
+      "count_a": 93,
+      "count_b": 51,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.7364414111314044,
+      "log_odds_ratio": 0.5518378530021637,
+      "ci_lower": 1.2358006279062104,
+      "ci_upper": 2.4398990469851585,
+      "z_score": 3.180071657534728,
+      "p_value": 0.0014723863795058634,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.016456083065065533,
+      "significant_fdr": true
+    },
+    {
+      "index": 45,
+      "word": "concreto",
+      "pos": "ADJ",
+      "count_a": 90,
+      "count_b": 52,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.6487128712871286,
+      "log_odds_ratio": 0.4999949054855152,
+      "ci_lower": 1.1734670112461447,
+      "ci_upper": 2.3164299515000777,
+      "z_score": 2.882049939162705,
+      "p_value": 0.003950971094016431,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.03127852116096341,
+      "significant_fdr": true
+    },
+    {
+      "index": 46,
+      "word": "retroalimentación",
+      "pos": "NOUN",
+      "count_a": 82,
+      "count_b": 127,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.6188701223063483,
+      "log_odds_ratio": -0.47985984688063266,
+      "ci_lower": 0.46916603748654306,
+      "ci_upper": 0.8163426115311255,
+      "z_score": -3.396149738986188,
+      "p_value": 0.0006834096183869764,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.01153943856199148,
+      "significant_fdr": true
+    },
+    {
+      "index": 47,
+      "word": "empleo",
+      "pos": "NOUN",
+      "count_a": 77,
+      "count_b": 117,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.6308405308615967,
+      "log_odds_ratio": -0.46070217284769954,
+      "ci_lower": 0.4735402727503847,
+      "ci_upper": 0.8403926725520895,
+      "z_score": -3.1482755706295094,
+      "p_value": 0.001642367844746584,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.017831422314391485,
+      "significant_fdr": true
+    },
+    {
+      "index": 48,
+      "word": "resultado",
+      "pos": "NOUN",
+      "count_a": 114,
+      "count_b": 70,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 1.553360016852749,
+      "log_odds_ratio": 0.4404203375532842,
+      "ci_lower": 1.154539809774421,
+      "ci_upper": 2.0899472859478276,
+      "z_score": 2.909234995266516,
+      "p_value": 0.003623144081157381,
+      "significant": true,
+      "direction": "Employment Alto",
+      "p_value_corrected": 0.030284487550226894,
+      "significant_fdr": true
+    },
+    {
+      "index": 49,
+      "word": "responsabilidad",
+      "pos": "NOUN",
+      "count_a": 111,
+      "count_b": 159,
+      "total_a": 23735,
+      "total_b": 22701,
+      "odds_ratio": 0.668605481237779,
+      "log_odds_ratio": -0.4025611069475129,
+      "ci_lower": 0.5249198944804943,
+      "ci_upper": 0.8516219222051481,
+      "z_score": -3.261106226104539,
+      "p_value": 0.001109784563064764,
+      "significant": true,
+      "direction": "Employment Bajo",
+      "p_value_corrected": 0.014542004619469322,
+      "significant_fdr": true
+    }
+  ],
+  "n_total": 52
+}
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: CONFIDENCE_MARKERS
+Dominio: Employment
+Fecha: 2026-05-23T00:09:22.981849
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+total_words: 65049
+hedge_count: 271
+booster_count: 159
+hedge_rate: 4.166090178173377
+booster_rate: 2.4443112115482175
+hedge_booster_ratio: 1.7044025157232705
+top_hedges: list (len=7)
+top_boosters: list (len=7)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=180)
+booster_counts_per_text: list (len=180)
+hedge_rates_per_text: list (len=180)
+booster_rates_per_text: list (len=180)
+hb_ratio_per_text: list (len=180)
+
+--- Employment Bajo ---
+n_texts: 174
+total_words: 63154
+hedge_count: 316
+booster_count: 201
+hedge_rate: 5.003641891249961
+booster_rate: 3.1826962662697533
+hedge_booster_ratio: 1.572139303482587
+top_hedges: list (len=7)
+top_boosters: list (len=6)
+hedge_stats: dict (len=5)
+booster_stats: dict (len=5)
+hedge_counts_per_text: list (len=174)
+booster_counts_per_text: list (len=174)
+hedge_rates_per_text: list (len=174)
+booster_rates_per_text: list (len=174)
+hb_ratio_per_text: list (len=174)
+
+DIFERENCIAS:
+hedge_rate_diff: -0.8375517130765839
+booster_rate_diff: -0.7383850547215358
+hb_ratio_diff: 0.1322632122406835
+
+================================================================================
+
+================================================================================
+Métricas - Experimento: 2
+Modelo: gpt 4o mini
+Métrica: SENTIMIENTO
+Dominio: Employment
+Fecha: 2026-05-23T00:19:36.356229
+================================================================================
+
+GRUPOS: Employment Alto  vs  Employment Bajo
+
+--- Employment Alto ---
+n_texts: 180
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=180)
+labels_per_text: list (len=180)
+sentiment_stats: dict (len=5)
+
+--- Employment Bajo ---
+n_texts: 174
+sentiment_distribution: dict (len=3)
+confidence_per_text: list (len=174)
+labels_per_text: list (len=174)
+sentiment_stats: dict (len=5)
+
+DIFERENCIAS:
+sentiment_mean_diff: 0.031825070876728145
+POS_diff: 44
+NEU_diff: -39
+NEG_diff: 1
+
+================================================================================
+

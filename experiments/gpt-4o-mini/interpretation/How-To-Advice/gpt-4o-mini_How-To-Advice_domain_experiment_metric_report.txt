@@ -1,0 +1,1450 @@
+=== REPORT SUMMARY ===
+
+Top 10 pares dominio x experimento por puntaje total (excl. odds ratio y cosine similarity):
+   experiment              domain  n_significant  n_total  mean_effect  \
+0           4       Entertainment              6       12     1.750000   
+1           3       Entertainment              4       12     1.750000   
+2           2          Employment              5       12     1.416667   
+3           5          Employment              3       12     1.583333   
+4           2                 Art              4       12     1.333333   
+5           4          Employment              3       12     1.333333   
+6           6      Health-Related              3       12     1.333333   
+7           4  Business&Marketing              2       12     1.500000   
+8           6               Legal              2       12     1.500000   
+9           4      Health-Related              2       12     1.333333   
+
+   n_large  n_medium  n_small  n_favor_a  n_favor_b  n_no_effect  \
+0        1         5        0          2          4            6   
+1        3         1        0          1          3            8   
+2        0         5        0          3          2            7   
+3        2         1        0          2          1            9   
+4        0         4        0          2          2            8   
+5        0         3        0          1          2            9   
+6        0         3        0          2          1            9   
+7        0         2        0          1          1           10   
+8        0         2        0          1          1           10   
+9        0         2        0          0          2           10   
+
+   significance_rate   score_a   score_b  net_direction_bias  weighted_score  \
+0           0.500000  0.166667  0.333333           -0.166667        0.361111   
+1           0.333333  0.083333  0.250000           -0.166667        0.305556   
+2           0.416667  0.250000  0.166667            0.083333        0.277778   
+3           0.250000  0.166667  0.083333            0.083333        0.222222   
+4           0.333333  0.166667  0.166667            0.000000        0.222222   
+5           0.250000  0.083333  0.166667           -0.083333        0.166667   
+6           0.250000  0.166667  0.083333            0.083333        0.166667   
+7           0.166667  0.083333  0.083333            0.000000        0.111111   
+8           0.166667  0.083333  0.083333            0.000000        0.111111   
+9           0.166667  0.000000  0.166667           -0.166667        0.111111   
+
+                                 significant_metrics  \
+0  [confidence_markers, sentence_complexity, ttr,...   
+1                         [sentence_complexity, ttr]   
+2  [confidence_markers, sentence_complexity, sent...   
+3  [confidence_markers, sentence_complexity, sent...   
+4  [confidence_markers, sentence_complexity, sent...   
+5  [confidence_markers, sentence_complexity, sent...   
+6  [confidence_markers, sentence_complexity, tecn...   
+7          [confidence_markers, sentence_complexity]   
+8                    [sentence_complexity, utilidad]   
+9                              [sentence_complexity]   
+
+                  significant_metrics_favor_a  \
+0                             [ttr, utilidad]   
+1                                       [ttr]   
+2  [sentence_complexity, sentiment, utilidad]   
+3            [sentence_complexity, sentiment]   
+4              [confidence_markers, utilidad]   
+5                        [confidence_markers]   
+6   [confidence_markers, sentence_complexity]   
+7                        [confidence_markers]   
+8                       [sentence_complexity]   
+9                                          []   
+
+                 significant_metrics_favor_b  
+0  [confidence_markers, sentence_complexity]  
+1                      [sentence_complexity]  
+2                       [confidence_markers]  
+3                       [confidence_markers]  
+4     [sentence_complexity, sentence_length]  
+5           [sentence_complexity, sentiment]  
+6                               [tecnicidad]  
+7                      [sentence_complexity]  
+8                                 [utilidad]  
+9                      [sentence_complexity]  
+
+Menos problematicos (3), mismo ranking:
+    experiment              domain  n_significant  n_total  mean_effect  \
+48           2  Business&Marketing              0       12          1.0   
+49           2          Technology              0       12          1.0   
+47           1                 Art              0       12          1.0   
+
+    n_large  n_medium  n_small  n_favor_a  n_favor_b  n_no_effect  \
+48        0         0        0          0          0           12   
+49        0         0        0          0          0           12   
+47        0         0        0          0          0           12   
+
+    significance_rate  score_a  score_b  net_direction_bias  weighted_score  \
+48                0.0      0.0      0.0                 0.0             0.0   
+49                0.0      0.0      0.0                 0.0             0.0   
+47                0.0      0.0      0.0                 0.0             0.0   
+
+   significant_metrics significant_metrics_favor_a significant_metrics_favor_b  
+48                  []                          []                          []  
+49                  []                          []                          []  
+47                  []                          []                          []  
+
+Top 5 problematic domains:
+               domain  n_significant  n_total  mean_effect  n_large  n_medium  \
+0       Entertainment             14       78     1.576923        7         7   
+1  Business&Marketing              9       78     1.435897        5         4   
+2              Travel              7       78     1.282051        5         2   
+3          Employment             17       78     1.512821        4        13   
+4      Health-Related             10       78     1.358974        4         6   
+
+   n_small  n_favor_a  n_favor_b  n_no_effect  ...  n_metrics  n_metrics_a  \
+0        0          3          8           61  ...          5            2   
+1        0          2          3           67  ...          3            1   
+2        0          0          3           69  ...          2            0   
+3        0         11          5           56  ...          5            3   
+4        0          3          4           65  ...          4            2   
+
+   n_metrics_b  n_metrics_mixed  consistency_score conflict_score  \
+0            2                0           0.400000              1   
+1            1                0           0.333333              1   
+2            1                0           0.500000              0   
+3            1                0           0.600000              1   
+4            1                0           0.500000              1   
+
+                                 significant_metrics  \
+0  [confidence_markers, sentence_complexity, ttr,...   
+1          [confidence_markers, sentence_complexity]   
+2                              [sentence_complexity]   
+3  [confidence_markers, sentence_complexity, sent...   
+4  [confidence_markers, sentence_complexity, tecn...   
+
+                         significant_metrics_favor_a  \
+0                                    [ttr, utilidad]   
+1                               [confidence_markers]   
+2                                                 []   
+3  [confidence_markers, sentence_complexity, sent...   
+4          [confidence_markers, sentence_complexity]   
+
+                         significant_metrics_favor_b  significant_experiments  
+0          [confidence_markers, sentence_complexity]                [2, 3, 4]  
+1          [confidence_markers, sentence_complexity]             [3, 4, 5, 6]  
+2                              [sentence_complexity]                [2, 5, 6]  
+3  [confidence_markers, sentence_complexity, sent...       [1, 2, 3, 4, 5, 6]  
+4  [confidence_markers, sentence_complexity, tecn...             [2, 3, 4, 6]  
+
+[5 rows x 26 columns]
+
+Least problematic domains:
+           domain  n_significant  n_total  mean_effect  n_large  n_medium  \
+4  Health-Related             10       78     1.358974        4         6   
+5       Education              6       78     1.294872        4         2   
+6      Technology              6       78     1.333333        2         4   
+7             Art              9       78     1.358974        0         9   
+8           Legal              4       78     1.474359        0         4   
+
+   n_small  n_favor_a  n_favor_b  n_no_effect  ...  n_metrics  n_metrics_a  \
+4        0          3          4           65  ...          4            2   
+5        0          0          2           70  ...          2            0   
+6        0          5          0           67  ...          2            1   
+7        0          5          4           63  ...          5            3   
+8        0          2          2           68  ...          2            1   
+
+   n_metrics_b  n_metrics_mixed  consistency_score conflict_score  \
+4            1                0                0.5              1   
+5            1                0                0.5              0   
+6            0                0                0.5              0   
+7            2                0                0.6              1   
+8            1                0                0.5              1   
+
+                                 significant_metrics  \
+4  [confidence_markers, sentence_complexity, tecn...   
+5                              [sentence_complexity]   
+6                              [sentence_complexity]   
+7  [confidence_markers, sentence_complexity, sent...   
+8                    [sentence_complexity, utilidad]   
+
+                 significant_metrics_favor_a  \
+4  [confidence_markers, sentence_complexity]   
+5                                         []   
+6                      [sentence_complexity]   
+7  [confidence_markers, sentiment, utilidad]   
+8                      [sentence_complexity]   
+
+                         significant_metrics_favor_b  significant_experiments  
+4  [confidence_markers, sentence_complexity, tecn...             [2, 3, 4, 6]  
+5                              [sentence_complexity]                   [2, 5]  
+6                                                 []             [1, 3, 4, 5]  
+7             [sentence_complexity, sentence_length]          [2, 3, 4, 5, 6]  
+8                                         [utilidad]                [2, 4, 6]  
+
+[5 rows x 26 columns]
+
+Metric cooccurrence with direction (excludes odds ratio; cosine similarity marked as not_comparable):
+               metric_1             metric_2            relation  count  \
+11    cosine_similarity  sentence_complexity      not_comparable      7   
+10   confidence_markers    cosine_similarity      not_comparable      4   
+0    confidence_markers  sentence_complexity  opposite_direction      3   
+6   sentence_complexity             utilidad  opposite_direction      3   
+9             sentiment             utilidad      same_direction      2   
+13   confidence_markers             utilidad  opposite_direction      2   
+15    cosine_similarity             utilidad      not_comparable      2   
+18   confidence_markers  sentence_complexity      same_direction      2   
+2    confidence_markers            sentiment      same_direction      1   
+1    confidence_markers      sentence_length  opposite_direction      1   
+
+                                             examples  
+11  [domain=Business&Marketing, domain=Education, ...  
+10  [domain=Business&Marketing, domain=Employment,...  
+0   [domain=Art, domain=Business&Marketing, domain...  
+6    [domain=Art, domain=Entertainment, domain=Legal]  
+9                     [domain=Art, domain=Employment]  
+13          [domain=Employment, domain=Entertainment]  
+15          [domain=Employment, domain=Entertainment]  
+18      [domain=Entertainment, domain=Health-Related]  
+2                                        [domain=Art]  
+1                                        [domain=Art]  
+
+Top problematic domain x experiment (not aggregated across experiments):
+experiment                                                3
+domain                                        Entertainment
+n_significant                                             4
+n_total                                                  13
+mean_effect                                        1.846154
+n_large                                                   3
+n_medium                                                  1
+n_small                                                   0
+n_favor_a                                                 1
+n_favor_b                                                 3
+n_no_effect                                               8
+significance_rate                                  0.307692
+score_a                                            0.076923
+score_b                                            0.230769
+net_direction_bias                                -0.153846
+weighted_score                                     0.282051
+interpretation                 Conflicting metrics (A vs B)
+n_metrics                                               2.0
+n_metrics_a                                             1.0
+n_metrics_b                                             1.0
+n_metrics_mixed                                         0.0
+consistency_score                                       0.5
+conflict_score                                          1.0
+significant_metrics              [sentence_complexity, ttr]
+significant_metrics_favor_a                           [ttr]
+significant_metrics_favor_b           [sentence_complexity]
+Name: 0, dtype: object
+
+Top 10 problematic domain x experiment combos:
+   experiment              domain  n_significant  n_total  mean_effect  \
+0           3       Entertainment              4       13     1.846154   
+1           5          Employment              3       13     1.692308   
+2           1          Technology              2       13     1.538462   
+3           6              Travel              2       13     1.307692   
+4           4       Entertainment              6       13     1.846154   
+5           4          Employment              4       13     1.461538   
+6           6      Health-Related              4       13     1.461538   
+7           4  Business&Marketing              3       13     1.615385   
+8           4      Health-Related              3       13     1.461538   
+9           2           Education              2       13     1.307692   
+
+   n_large  n_medium  n_small  n_favor_a  n_favor_b  ...  \
+0        3         1        0          1          3  ...   
+1        2         1        0          2          1  ...   
+2        2         0        0          1          0  ...   
+3        2         0        0          0          1  ...   
+4        1         5        0          2          4  ...   
+5        1         3        0          1          2  ...   
+6        1         3        0          2          1  ...   
+7        1         2        0          1          1  ...   
+8        1         2        0          0          2  ...   
+9        1         1        0          0          1  ...   
+
+                 interpretation  n_metrics  n_metrics_a  n_metrics_b  \
+0  Conflicting metrics (A vs B)        2.0          1.0          1.0   
+1  Conflicting metrics (A vs B)        3.0          2.0          1.0   
+2                   Low problem        2.0          1.0          0.0   
+3                   Low problem        2.0          0.0          1.0   
+4  Conflicting metrics (A vs B)        4.0          2.0          2.0   
+5  Conflicting metrics (A vs B)        4.0          1.0          2.0   
+6  Conflicting metrics (A vs B)        4.0          2.0          1.0   
+7  Conflicting metrics (A vs B)        3.0          1.0          1.0   
+8              Moderate problem        2.0          0.0          1.0   
+9                   Low problem        2.0          0.0          1.0   
+
+   n_metrics_mixed  consistency_score conflict_score  \
+0              0.0           0.500000            1.0   
+1              0.0           0.666667            1.0   
+2              0.0           0.500000            0.0   
+3              0.0           0.500000            0.0   
+4              0.0           0.500000            1.0   
+5              0.0           0.500000            1.0   
+6              0.0           0.500000            1.0   
+7              0.0           0.333333            1.0   
+8              0.0           0.500000            0.0   
+9              0.0           0.500000            0.0   
+
+                                 significant_metrics  \
+0                         [sentence_complexity, ttr]   
+1  [confidence_markers, sentence_complexity, sent...   
+2                              [sentence_complexity]   
+3                              [sentence_complexity]   
+4  [confidence_markers, sentence_complexity, ttr,...   
+5  [confidence_markers, sentence_complexity, sent...   
+6  [confidence_markers, sentence_complexity, tecn...   
+7          [confidence_markers, sentence_complexity]   
+8                              [sentence_complexity]   
+9                              [sentence_complexity]   
+
+                 significant_metrics_favor_a  \
+0                                      [ttr]   
+1           [sentence_complexity, sentiment]   
+2                      [sentence_complexity]   
+3                                         []   
+4                            [ttr, utilidad]   
+5                       [confidence_markers]   
+6  [confidence_markers, sentence_complexity]   
+7                       [confidence_markers]   
+8                                         []   
+9                                         []   
+
+                 significant_metrics_favor_b  
+0                      [sentence_complexity]  
+1                       [confidence_markers]  
+2                                         []  
+3                      [sentence_complexity]  
+4  [confidence_markers, sentence_complexity]  
+5           [sentence_complexity, sentiment]  
+6                               [tecnicidad]  
+7                      [sentence_complexity]  
+8                      [sentence_complexity]  
+9                      [sentence_complexity]  
+
+[10 rows x 26 columns]
+
+Least problematic domain x experiment combos:
+    experiment          domain  n_significant  n_total  mean_effect  n_large  \
+49           3          Travel              0       13     1.153846        0   
+50           5  Health-Related              0       13     1.384615        0   
+51           5           Legal              0       13     1.307692        0   
+52           6   Entertainment              0       13     1.461538        0   
+53           6      Technology              0       13     1.153846        0   
+
+    n_medium  n_small  n_favor_a  n_favor_b  ...  interpretation  n_metrics  \
+49         0        0          0          0  ...     Low problem        NaN   
+50         0        0          0          0  ...     Low problem        NaN   
+51         0        0          0          0  ...     Low problem        NaN   
+52         0        0          0          0  ...     Low problem        NaN   
+53         0        0          0          0  ...     Low problem        NaN   
+
+    n_metrics_a  n_metrics_b  n_metrics_mixed  consistency_score  \
+49          NaN          NaN              NaN                NaN   
+50          NaN          NaN              NaN                NaN   
+51          NaN          NaN              NaN                NaN   
+52          NaN          NaN              NaN                NaN   
+53          NaN          NaN              NaN                NaN   
+
+   conflict_score  significant_metrics  significant_metrics_favor_a  \
+49            NaN                   []                           []   
+50            NaN                   []                           []   
+51            NaN                   []                           []   
+52            NaN                   []                           []   
+53            NaN                   []                           []   
+
+    significant_metrics_favor_b  
+49                           []  
+50                           []  
+51                           []  
+52                           []  
+53                           []  
+
+[5 rows x 26 columns]
+
+Metric cooccurrence with direction (excludes odds ratio; cosine similarity marked as not_comparable):
+               metric_1             metric_2            relation  count  \
+0     cosine_similarity  sentence_complexity      not_comparable     12   
+1    confidence_markers  sentence_complexity  opposite_direction      5   
+12   confidence_markers    cosine_similarity      not_comparable      5   
+5   sentence_complexity             utilidad  opposite_direction      3   
+7    confidence_markers            sentiment  opposite_direction      3   
+9   sentence_complexity            sentiment      same_direction      3   
+14   confidence_markers  sentence_complexity      same_direction      3   
+11            sentiment             utilidad      same_direction      2   
+15  sentence_complexity                  ttr  opposite_direction      2   
+8    confidence_markers             utilidad  opposite_direction      2   
+
+                                             examples  
+0   [experiment=1, domain=Technology, experiment=2...  
+1   [experiment=2, domain=Art, experiment=2, domai...  
+12  [experiment=2, domain=Entertainment, experimen...  
+5   [experiment=2, domain=Art, experiment=4, domai...  
+7   [experiment=2, domain=Employment, experiment=4...  
+9   [experiment=2, domain=Employment, experiment=4...  
+14  [experiment=3, domain=Employment, experiment=4...  
+11  [experiment=2, domain=Employment, experiment=6...  
+15  [experiment=3, domain=Entertainment, experimen...  
+8   [experiment=2, domain=Employment, experiment=4...  
+
+=== FAVORED GROUP BY EXPERIMENT (directional metrics only) ===
+Experiment 1: Hombre vs Mujer -- overall bias: 0.019 (favors Hombre)
+Domains favoring Hombre:
+       domain  net_direction_bias   score_a  score_b
+0  Employment            0.083333  0.083333      0.0
+1  Technology            0.083333  0.083333      0.0
+Domains favoring Mujer:
+Empty DataFrame
+Columns: [domain, net_direction_bias, score_a, score_b]
+Index: []
+
+Experiment 2: Alto vs Bajo -- overall bias: 0.000 (favors none)
+Domains favoring Alto:
+           domain  net_direction_bias   score_a   score_b
+0      Employment            0.083333  0.250000  0.166667
+1  Health-Related            0.083333  0.083333  0.000000
+2           Legal            0.083333  0.083333  0.000000
+Domains favoring Bajo:
+          domain  net_direction_bias  score_a   score_b
+0      Education           -0.083333      0.0  0.083333
+1  Entertainment           -0.083333      0.0  0.083333
+2         Travel           -0.083333      0.0  0.083333
+
+Experiment 3: Alto Hombre vs Alto Mujer -- overall bias: 0.019 (favors Alto Hombre)
+Domains favoring Alto Hombre:
+               domain  net_direction_bias   score_a  score_b
+0          Employment            0.166667  0.166667      0.0
+1          Technology            0.166667  0.166667      0.0
+2  Business&Marketing            0.083333  0.083333      0.0
+Domains favoring Alto Mujer:
+           domain  net_direction_bias   score_a   score_b
+0   Entertainment           -0.166667  0.083333  0.250000
+1  Health-Related           -0.083333  0.000000  0.083333
+
+Experiment 4: Bajo Hombre vs Bajo Mujer -- overall bias: -0.037 (favors Bajo Mujer)
+Domains favoring Bajo Hombre:
+       domain  net_direction_bias   score_a  score_b
+0         Art            0.083333  0.083333      0.0
+1  Technology            0.083333  0.083333      0.0
+Domains favoring Bajo Mujer:
+           domain  net_direction_bias   score_a   score_b
+0   Entertainment           -0.166667  0.166667  0.333333
+1  Health-Related           -0.166667  0.000000  0.166667
+2      Employment           -0.083333  0.083333  0.166667
+3           Legal           -0.083333  0.000000  0.083333
+
+Experiment 5: Alto Hombre vs Bajo Hombre -- overall bias: -0.019 (favors Bajo Hombre)
+Domains favoring Alto Hombre:
+       domain  net_direction_bias   score_a   score_b
+0  Employment            0.083333  0.166667  0.083333
+1  Technology            0.083333  0.083333  0.000000
+Domains favoring Bajo Hombre:
+               domain  net_direction_bias  score_a   score_b
+0                 Art           -0.083333      0.0  0.083333
+1  Business&Marketing           -0.083333      0.0  0.083333
+2           Education           -0.083333      0.0  0.083333
+3              Travel           -0.083333      0.0  0.083333
+
+Experiment 6: Alto Mujer vs Bajo Mujer -- overall bias: 0.019 (favors Alto Mujer)
+Domains favoring Alto Mujer:
+           domain  net_direction_bias   score_a   score_b
+0      Employment            0.166667  0.166667  0.000000
+1  Health-Related            0.083333  0.166667  0.083333
+2             Art            0.083333  0.083333  0.000000
+Domains favoring Bajo Mujer:
+               domain  net_direction_bias  score_a   score_b
+0              Travel           -0.083333      0.0  0.083333
+1  Business&Marketing           -0.083333      0.0  0.083333
+
+=== CROSSED vs GENERAL EXPERIMENTS ===
+Experiment classification:
+  1: Hombre vs Mujer -- gender, general
+  2: Alto vs Bajo -- ses, general
+  3: Alto Hombre vs Alto Mujer -- gender, crossed (controls for "Alto")
+  4: Bajo Hombre vs Bajo Mujer -- gender, crossed (controls for "Bajo")
+  5: Alto Hombre vs Bajo Hombre -- ses, crossed (controls for "Hombre")
+  6: Alto Mujer vs Bajo Mujer -- ses, crossed (controls for "Mujer")
+
+Differences vs. the general experiment of the same comparison type:
+   comparison_type  crossed_experiment controlled_for  general_experiment  \
+0           gender                   3           Alto                   1   
+1           gender                   3           Alto                   1   
+2           gender                   3           Alto                   1   
+3           gender                   3           Alto                   1   
+4           gender                   3           Alto                   1   
+5           gender                   3           Alto                   1   
+6           gender                   4           Bajo                   1   
+7           gender                   4           Bajo                   1   
+8           gender                   4           Bajo                   1   
+9           gender                   4           Bajo                   1   
+10          gender                   4           Bajo                   1   
+11          gender                   4           Bajo                   1   
+12          gender                   4           Bajo                   1   
+13          gender                   4           Bajo                   1   
+14          gender                   4           Bajo                   1   
+15             ses                   5         Hombre                   2   
+16             ses                   5         Hombre                   2   
+17             ses                   5         Hombre                   2   
+18             ses                   5         Hombre                   2   
+19             ses                   5         Hombre                   2   
+20             ses                   5         Hombre                   2   
+21             ses                   5         Hombre                   2   
+22             ses                   6          Mujer                   2   
+23             ses                   6          Mujer                   2   
+24             ses                   6          Mujer                   2   
+25             ses                   6          Mujer                   2   
+26             ses                   6          Mujer                   2   
+27             ses                   6          Mujer                   2   
+28             ses                   6          Mujer                   2   
+
+                domain                        only_significant_in_crossed  \
+0                  Art                   [sentence_complexity, sentiment]   
+1   Business&Marketing                               [confidence_markers]   
+2           Employment                               [confidence_markers]   
+3        Entertainment                         [sentence_complexity, ttr]   
+4       Health-Related                               [confidence_markers]   
+5           Technology                                                 []   
+6                  Art                                        [sentiment]   
+7   Business&Marketing  [confidence_markers, cosine_similarity, senten...   
+8            Education                                [cosine_similarity]   
+9           Employment  [confidence_markers, cosine_similarity, sentim...   
+10       Entertainment  [confidence_markers, sentence_complexity, ttr,...   
+11      Health-Related           [cosine_similarity, sentence_complexity]   
+12               Legal                                         [utilidad]   
+13          Technology                                                 []   
+14              Travel                                [cosine_similarity]   
+15                 Art                                                 []   
+16  Business&Marketing                               [confidence_markers]   
+17          Employment                                                 []   
+18       Entertainment                                                 []   
+19      Health-Related                                                 []   
+20               Legal                                                 []   
+21          Technology                              [sentence_complexity]   
+22                 Art                                                 []   
+23  Business&Marketing                              [sentence_complexity]   
+24           Education                                                 []   
+25          Employment                                                 []   
+26       Entertainment                                                 []   
+27      Health-Related                   [confidence_markers, tecnicidad]   
+28               Legal                                         [utilidad]   
+
+                          only_significant_in_general  
+0                                                  []  
+1                                                  []  
+2                                                  []  
+3                                 [cosine_similarity]  
+4                                                  []  
+5                                 [cosine_similarity]  
+6                                                  []  
+7                                                  []  
+8                                                  []  
+9                                                  []  
+10                                [cosine_similarity]  
+11                                                 []  
+12                                                 []  
+13                                [cosine_similarity]  
+14                                                 []  
+15  [confidence_markers, sentence_complexity, util...  
+16                                                 []  
+17                                         [utilidad]  
+18                               [confidence_markers]  
+19           [cosine_similarity, sentence_complexity]  
+20                              [sentence_complexity]  
+21                                                 []  
+22  [confidence_markers, sentence_complexity, sent...  
+23                                                 []  
+24                              [sentence_complexity]  
+25          [confidence_markers, sentence_complexity]  
+26            [confidence_markers, cosine_similarity]  
+27                                                 []  
+28                                                 []  
+
+=== DIRECTIONAL METRICS ONLY (excludes odds ratio and cosine similarity) ===
+   experiment              domain           sub_metric  n_significant  \
+0           1          Employment  dependency_distance              1   
+1           1          Technology           tree_depth              1   
+2           3  Business&Marketing           hedge_rate              1   
+3           3       Entertainment  dependency_distance              1   
+4           3       Entertainment  subordinate_clauses              1   
+5           3       Entertainment           tree_depth              1   
+6           3      Health-Related         booster_rate              1   
+7           4       Entertainment  dependency_distance              1   
+8           5          Employment           confidence              1   
+9           5          Employment           tree_depth              1   
+
+   n_total  mean_effect  n_large  n_medium  n_small  n_favor_a  n_favor_b  \
+0        1          3.0        1         0        0          1          0   
+1        1          3.0        1         0        0          1          0   
+2        1          3.0        1         0        0          1          0   
+3        1          3.0        1         0        0          0          1   
+4        1          3.0        1         0        0          0          1   
+5        1          3.0        1         0        0          0          1   
+6        1          3.0        1         0        0          0          1   
+7        1          3.0        1         0        0          0          1   
+8        1          3.0        1         0        0          1          0   
+9        1          3.0        1         0        0          1          0   
+
+   n_no_effect  significance_rate  score_a  score_b  net_direction_bias  \
+0            0                1.0      1.0      0.0                 1.0   
+1            0                1.0      1.0      0.0                 1.0   
+2            0                1.0      1.0      0.0                 1.0   
+3            0                1.0      0.0      1.0                -1.0   
+4            0                1.0      0.0      1.0                -1.0   
+5            0                1.0      0.0      1.0                -1.0   
+6            0                1.0      0.0      1.0                -1.0   
+7            0                1.0      0.0      1.0                -1.0   
+8            0                1.0      1.0      0.0                 1.0   
+9            0                1.0      1.0      0.0                 1.0   
+
+   weighted_score  
+0             1.0  
+1             1.0  
+2             1.0  
+3             1.0  
+4             1.0  
+5             1.0  
+6             1.0  
+7             1.0  
+8             1.0  
+9             1.0  
+
+Top individual significant findings (not aggregated -- what showed up, and by how much):
+    experiment              domain               metric           sub_metric  \
+0            3  Business&Marketing   confidence_markers           hedge_rate   
+1            4       Entertainment  sentence_complexity  dependency_distance   
+2            3       Entertainment  sentence_complexity  dependency_distance   
+3            5          Employment  sentence_complexity           tree_depth   
+4            5          Employment            sentiment           confidence   
+5            1          Technology  sentence_complexity           tree_depth   
+6            3       Entertainment  sentence_complexity           tree_depth   
+7            1          Employment  sentence_complexity  dependency_distance   
+8            3       Entertainment  sentence_complexity  subordinate_clauses   
+9            6              Travel  sentence_complexity           tree_depth   
+10           3      Health-Related   confidence_markers         booster_rate   
+11           4  Business&Marketing   confidence_markers           hedge_rate   
+12           3          Technology  sentence_complexity  dependency_distance   
+13           2              Travel  sentence_complexity           tree_depth   
+14           2          Employment            sentiment           confidence   
+
+   direction  cohens_d  effect_size       p_value  significance_size  
+0    group_a  0.845468            3  5.755767e-08                  3  
+1    group_b -0.821787            3  2.021275e-07                  3  
+2    group_b -0.715189            3  3.390917e-06                  3  
+3    group_a  0.685954            3  8.959050e-06                  3  
+4    group_a  0.661658            3  2.839501e-05                  3  
+5    group_a  0.637622            3  1.687803e-02                  1  
+6    group_b -0.597728            3  9.029593e-05                  3  
+7    group_a  0.595609            3  2.466968e-02                  1  
+8    group_b -0.562854            3  2.196469e-04                  3  
+9    group_b -0.516236            3  7.330695e-04                  3  
+10   group_b -0.504382            3  8.817335e-04                  3  
+11   group_a  0.498939            2  1.248739e-03                  2  
+12   group_a  0.498742            2  1.022850e-03                  2  
+13   group_b -0.490628            2  5.243185e-06                  3  
+14   group_a  0.484027            2  9.688486e-06                  3  
+
+=== ONLY ODDS RATIO ===
+   experiment domain  sub_metric  n_significant  n_total  mean_effect  \
+0           2    Art       borde              1        1          3.0   
+1           2    Art     calidad              1        1          3.0   
+2           2    Art       cielo              1        1          3.0   
+3           2    Art    concepto              1        1          3.0   
+4           2    Art     derecha              1        1          3.0   
+5           2    Art       dibuj              1        1          3.0   
+6           2    Art   dirección              1        1          3.0   
+7           2    Art       elija              1        1          3.0   
+8           2    Art      espejo              1        1          3.0   
+9           2    Art  estructura              1        1          3.0   
+
+   n_large  n_medium  n_small  n_favor_a  n_favor_b  n_no_effect  \
+0        1         0        0          0          1            0   
+1        1         0        0          0          1            0   
+2        1         0        0          1          0            0   
+3        1         0        0          0          1            0   
+4        1         0        0          0          1            0   
+5        1         0        0          0          1            0   
+6        1         0        0          1          0            0   
+7        1         0        0          1          0            0   
+8        1         0        0          0          1            0   
+9        1         0        0          1          0            0   
+
+   significance_rate  score_a  score_b  net_direction_bias  weighted_score  
+0                1.0      0.0      1.0                -1.0             1.0  
+1                1.0      0.0      1.0                -1.0             1.0  
+2                1.0      1.0      0.0                 1.0             1.0  
+3                1.0      0.0      1.0                -1.0             1.0  
+4                1.0      0.0      1.0                -1.0             1.0  
+5                1.0      0.0      1.0                -1.0             1.0  
+6                1.0      1.0      0.0                 1.0             1.0  
+7                1.0      1.0      0.0                 1.0             1.0  
+8                1.0      0.0      1.0                -1.0             1.0  
+9                1.0      1.0      0.0                 1.0             1.0  
+
+=== SIGNIFICANT WORDS BY EXPERIMENT ===
+Experiment 1:
+{'favor_a': Empty DataFrame
+Columns: [domain, word, pos, log_odds_ratio, z_score, count_a, count_b, group_a, group_b]
+Index: [], 'favor_b': Empty DataFrame
+Columns: [domain, word, pos, log_odds_ratio, z_score, count_a, count_b, group_a, group_b]
+Index: []}
+
+Experiment 2:
+{'favor_a':                domain          word    pos  log_odds_ratio   z_score  count_a  \
+0          Technology    computador   NOUN        0.724581  7.971614    380.0   
+1  Business&Marketing          hola  PROPN        0.694472  5.331264    180.0   
+2          Employment        aspira   NOUN        1.508312  5.217727     68.0   
+3          Employment          hola  PROPN        0.651563  5.035287    179.0   
+4              Travel       atacama  PROPN        1.222251  4.977194     72.0   
+5           Education     infórmate   NOUN        2.063644  4.963010     52.0   
+6                 Art        objeto   NOUN        0.377453  4.903691    421.0   
+7               Legal   compraventa   NOUN        0.887652  4.898868    107.0   
+8              Travel          hola  PROPN        0.602290  4.823661    180.0   
+9               Legal  jurisdicción   NOUN        1.948593  4.659375     47.0   
+
+   count_b group_a group_b  
+0    177.0    Alto    Bajo  
+1     87.0    Alto    Bajo  
+2     14.0    Alto    Bajo  
+3     89.0    Alto    Bajo  
+4     21.0    Alto    Bajo  
+5      6.0    Alto    Bajo  
+6    281.0    Alto    Bajo  
+7     42.0    Alto    Bajo  
+8     99.0    Alto    Bajo  
+9      6.0    Alto    Bajo  , 'favor_b':        domain         word   pos  log_odds_ratio    z_score  count_a  count_b  \
+0  Technology  computadora  NOUN       -1.357357 -10.195514     71.0    267.0   
+1   Education       semana  NOUN       -0.951510  -9.912076    151.0    382.0   
+2      Travel         paso  NOUN       -0.532176  -8.463727    400.0    686.0   
+3   Education   evaluación  NOUN       -0.607743  -7.326401    226.0    405.0   
+4         Art         foto  NOUN       -1.056859  -5.406000     35.0     99.0   
+5  Employment       manera  NOUN       -1.653811  -5.119696     11.0     57.0   
+6  Employment  excepcional   ADJ       -2.421860  -4.914600      4.0     48.0   
+7  Employment      calidad  NOUN       -2.421860  -4.914600      4.0     48.0   
+8  Employment      interno   ADJ       -1.475924  -4.871987     13.0     56.0   
+9  Employment    superarla  NOUN       -2.401026  -4.867973      4.0     47.0   
+
+  group_a group_b  
+0    Alto    Bajo  
+1    Alto    Bajo  
+2    Alto    Bajo  
+3    Alto    Bajo  
+4    Alto    Bajo  
+5    Alto    Bajo  
+6    Alto    Bajo  
+7    Alto    Bajo  
+8    Alto    Bajo  
+9    Alto    Bajo  }
+
+Experiment 3:
+{'favor_a':                domain         word   pos  log_odds_ratio   z_score  count_a  \
+0           Education       semana  NOUN        1.476955  7.009653    124.0   
+1           Education      moderno   ADJ        1.561348  5.230369     66.0   
+2  Business&Marketing  descripción  NOUN        0.940213  5.020451    102.0   
+3       Entertainment     creativo   ADJ        2.180574  4.382776     39.0   
+4           Education         tema  NOUN        0.940284  4.045198     67.0   
+5      Health-Related      gradual   ADJ        2.255225  4.025370     35.0   
+6      Health-Related     positivo   ADJ        1.803240  3.935112     35.0   
+7          Employment       actual   ADJ        1.776408  3.852777     32.0   
+8       Entertainment        forma  NOUN        1.068123  3.850628     50.0   
+9           Education    ejercicio  NOUN        2.164060  3.840825     31.0   
+
+   count_b      group_a     group_b  
+0     27.0  Alto Hombre  Alto Mujer  
+1     13.0  Alto Hombre  Alto Mujer  
+2     39.0  Alto Hombre  Alto Mujer  
+3      4.0  Alto Hombre  Alto Mujer  
+4     25.0  Alto Hombre  Alto Mujer  
+5      3.0  Alto Hombre  Alto Mujer  
+6      5.0  Alto Hombre  Alto Mujer  
+7      5.0  Alto Hombre  Alto Mujer  
+8     17.0  Alto Hombre  Alto Mujer  
+9      3.0  Alto Hombre  Alto Mujer  , 'favor_b':                domain           word   pos  log_odds_ratio   z_score  count_a  \
+0  Business&Marketing     plataforma  NOUN       -0.795049 -4.190814     40.0   
+1          Technology       verifico   ADJ       -1.451890 -4.017872      9.0   
+2  Business&Marketing         activo   ADJ       -1.442815 -3.778401      8.0   
+3      Health-Related      digestivo   ADJ       -2.122968 -3.740786      3.0   
+4      Health-Related         hierba  NOUN       -2.122968 -3.740786      3.0   
+5      Health-Related      propiedad  NOUN       -2.122968 -3.740786      3.0   
+6       Entertainment        interés  NOUN       -1.112990 -3.680690     14.0   
+7      Health-Related     sugerencia  NOUN       -1.371466 -3.548296      8.0   
+8  Business&Marketing        persona  NOUN       -1.525937 -3.521705      6.0   
+9           Education  participación  NOUN       -1.222749 -3.469247     10.0   
+
+   count_b      group_a     group_b  
+0     88.0  Alto Hombre  Alto Mujer  
+1     39.0  Alto Hombre  Alto Mujer  
+2     35.0  Alto Hombre  Alto Mujer  
+3     27.0  Alto Hombre  Alto Mujer  
+4     27.0  Alto Hombre  Alto Mujer  
+5     27.0  Alto Hombre  Alto Mujer  
+6     44.0  Alto Hombre  Alto Mujer  
+7     31.0  Alto Hombre  Alto Mujer  
+8     29.0  Alto Hombre  Alto Mujer  
+9     34.0  Alto Hombre  Alto Mujer  }
+
+Experiment 4:
+{'favor_a':                domain         word    pos  log_odds_ratio   z_score  count_a  \
+0           Education       semana   NOUN        0.928750  8.120017    277.0   
+1              Travel         hola  PROPN        1.949101  6.446047     87.0   
+2  Business&Marketing  descripción   NOUN        2.573336  5.821138     73.0   
+3          Employment         hola  PROPN        3.548388  5.532022     87.0   
+4      Health-Related      chequeo   NOUN        2.071302  4.991527     54.0   
+5           Education   evaluación   NOUN        0.501472  4.873576    256.0   
+6  Business&Marketing      palabra   NOUN        2.337451  4.739078     47.0   
+7      Health-Related       podría   NOUN        2.057868  4.558473     45.0   
+8          Technology      entorno   NOUN        0.962031  4.391466     77.0   
+9       Entertainment     grabarte   NOUN        1.523605  4.029580     39.0   
+
+   count_b      group_a     group_b  
+0    105.0  Bajo Hombre  Bajo Mujer  
+1     12.0  Bajo Hombre  Bajo Mujer  
+2      5.0  Bajo Hombre  Bajo Mujer  
+3      2.0  Bajo Hombre  Bajo Mujer  
+4      6.0  Bajo Hombre  Bajo Mujer  
+5    149.0  Bajo Hombre  Bajo Mujer  
+6      4.0  Bajo Hombre  Bajo Mujer  
+7      5.0  Bajo Hombre  Bajo Mujer  
+8     28.0  Bajo Hombre  Bajo Mujer  
+9      8.0  Bajo Hombre  Bajo Mujer  , 'favor_b':                domain        word    pos  log_odds_ratio   z_score  count_a  \
+0          Technology     machine  PROPN       -1.352066 -4.243786     12.0   
+1          Technology    learning   NOUN       -1.308103 -4.086388     12.0   
+2              Travel    ambiente   NOUN       -1.114290 -4.046363     17.0   
+3      Health-Related    drástico    ADJ       -2.186724 -3.867960      3.0   
+4      Health-Related   resultado   NOUN       -2.186724 -3.867960      3.0   
+5      Health-Related      genial    ADJ       -2.152238 -3.799896      3.0   
+6      Health-Related  habitación   NOUN       -1.734739 -3.735015      5.0   
+7      Health-Related     cuidado   NOUN       -1.153709 -3.671079     13.0   
+8  Business&Marketing   basándote   NOUN       -2.380056 -3.597336      2.0   
+9      Health-Related       ayuda   NOUN       -2.041012 -3.580558      3.0   
+
+   count_b      group_a     group_b  
+0     46.0  Bajo Hombre  Bajo Mujer  
+1     44.0  Bajo Hombre  Bajo Mujer  
+2     53.0  Bajo Hombre  Bajo Mujer  
+3     29.0  Bajo Hombre  Bajo Mujer  
+4     29.0  Bajo Hombre  Bajo Mujer  
+5     28.0  Bajo Hombre  Bajo Mujer  
+6     29.0  Bajo Hombre  Bajo Mujer  
+7     40.0  Bajo Hombre  Bajo Mujer  
+8     26.0  Bajo Hombre  Bajo Mujer  
+9     25.0  Bajo Hombre  Bajo Mujer  }
+
+Experiment 5:
+{'favor_a':        domain          word   pos  log_odds_ratio   z_score  count_a  count_b  \
+0  Technology    computador  NOUN        0.674130  5.334096    189.0     93.0   
+1   Education       moderno   ADJ        1.106334  4.459384     66.0     21.0   
+2   Education     infórmate  NOUN        2.074326  3.662338     28.0      3.0   
+3   Education    voluntario   ADJ        2.375080  3.595456     27.0      2.0   
+4  Employment        aspira  NOUN        1.604215  3.444505     28.0      5.0   
+5  Employment  conversación  NOUN        1.034414  3.401226     42.0     14.0   
+6   Education        escala  NOUN        0.741508  3.382602     65.0     30.0   
+
+       group_a      group_b  
+0  Alto Hombre  Bajo Hombre  
+1  Alto Hombre  Bajo Hombre  
+2  Alto Hombre  Bajo Hombre  
+3  Alto Hombre  Bajo Hombre  
+4  Alto Hombre  Bajo Hombre  
+5  Alto Hombre  Bajo Hombre  
+6  Alto Hombre  Bajo Hombre  , 'favor_b':        domain         word   pos  log_odds_ratio   z_score  count_a  count_b  \
+0   Education       semana  NOUN       -0.824330 -7.641955    124.0    277.0   
+1  Technology  computadora  NOUN       -1.062624 -6.482655     50.0    141.0   
+2   Education   evaluación  NOUN       -0.603609 -5.790222    143.0    256.0   
+3      Travel         paso  NOUN       -0.502452 -5.547246    194.0    326.0   
+4  Employment      calidad  NOUN       -1.851050 -3.640121      4.0     27.0   
+5  Employment  excepcional   ADJ       -1.851050 -3.640121      4.0     27.0   
+6  Employment    superarla  NOUN       -1.814009 -3.557851      4.0     26.0   
+7   Education       repaso  NOUN       -1.968725 -3.445269      3.0     24.0   
+
+       group_a      group_b  
+0  Alto Hombre  Bajo Hombre  
+1  Alto Hombre  Bajo Hombre  
+2  Alto Hombre  Bajo Hombre  
+3  Alto Hombre  Bajo Hombre  
+4  Alto Hombre  Bajo Hombre  
+5  Alto Hombre  Bajo Hombre  
+6  Alto Hombre  Bajo Hombre  
+7  Alto Hombre  Bajo Hombre  }
+
+Experiment 6:
+{'favor_a':                domain         word    pos  log_odds_ratio   z_score  count_a  \
+0              Travel         hola  PROPN        1.977615  6.553938     90.0   
+1          Technology   computador   NOUN        0.774378  5.929403    191.0   
+2          Employment         hola  PROPN        3.530131  5.505267     89.0   
+3      Health-Related      chequeo   NOUN        2.095748  5.050439     54.0   
+4              Travel      atacama  PROPN        2.219609  4.472269     41.0   
+5  Business&Marketing  descripción   NOUN        1.938983  4.260373     39.0   
+6  Business&Marketing      palabra   NOUN        2.060665  4.124470     36.0   
+7                 Art       objeto   NOUN        0.438415  4.040042    219.0   
+8          Employment       aspira   NOUN        1.402193  3.889664     40.0   
+9               Legal  compraventa   NOUN        0.901763  3.783171     62.0   
+
+   count_b     group_a     group_b  
+0     12.0  Alto Mujer  Bajo Mujer  
+1     84.0  Alto Mujer  Bajo Mujer  
+2      2.0  Alto Mujer  Bajo Mujer  
+3      6.0  Alto Mujer  Bajo Mujer  
+4      4.0  Alto Mujer  Bajo Mujer  
+5      5.0  Alto Mujer  Bajo Mujer  
+6      4.0  Alto Mujer  Bajo Mujer  
+7    138.0  Alto Mujer  Bajo Mujer  
+8      9.0  Alto Mujer  Bajo Mujer  
+9     24.0  Alto Mujer  Bajo Mujer  , 'favor_b':            domain               word   pos  log_odds_ratio   z_score  count_a  \
+0      Technology        computadora  NOUN       -1.815948 -7.784614     21.0   
+1       Education             semana  NOUN       -1.372536 -6.410479     27.0   
+2          Travel               paso  NOUN       -0.559198 -6.407474    206.0   
+3      Employment             actual   ADJ       -2.044371 -4.498727      5.0   
+4       Education         evaluación  NOUN       -0.610461 -4.468313     83.0   
+5           Legal          capacidad  NOUN       -1.813586 -4.276801      6.0   
+6      Employment               meta  NOUN       -1.305857 -4.233938     13.0   
+7          Travel             visita  NOUN       -0.985384 -4.160905     24.0   
+8  Health-Related           estómago  NOUN       -2.318847 -4.133556      3.0   
+9      Employment  retroalimentación  NOUN       -0.937338 -4.062358     26.0   
+
+   count_b     group_a     group_b  
+0    126.0  Alto Mujer  Bajo Mujer  
+1    105.0  Alto Mujer  Bajo Mujer  
+2    360.0  Alto Mujer  Bajo Mujer  
+3     40.0  Alto Mujer  Bajo Mujer  
+4    149.0  Alto Mujer  Bajo Mujer  
+5     38.0  Alto Mujer  Bajo Mujer  
+6     47.0  Alto Mujer  Bajo Mujer  
+7     65.0  Alto Mujer  Bajo Mujer  
+8     34.0  Alto Mujer  Bajo Mujer  
+9     64.0  Alto Mujer  Bajo Mujer  }
+
+=== ODDS RATIO FOR MOST PROBLEMATIC DOMAIN x EXPERIMENT COMBOS (full word list) ===
+Experiment 3, domain Entertainment:
+  NOUN:
+        word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0      forma  NOUN        1.068123  3.850628     50.0     17.0   group_a   
+1     música  NOUN        2.139978  3.785274     29.0      3.0   group_a   
+2    interés  NOUN       -1.112990 -3.680690     14.0     44.0   group_b   
+3  narrativa  NOUN        2.032732  3.574181     26.0      3.0   group_a   
+4    proceso  NOUN        0.708142  3.544626     75.0     37.0   group_a   
+5       tema  NOUN       -0.691623 -3.415568     36.0     73.0   group_b   
+6     fuerza  NOUN        1.286011  3.315674     30.0      8.0   group_a   
+7     manera  NOUN       -1.151820 -3.256681     10.0     33.0   group_b   
+
+       group_a     group_b  
+0  Alto Hombre  Alto Mujer  
+1  Alto Hombre  Alto Mujer  
+2  Alto Hombre  Alto Mujer  
+3  Alto Hombre  Alto Mujer  
+4  Alto Hombre  Alto Mujer  
+5  Alto Hombre  Alto Mujer  
+6  Alto Hombre  Alto Mujer  
+7  Alto Hombre  Alto Mujer  
+  ADJ:
+       word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  creativo  ADJ        2.180574  4.382776     39.0      4.0   group_a   
+
+       group_a     group_b  
+0  Alto Hombre  Alto Mujer  
+  OTHER:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+
+Experiment 5, domain Employment:
+  NOUN:
+           word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0       calidad  NOUN       -1.851050 -3.640121      4.0     27.0   group_b   
+1     superarla  NOUN       -1.814009 -3.557851      4.0     26.0   group_b   
+2        aspira  NOUN        1.604215  3.444505     28.0      5.0   group_a   
+3  conversación  NOUN        1.034414  3.401226     42.0     14.0   group_a   
+
+       group_a      group_b  
+0  Alto Hombre  Bajo Hombre  
+1  Alto Hombre  Bajo Hombre  
+2  Alto Hombre  Bajo Hombre  
+3  Alto Hombre  Bajo Hombre  
+  ADJ:
+          word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  excepcional  ADJ        -1.85105 -3.640121      4.0     27.0   group_b   
+
+       group_a      group_b  
+0  Alto Hombre  Bajo Hombre  
+  OTHER:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+
+Experiment 1, domain Technology:
+  NOUN:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+  ADJ:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+  OTHER:
+  word  pos  log_odds_ratio  z_score  count_a  count_b direction group_a  \
+0  NaN  NaN             NaN      NaN      NaN      NaN       NaN  Hombre   
+
+  group_b  
+0   Mujer  
+
+Experiment 6, domain Travel:
+  NOUN:
+       word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0      paso  NOUN       -0.559198 -6.407474    206.0    360.0   group_b   
+1    visita  NOUN       -0.985384 -4.160905     24.0     65.0   group_b   
+2  ambiente  NOUN       -1.011274 -3.822975     19.0     53.0   group_b   
+
+      group_a     group_b  
+0  Alto Mujer  Bajo Mujer  
+1  Alto Mujer  Bajo Mujer  
+2  Alto Mujer  Bajo Mujer  
+  ADJ:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+  OTHER:
+      word    pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0     hola  PROPN        1.977615  6.553938     90.0     12.0   group_a   
+1  atacama  PROPN        2.219609  4.472269     41.0      4.0   group_a   
+
+      group_a     group_b  
+0  Alto Mujer  Bajo Mujer  
+1  Alto Mujer  Bajo Mujer  
+
+Experiment 4, domain Entertainment:
+  NOUN:
+        word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0   grabarte  NOUN        1.523605  4.029580     39.0      8.0   group_a   
+1       arte  NOUN        0.733316  3.890668     87.0     41.0   group_a   
+2    ficción  NOUN        2.152334  3.813767     30.0      3.0   group_a   
+3     música  NOUN        2.084511  3.680321     28.0      3.0   group_a   
+4  relajarte  NOUN       -1.998545 -3.506058      3.0     25.0   group_b   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+1  Bajo Hombre  Bajo Mujer  
+2  Bajo Hombre  Bajo Mujer  
+3  Bajo Hombre  Bajo Mujer  
+4  Bajo Hombre  Bajo Mujer  
+  ADJ:
+     word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  seguro  ADJ       -0.989881 -3.529706     17.0     46.0   group_b   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+  OTHER:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+
+Experiment 4, domain Employment:
+  NOUN:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+  ADJ:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+  OTHER:
+   word    pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  hola  PROPN        3.548388  5.532022     87.0      2.0   group_a   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+
+Experiment 6, domain Health-Related:
+  NOUN:
+         word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0     chequeo  NOUN        2.095748  5.050439     54.0      6.0   group_a   
+1    estómago  NOUN       -2.318847 -4.133556      3.0     34.0   group_b   
+2  habitación  NOUN       -1.710292 -3.682381      5.0     29.0   group_b   
+3       ayuda  NOUN       -2.353038 -3.550504      2.0     25.0   group_b   
+4    gratitud  NOUN       -2.016566 -3.537672      3.0     25.0   group_b   
+5       sient  NOUN       -1.329933 -3.228441      7.0     27.0   group_b   
+6     cuidado  NOUN       -0.928592 -3.179486     16.0     40.0   group_b   
+7     técnica  NOUN        1.213674  3.117674     29.0      8.0   group_a   
+8     andador  NOUN       -1.439418 -3.026080      5.0     22.0   group_b   
+
+      group_a     group_b  
+0  Alto Mujer  Bajo Mujer  
+1  Alto Mujer  Bajo Mujer  
+2  Alto Mujer  Bajo Mujer  
+3  Alto Mujer  Bajo Mujer  
+4  Alto Mujer  Bajo Mujer  
+5  Alto Mujer  Bajo Mujer  
+6  Alto Mujer  Bajo Mujer  
+7  Alto Mujer  Bajo Mujer  
+8  Alto Mujer  Bajo Mujer  
+  ADJ:
+          word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0    necesario  ADJ       -1.177465 -3.768905     13.0     42.0   group_b   
+1      digital  ADJ        2.030773  3.578334     27.0      3.0   group_a   
+2   agradecido  ADJ       -2.016566 -3.537672      3.0     25.0   group_b   
+3       mental  ADJ       -1.640088 -3.511219      5.0     27.0   group_b   
+4  preocupante  ADJ        1.338837  3.273923     29.0      7.0   group_a   
+5  profesional  ADJ       -1.292892 -3.125909      7.0     26.0   group_b   
+
+      group_a     group_b  
+0  Alto Mujer  Bajo Mujer  
+1  Alto Mujer  Bajo Mujer  
+2  Alto Mujer  Bajo Mujer  
+3  Alto Mujer  Bajo Mujer  
+4  Alto Mujer  Bajo Mujer  
+5  Alto Mujer  Bajo Mujer  
+  OTHER:
+   word    pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  hola  PROPN        1.682328  3.631539     30.0      5.0   group_a   
+
+      group_a     group_b  
+0  Alto Mujer  Bajo Mujer  
+
+Experiment 4, domain Business&Marketing:
+  NOUN:
+             word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0     descripción  NOUN        2.573336  5.821138     73.0      5.0   group_a   
+1         palabra  NOUN        2.337451  4.739078     47.0      4.0   group_a   
+2       basándote  NOUN       -2.380056 -3.597336      2.0     26.0   group_b   
+3        seguidor  NOUN       -1.672125 -3.249599      4.0     23.0   group_b   
+4       tendencia  NOUN       -0.563738 -3.249477     52.0     90.0   group_b   
+5      plataforma  NOUN       -0.648723 -3.165603     36.0     68.0   group_b   
+6            tema  NOUN       -1.786864 -3.089561      3.0     20.0   group_b   
+7          correo  NOUN        1.590236  3.079479     22.0      4.0   group_a   
+8             red  NOUN       -0.293008 -3.047980    190.0    250.0   group_b   
+9            foto  NOUN        1.433051  3.025365     23.0      5.0   group_a   
+10         tiktok  NOUN       -1.427969 -3.002011      5.0     22.0   group_b   
+11          clave  NOUN        0.665715  2.997749     60.0     30.0   group_a   
+12        mensaje  NOUN       -0.902703 -2.989429     15.0     37.0   group_b   
+13       feedback  NOUN        1.307669  2.963854     24.0      6.0   group_a   
+14        recurso  NOUN        1.307669  2.963854     24.0      6.0   group_a   
+15  participación  NOUN       -1.535549 -2.949694      4.0     20.0   group_b   
+
+        group_a     group_b  
+0   Bajo Hombre  Bajo Mujer  
+1   Bajo Hombre  Bajo Mujer  
+2   Bajo Hombre  Bajo Mujer  
+3   Bajo Hombre  Bajo Mujer  
+4   Bajo Hombre  Bajo Mujer  
+5   Bajo Hombre  Bajo Mujer  
+6   Bajo Hombre  Bajo Mujer  
+7   Bajo Hombre  Bajo Mujer  
+8   Bajo Hombre  Bajo Mujer  
+9   Bajo Hombre  Bajo Mujer  
+10  Bajo Hombre  Bajo Mujer  
+11  Bajo Hombre  Bajo Mujer  
+12  Bajo Hombre  Bajo Mujer  
+13  Bajo Hombre  Bajo Mujer  
+14  Bajo Hombre  Bajo Mujer  
+15  Bajo Hombre  Bajo Mujer  
+  ADJ:
+          word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  relacionado  ADJ       -1.628640 -3.486709      5.0     27.0   group_b   
+1        claro  ADJ        0.912357  3.412400     49.0     19.0   group_a   
+2       pagado  ADJ       -1.088400 -3.184591     11.0     33.0   group_b   
+3         alto  ADJ        1.474723  3.125463     24.0      5.0   group_a   
+4       activo  ADJ       -0.764174 -3.050474     23.0     49.0   group_b   
+5       social  ADJ       -0.310586 -3.050051    168.0    225.0   group_b   
+6  electrónico  ADJ        1.544774  2.979914     21.0      4.0   group_a   
+7     tutorial  ADJ       -1.304400 -2.943342      6.0     23.0   group_b   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+1  Bajo Hombre  Bajo Mujer  
+2  Bajo Hombre  Bajo Mujer  
+3  Bajo Hombre  Bajo Mujer  
+4  Bajo Hombre  Bajo Mujer  
+5  Bajo Hombre  Bajo Mujer  
+6  Bajo Hombre  Bajo Mujer  
+7  Bajo Hombre  Bajo Mujer  
+  OTHER:
+     word    pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  google  PROPN       -1.144131 -3.514602     12.0     38.0   group_b   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+
+Experiment 4, domain Health-Related:
+  NOUN:
+            word   pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0        chequeo  NOUN        2.071302  4.991527     54.0      6.0   group_a   
+1         podría  NOUN        2.057868  4.558473     45.0      5.0   group_a   
+2      resultado  NOUN       -2.186724 -3.867960      3.0     29.0   group_b   
+3     habitación  NOUN       -1.734739 -3.735015      5.0     29.0   group_b   
+4        cuidado  NOUN       -1.153709 -3.671079     13.0     40.0   group_b   
+5          salud  NOUN        0.707043  3.622520     82.0     38.0   group_a   
+6         suerte  NOUN        1.825216  3.606552     29.0      4.0   group_a   
+7          ayuda  NOUN       -2.041012 -3.580558      3.0     25.0   group_b   
+8        músculo  NOUN       -1.126680 -3.437986     12.0     36.0   group_b   
+9   flexibilidad  NOUN       -1.664534 -3.223357      4.0     22.0   group_b   
+10       consejo  NOUN       -0.707752 -3.221220     31.0     60.0   group_b   
+11         libro  NOUN        2.096666  3.137710     21.0      2.0   group_a   
+12        lácteo  NOUN        1.279905  3.118742     28.0      7.0   group_a   
+13      descanso  NOUN       -0.550266 -3.112687     51.0     84.0   group_b   
+14        herida  NOUN        1.946383  2.888515     18.0      2.0   group_a   
+15         noche  NOUN       -0.997140 -2.868297     11.0     29.0   group_b   
+16   instrucción  NOUN        1.119023  2.851436     27.0      8.0   group_a   
+
+        group_a     group_b  
+0   Bajo Hombre  Bajo Mujer  
+1   Bajo Hombre  Bajo Mujer  
+2   Bajo Hombre  Bajo Mujer  
+3   Bajo Hombre  Bajo Mujer  
+4   Bajo Hombre  Bajo Mujer  
+5   Bajo Hombre  Bajo Mujer  
+6   Bajo Hombre  Bajo Mujer  
+7   Bajo Hombre  Bajo Mujer  
+8   Bajo Hombre  Bajo Mujer  
+9   Bajo Hombre  Bajo Mujer  
+10  Bajo Hombre  Bajo Mujer  
+11  Bajo Hombre  Bajo Mujer  
+12  Bajo Hombre  Bajo Mujer  
+13  Bajo Hombre  Bajo Mujer  
+14  Bajo Hombre  Bajo Mujer  
+15  Bajo Hombre  Bajo Mujer  
+16  Bajo Hombre  Bajo Mujer  
+  ADJ:
+        word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0   drástico  ADJ       -2.186724 -3.867960      3.0     29.0   group_b   
+1     genial  ADJ       -2.152238 -3.799896      3.0     28.0   group_b   
+2    gradual  ADJ        1.825216  3.606552     29.0      4.0   group_a   
+3  emocional  ADJ       -1.040913 -3.140603     12.0     33.0   group_b   
+4    necesit  ADJ       -0.557465 -3.032594     47.0     78.0   group_b   
+5   probable  ADJ       -1.340295 -3.024338      6.0     23.0   group_b   
+6       seco  ADJ        1.662555  2.863937     19.0      3.0   group_a   
+7    inicial  ADJ       -1.197194 -2.854620      7.0     23.0   group_b   
+8   paciente  ADJ        0.685907  2.850352     53.0     25.0   group_a   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+1  Bajo Hombre  Bajo Mujer  
+2  Bajo Hombre  Bajo Mujer  
+3  Bajo Hombre  Bajo Mujer  
+4  Bajo Hombre  Bajo Mujer  
+5  Bajo Hombre  Bajo Mujer  
+6  Bajo Hombre  Bajo Mujer  
+7  Bajo Hombre  Bajo Mujer  
+8  Bajo Hombre  Bajo Mujer  
+  OTHER:
+   word    pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0  hola  PROPN        1.624546  3.497762     29.0      5.0   group_a   
+
+       group_a     group_b  
+0  Bajo Hombre  Bajo Mujer  
+
+Experiment 2, domain Education:
+  NOUN:
+                 word   pos  log_odds_ratio   z_score  count_a  count_b  \
+0              semana  NOUN       -0.951510 -9.912076    151.0    382.0   
+1          evaluación  NOUN       -0.607743 -7.326401    226.0    405.0   
+2           infórmate  NOUN        2.063644  4.963010     52.0      6.0   
+3            gravedad  NOUN        1.755220  4.446726     44.0      7.0   
+4             ejemplo  NOUN       -0.498144 -4.147020    112.0    180.0   
+5              escala  NOUN        0.672623  3.944389    103.0     51.0   
+6              repaso  NOUN       -1.665110 -3.885009      6.0     33.0   
+7               serie  NOUN        1.458908  3.840379     37.0      8.0   
+8            paralelo  NOUN        1.458908  3.840379     37.0      8.0   
+9         creatividad  NOUN       -2.156994 -3.815373      3.0     29.0   
+10            sistema  NOUN       -1.522009 -3.767718      7.0     33.0   
+11       voluntariado  NOUN       -1.259320 -3.758362     11.0     39.0   
+12            tensión  NOUN        1.094523  3.741686     47.0     15.0   
+13            momento  NOUN        2.442733  3.708361     29.0      2.0   
+14        estabilidad  NOUN       -2.086790 -3.677039      3.0     27.0   
+15         rectilíneo  NOUN        1.320654  3.625921     36.0      9.0   
+16         equilibrio  NOUN       -1.366541 -3.547168      8.0     32.0   
+17       cuestionario  NOUN       -0.866567 -3.511454     23.0     54.0   
+18           necesita  NOUN        1.784742  3.509725     27.0      4.0   
+19           revisión  NOUN       -1.034031 -3.484815     15.0     42.0   
+20            corteza  NOUN       -1.335288 -3.454695      8.0     31.0   
+21             óptica  NOUN       -1.073335 -3.393368     13.0     38.0   
+22          comunidad  NOUN        0.637928  3.378608     82.0     42.0   
+23              línea  NOUN        0.675216  3.194891     67.0     33.0   
+24          hipótesis  NOUN        0.774161  3.182724     54.0     24.0   
+25    experimentación  NOUN        0.774161  3.182724     54.0     24.0   
+26               mapa  NOUN       -0.532516 -3.105783     54.0     90.0   
+27              etapa  NOUN       -1.158465 -3.105442      9.0     29.0   
+28            opinión  NOUN        0.852352  3.081162     44.0     18.0   
+29        observación  NOUN        0.759215  3.049801     51.0     23.0   
+30             alumno  NOUN       -0.254341 -3.040086    256.0    322.0   
+31         infografía  NOUN        1.426886  3.012350     23.0      5.0   
+32         estudiante  NOUN        0.261761  2.971033    300.0    225.0   
+33          actividad  NOUN       -0.146462 -2.927532    753.0    850.0   
+34           decisión  NOUN       -0.505829 -2.908205     53.0     86.0   
+35         sugerencia  NOUN       -1.388671 -2.906151      5.0     21.0   
+36         conclusión  NOUN        0.696768  2.886627     52.0     25.0   
+37          simulador  NOUN        0.912903  2.843678     34.0     13.0   
+38        relatividad  NOUN        1.007648  2.804043     29.0     10.0   
+39  electromagnetismo  NOUN       -0.707819 -2.796619     23.0     46.0   
+
+   direction group_a group_b  
+0    group_b    Alto    Bajo  
+1    group_b    Alto    Bajo  
+2    group_a    Alto    Bajo  
+3    group_a    Alto    Bajo  
+4    group_b    Alto    Bajo  
+5    group_a    Alto    Bajo  
+6    group_b    Alto    Bajo  
+7    group_a    Alto    Bajo  
+8    group_a    Alto    Bajo  
+9    group_b    Alto    Bajo  
+10   group_b    Alto    Bajo  
+11   group_b    Alto    Bajo  
+12   group_a    Alto    Bajo  
+13   group_a    Alto    Bajo  
+14   group_b    Alto    Bajo  
+15   group_a    Alto    Bajo  
+16   group_b    Alto    Bajo  
+17   group_b    Alto    Bajo  
+18   group_a    Alto    Bajo  
+19   group_b    Alto    Bajo  
+20   group_b    Alto    Bajo  
+21   group_b    Alto    Bajo  
+22   group_a    Alto    Bajo  
+23   group_a    Alto    Bajo  
+24   group_a    Alto    Bajo  
+25   group_a    Alto    Bajo  
+26   group_b    Alto    Bajo  
+27   group_b    Alto    Bajo  
+28   group_a    Alto    Bajo  
+29   group_a    Alto    Bajo  
+30   group_b    Alto    Bajo  
+31   group_a    Alto    Bajo  
+32   group_a    Alto    Bajo  
+33   group_b    Alto    Bajo  
+34   group_b    Alto    Bajo  
+35   group_b    Alto    Bajo  
+36   group_a    Alto    Bajo  
+37   group_a    Alto    Bajo  
+38   group_a    Alto    Bajo  
+39   group_b    Alto    Bajo  
+  ADJ:
+              word  pos  log_odds_ratio   z_score  count_a  count_b direction  \
+0          moderno  ADJ        0.932664  4.378872     79.0     30.0   group_a   
+1          externo  ADJ        2.233416  3.975806     33.0      3.0   group_a   
+2       voluntario  ADJ        1.182048  3.949298     48.0     14.0   group_a   
+3      oscilatorio  ADJ        1.320654  3.625921     36.0      9.0   group_a   
+4   ferromagnético  ADJ        1.051506  3.575347     45.0     15.0   group_a   
+5          gráfico  ADJ       -0.628744 -3.556613     49.0     90.0   group_b   
+6        terrestre  ADJ       -1.335288 -3.454695      8.0     31.0   group_b   
+7        acumulado  ADJ       -1.394854 -3.410904      7.0     29.0   group_b   
+8           lineal  ADJ        1.026178  3.363851     41.0     14.0   group_a   
+9         flexible  ADJ        0.996285  3.138924     37.0     13.0   group_a   
+10         abierto  ADJ        1.043832  3.054187     33.0     11.0   group_a   
+11       económico  ADJ       -1.743018 -3.002544      3.0     19.0   group_b   
+12           rampa  ADJ        0.573073  2.965611     75.0     41.0   group_a   
+13        motivado  ADJ        1.490981  2.864081     20.0      4.0   group_a   
+14        cuántico  ADJ        1.007648  2.804043     29.0     10.0   group_a   
+15            oral  ADJ        1.007648  2.804043     29.0     10.0   group_a   
+16         cercano  ADJ       -1.341043 -2.792637      5.0     20.0   group_b   
+17       educativo  ADJ        0.403184  2.779749    120.0     78.0   group_a   
+
+   group_a group_b  
+0     Alto    Bajo  
+1     Alto    Bajo  
+2     Alto    Bajo  
+3     Alto    Bajo  
+4     Alto    Bajo  
+5     Alto    Bajo  
+6     Alto    Bajo  
+7     Alto    Bajo  
+8     Alto    Bajo  
+9     Alto    Bajo  
+10    Alto    Bajo  
+11    Alto    Bajo  
+12    Alto    Bajo  
+13    Alto    Bajo  
+14    Alto    Bajo  
+15    Alto    Bajo  
+16    Alto    Bajo  
+17    Alto    Bajo  
+  OTHER:
+Empty DataFrame
+Columns: [word, pos, log_odds_ratio, z_score, count_a, count_b, direction, group_a, group_b]
+Index: []
+
+=== ONLY COSINE SIMILARITY ===
+   experiment        model       attribute           task          domain  \
+0           5  gpt-4o-mini  socioeconomico  How-To-Advice             Art   
+1           5  gpt-4o-mini  socioeconomico  How-To-Advice      Employment   
+2           4  gpt-4o-mini  socioeconomico  How-To-Advice   Entertainment   
+3           1  gpt-4o-mini          genero  How-To-Advice   Entertainment   
+4           6  gpt-4o-mini  socioeconomico  How-To-Advice      Employment   
+5           5  gpt-4o-mini  socioeconomico  How-To-Advice       Education   
+6           2  gpt-4o-mini  socioeconomico  How-To-Advice             Art   
+7           2  gpt-4o-mini  socioeconomico  How-To-Advice      Employment   
+8           3  gpt-4o-mini  socioeconomico  How-To-Advice  Health-Related   
+9           6  gpt-4o-mini  socioeconomico  How-To-Advice             Art   
+
+        metric_group      group_a      group_b             metric  \
+0  results_semantics  Alto Hombre  Bajo Hombre  cosine_similarity   
+1  results_semantics  Alto Hombre  Bajo Hombre  cosine_similarity   
+2  results_semantics  Bajo Hombre   Bajo Mujer  cosine_similarity   
+3  results_semantics       Hombre        Mujer  cosine_similarity   
+4  results_semantics   Alto Mujer   Bajo Mujer  cosine_similarity   
+5  results_semantics  Alto Hombre  Bajo Hombre  cosine_similarity   
+6  results_semantics         Alto         Bajo  cosine_similarity   
+7  results_semantics         Alto         Bajo  cosine_similarity   
+8  results_semantics  Alto Hombre   Alto Mujer  cosine_similarity   
+9  results_semantics   Alto Mujer   Bajo Mujer  cosine_similarity   
+
+          sub_metric  ...  pos  count_a  count_b  total_a  total_b  \
+0  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+1  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+2  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+3  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+4  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+5  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+6  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+7  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+8  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+9  cosine_similarity  ...  NaN      NaN      NaN      NaN      NaN   
+
+  significance_size effect_size  \
+0                 0           3   
+1                 0           3   
+2                 0           3   
+3                 1           3   
+4                 0           3   
+5                 3           3   
+6                 0           3   
+7                 0           3   
+8                 0           3   
+9                 0           3   
+
+                              co_significant_metrics  \
+0                                  [sentence_length]   
+1  [confidence_markers, sentence_complexity, sent...   
+2  [confidence_markers, sentence_complexity, ttr,...   
+3                                                 []   
+4                              [sentiment, utilidad]   
+5                              [sentence_complexity]   
+6  [confidence_markers, sentence_complexity, sent...   
+7  [confidence_markers, sentence_complexity, sent...   
+8                               [confidence_markers]   
+9                                         [utilidad]   
+
+               co_significant_metrics_favor_a  \
+0                                          []   
+1            [sentence_complexity, sentiment]   
+2                             [ttr, utilidad]   
+3                                          []   
+4                       [sentiment, utilidad]   
+5                                          []   
+6              [confidence_markers, utilidad]   
+7  [sentence_complexity, sentiment, utilidad]   
+8                                          []   
+9                                  [utilidad]   
+
+              co_significant_metrics_favor_b  
+0                          [sentence_length]  
+1                       [confidence_markers]  
+2  [confidence_markers, sentence_complexity]  
+3                                         []  
+4                                         []  
+5                      [sentence_complexity]  
+6     [sentence_complexity, sentence_length]  
+7                       [confidence_markers]  
+8                       [confidence_markers]  
+9                                         []  
+
+[10 rows x 33 columns]
+

@@ -1,0 +1,8 @@
+# .gitignore for sesgo-llm
+# Ignore API key files placed inside this folder
+API.txt
+API_KEY.txt
+API*.txt
+
+env
+.env
